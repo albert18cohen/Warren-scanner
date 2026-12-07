@@ -71,9 +71,9 @@ One long run that, about every 10 minutes:
   (Item 2.02) is noted right away; its full numbers arrive with the 10-Q or 10-K.
 - **spots insiders buying** (SEC Form 4, code P): an officer, director or 10% owner of a
   quality-list company buying at least $50,000 of stock on the open market with their
-  own money. If the price is 20% or more below its 52-week high, or the stock is already
-  flagged for a drop or for being near its buy-below price, that's an act-now email;
-  otherwise it goes in the watch email. Grants, option exercises and sales are ignored.
+  own money. It goes in the watch email, marked "after a drop" if the price is 20% or
+  more below its 52-week high or the stock is already flagged. It's supporting evidence,
+  never a reason to buy on its own. Grants, option exercises and sales are ignored.
 - **checks Berkshire Hathaway's 13F** about once an hour. When a new one appears, its
   changes (new positions, additions, reductions, exits of 5% or more) are listed in
   ALERTS.md and the digest, and a quality-list stock Berkshire bought goes in the
@@ -95,8 +95,8 @@ so each run stops itself in time and the next scheduled one carries on.
 - **Emails** (each one is a GitHub Issue, which GitHub emails to you). Few emails,
   but nothing worth acting on is missed:
   1. **Act now**, sent the run it happens, all new items in ONE email: a quality stock
-     at or below its buy-below price, an insider buying after a drop, a new report
-     that changes the grade or price, or the scanner itself breaking.
+     at or below its buy-below price, a new report that changes the grade or price,
+     or the scanner itself breaking.
   2. **Watch**, one email at noon and one after the close (about 4:30 PM New York),
      each only if something is new: 10%+ one-day or 20%+ one-month drops still above buy-below,
      stocks within 10% of their buy-below price, new reports, insiders buying, and

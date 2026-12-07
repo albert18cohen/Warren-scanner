@@ -73,14 +73,17 @@ def test_insider_buy_goes_to_watch_email(tmp_path, settings, monkeypatch):
     assert sent == [] and notify.load_state(tmp_path / "data")["watch_queue"]
 
 
-def test_insider_buy_after_drop_is_emailed_right_away(tmp_path, settings, monkeypatch):
+def test_insider_buy_after_drop_is_watch_not_act_now(tmp_path, settings, monkeypatch):
     sent = setup(tmp_path, settings, monkeypatch)
     ql = read_json(tmp_path / "data" / "quality_list.json", {})
     ql["stocks"][0]["week52_high"] = 80.0                   # bought at $40, half the high
     write_json(tmp_path / "data" / "quality_list.json", ql)
     found = jobs.run_filings(settings, tmp_path / "data", tmp_path, insider_sec(form4()), MON_5PM, Problems())
     assert [f["reason"] for f in found] == ["insider_buy_after_drop"]
-    assert len(sent) == 1 and "50% below its 52-week high" in sent[0][1]
+    assert sent == []                                       # supporting evidence only
+    st = notify.load_state(tmp_path / "data")
+    assert st["watch_queue"] == ["STDY|insider_buy_after_drop|" + ACC]
+    assert "50% below its 52-week high" in st["active"][st["watch_queue"][0]]["flag"]["detail"]
 
 
 def test_small_insider_buys_are_ignored(tmp_path, settings, monkeypatch):

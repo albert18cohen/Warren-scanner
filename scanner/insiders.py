@@ -96,9 +96,9 @@ def flags_for(stock: dict, filing: dict, form: dict, s: dict, price: float | Non
               dropped: bool, now: datetime) -> list[dict]:
     """One flag per filing with purchases worth at least the minimum.
 
-    'insider_buy_after_drop' (emailed right away) when the stock is well below its
-    52-week high or already flagged for a drop or for being near/below buy-below;
-    otherwise 'insider_buy' (daily watch email)."""
+    'insider_buy_after_drop' when the stock is well below its 52-week high or already
+    flagged for a drop or for being near/below buy-below; otherwise 'insider_buy'.
+    Both go in the daily watch email: supporting evidence, never a reason on their own."""
     tot = summarize(form)
     if not tot or tot["value"] < s["min_purchase_value"]:
         return []

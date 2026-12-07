@@ -117,9 +117,9 @@ broker = 0.05
 enabled = true
 # Ignore purchases smaller than this in total (one filing).
 min_purchase_value = 50000
-# "After a drop" (emailed right away) = the price is at least this far below the
+# Insider buys go in the daily watch email as supporting evidence, never on their own
+# as a reason to buy. "After a drop" = the price is at least this far below the
 # 52-week high, or the stock is already flagged for a drop or near/below buy-below.
-# Otherwise it goes in the daily watch email.
 drop_from_high = 0.20
 
 [berkshire]
@@ -188,8 +188,7 @@ save_every_minutes = 60
 [alerts]
 # HOW EMAILS WORK (each email is a GitHub Issue, which GitHub emails to you):
 #  1. Act now - one email per run, only when something NEW is at or below its
-#     buy-below price, an insider bought after a drop, a new report changes the
-#     grade or price, or the scanner broke.
+#     buy-below price, a new report changes the grade or price, or the scanner broke.
 #  2. Watch - one email at midday and one after the close, only if something new:
 #     big drops that are still above buy-below, stocks getting close, new reports,
 #     insider buying, and Berkshire buying a quality-list stock.

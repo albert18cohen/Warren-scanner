@@ -59,8 +59,9 @@ The scanner already checks the entire US market, so do NOT scan prices yourself.
 job is judgment:
 
 - Start with the flags whose Email column says "Emailed right away" (at or below
-  buy-below, an insider buying after a drop, or a new report that changes the grade or
-  value). Then the "Daily watch email" flags. Leave the "Sunday digest" ones unless one
+  buy-below, or a new report that changes the grade or value). Then the "Daily watch
+  email" flags (big drops, stocks getting close to buy-below, new reports, insider
+  buying, Berkshire buying). Leave the "Sunday digest" ones unless one
   stands out.
 - For each flagged stock, research WHY it dropped (news, earnings, SEC filings via web
   search), and apply Buffett's test: "Is the business worse, or just the stock price?"

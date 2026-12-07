@@ -3,8 +3,7 @@
 Each email is a GitHub Issue (GitHub emails it to you). Three tiers:
 
   act_now  - one email per run, only for NEW items: at or below buy-below,
-             insider buying after a drop, a report that changes grade or price,
-             or the scanner itself breaking.
+             a report that changes grade or price, or the scanner itself breaking.
   watch    - collected and sent in one email at set times (midday and after the
              close), only if something is new: big drops still above buy-below, stocks getting
              close to buy-below, new reports from quality companies, insider buying,
@@ -29,8 +28,11 @@ from .storage import read_json, write_json
 
 log = get_logger()
 
-ACT_NOW = {"below_buy", "insider_buy_after_drop", "filing_change", "health"}
-WATCH = {"down_1d", "down_1m", "near_buy", "new_report", "insider_buy", "berkshire_buy"}
+ACT_NOW = {"below_buy", "filing_change", "health"}
+# Insider buying and Berkshire's trades are supporting evidence, never a reason to buy
+# on their own, so they never go out as "act now".
+WATCH = {"down_1d", "down_1m", "near_buy", "new_report", "insider_buy", "insider_buy_after_drop",
+         "berkshire_buy"}
 TIER_TEXT = {"act_now": "Emailed right away", "watch": "Daily watch email",
              "digest": "Sunday digest"}
 STATE_FILE = "notify_state.json"
@@ -103,9 +105,10 @@ REASON_SENTENCE = {
     "health": "part of the scanner stopped working",
     "new_report": "the company just filed a report",
     "filing_change": "its new report changes the scanner's grade or value",
-    "insider_buy": "an insider bought shares with their own money on the open market",
+    "insider_buy": ("an insider bought shares with their own money on the open market; supporting "
+                    "evidence only, never a reason to buy on its own"),
     "insider_buy_after_drop": ("an insider bought shares with their own money on the open market after the "
-                               "price fell; the people who know the business best are buying"),
+                               "price fell; supporting evidence only, never a reason to buy on its own"),
     "berkshire_buy": "Berkshire Hathaway bought more",
     "berkshire_sell": "Berkshire Hathaway sold",
 }
