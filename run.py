@@ -1,0 +1,87 @@
+"""Run one scanner job:
+
+    python run.py weekly      # Job 1: grade the whole market (Sunday night)
+    python run.py nightly     # Job 2: whole-market drop check (about 1 AM New York)
+    python run.py intraday    # Job 3: market-hours check (every 30 minutes)
+
+Add --force to run the market-hours check even when the market is closed.
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+from scanner import finnhub as finnhub_mod
+from scanner import jobs, sec
+from scanner import massive as massive_mod
+from scanner.config import ROOT, load_settings, secret
+from scanner.log import Problems, get_logger
+
+log = get_logger()
+
+
+def _summary(lines: list[str]) -> None:
+    """Show problems on the GitHub run page too."""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write("\n".join(lines) + "\n")
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("job", choices=["weekly", "nightly", "intraday"])
+    parser.add_argument("--force", action="store_true", help="intraday: run even if the market is closed")
+    args = parser.parse_args(argv)
+
+    settings = load_settings()
+    data_dir = ROOT / "data"
+    now = datetime.now(timezone.utc)
+    problems = Problems()
+
+    try:
+        if args.job == "weekly":
+            ua = secret("SEC_USER_AGENT")
+            if not ua or "@" not in ua:
+                raise jobs.JobFailed("SEC_USER_AGENT secret is missing. It should look like: "
+                                     "Your Name your@email.com")
+            fh_key = secret("FINNHUB_API_KEY")
+            if not fh_key:
+                problems.add("FINNHUB_API_KEY is missing: no industry or 52-week high, "
+                             "share counts from SEC instead")
+            result = jobs.run_weekly(settings, data_dir, ROOT, sec.make_client(ua, settings),
+                                     finnhub_mod.make_client(fh_key, settings) if fh_key else None,
+                                     now, problems)
+            headline = f"Weekly grading done: {result['count']} quality companies out of {result['companies_graded']} graded."
+        elif args.job == "nightly":
+            key = secret("MASSIVE_API_KEY")
+            if not key:
+                raise jobs.JobFailed("MASSIVE_API_KEY secret is missing.")
+            new = jobs.run_nightly(settings, data_dir, ROOT, massive_mod.make_client(key, settings), now, problems)
+            headline = f"Nightly check done: {len(new)} new flags."
+        else:
+            key = secret("FINNHUB_API_KEY")
+            if not key:
+                raise jobs.JobFailed("FINNHUB_API_KEY secret is missing.")
+            new = jobs.run_intraday(settings, data_dir, ROOT, finnhub_mod.make_client(key, settings),
+                                    now, problems, force=args.force)
+            headline = "Market closed; nothing checked." if new is None else f"Market-hours check done: {len(new)} new flags."
+    except jobs.JobFailed as exc:
+        log.error("STOPPED: %s", exc)
+        _summary([f"## {args.job}: stopped", "", str(exc)] + [f"- {p}" for p in problems.items])
+        return 1
+
+    log.info(headline)
+    lines = [f"## {headline}"]
+    if problems:
+        lines += ["", "Problems (the run kept going):"] + [f"- {p}" for p in problems.items[:100]]
+        log.info("%d problems during the run (listed above).", len(problems.items))
+    _summary(lines)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

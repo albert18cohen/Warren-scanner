@@ -1,0 +1,108 @@
+# ==========================================================================
+#  WARREN SCANNER SETTINGS
+#  Every number the scanner uses lives here. Change a value, save the file
+#  (on GitHub: the pencil icon, then "Commit changes"), and the next run uses it.
+#
+#  Percentages are written as decimals: 0.15 means 15%, 0.08 means 8%.
+#  Lines starting with # are notes for you; the scanner ignores them.
+# ==========================================================================
+
+[quality]
+# How many years of history to look at.
+years_of_history = 10
+
+# A company needs at least this many years of SEC data to be graded at all.
+min_years_of_data = 8
+
+# Net income must be positive in all but this many years
+# (1 means "positive in at least 9 of the last 10 years").
+max_loss_years = 1
+
+# Average return on equity (net income / shareholders' equity) must be above this...
+min_avg_roe = 0.15
+# ...averaged over this many of the most recent years.
+roe_years = 5
+
+# Free cash flow (operating cash flow minus capital spending) may be negative
+# in at most this many years (2 means "positive in at least 8 of 10").
+max_negative_fcf_years = 2
+
+# Long-term debt may be at most this many times the latest year's net income.
+max_debt_to_earnings = 4.0
+
+# Earnings growth test: the average of the latest N years of net income must be
+# higher than the average of the earliest N years.
+growth_compare_years = 3
+
+# Some companies (often banks) don't report capital spending. If true, a missing
+# capital-spending number counts as zero. If false, those years count as missing.
+treat_missing_capex_as_zero = true
+
+# If false, a company with zero or negative shareholders' equity fails the
+# return-on-equity test (the ratio means nothing when equity is negative).
+allow_negative_equity = false
+
+# Skip tiny companies: latest yearly revenue must be at least this many dollars.
+min_latest_revenue = 100000000
+
+[valuation]
+# Owner earnings = average free cash flow over this many recent years.
+owner_earnings_years = 3
+# Growth used for the next 10 years = the LOWER of the company's own
+# historical growth and this cap...
+max_growth_rate = 0.08
+# ...but never below this floor.
+min_growth_rate = 0.0
+# Years of growth before the slow "forever" stage begins.
+growth_years = 10
+# Growth after that, forever.
+terminal_growth_rate = 0.03
+# The return you demand (the discount rate).
+discount_rate = 0.10
+# Margin of safety: buy-below price = intrinsic value x (1 - this).
+margin_of_safety = 0.30
+
+[nightly]
+# Flag a quality stock that fell at least this much in one day...
+one_day_drop = 0.10
+# ...or at least this much over about one month...
+one_month_drop = 0.20
+# ...where "one month" means this many calendar days back.
+month_lookback_days = 30
+# Also flag any close at or below the buy-below price.
+flag_below_buy_price = true
+
+[intraday]
+# Flag a stock down at least this much today (from yesterday's close).
+one_day_drop = 0.10
+# Flag a price at or below the buy-below price.
+flag_below_buy_price = true
+# Market-hours window, New York time. Runs that GitHub starts late are still
+# allowed up to this many minutes after the close.
+grace_minutes_after_close = 20
+
+[alerts]
+# Open a GitHub Issue (which emails you) for each NEW flag.
+open_github_issues = true
+# The same ticker + reason opens at most one issue per day (New York date).
+# Mention the repository owner in each issue so GitHub is sure to notify you.
+mention_owner = true
+# Never open more than this many issues in a single run (a safety valve
+# in case something goes wrong and everything gets flagged at once).
+max_issues_per_run = 15
+
+[limits]
+# Stay safely under each service's published limit.
+sec_requests_per_second = 4        # SEC allows 10
+finnhub_calls_per_minute = 55      # Finnhub free allows 60
+massive_calls_per_minute = 4       # Massive free allows 5
+# How many times to retry a failed request before giving up on it.
+max_retries = 4
+# Seconds to wait for a reply before treating a request as failed.
+timeout_seconds = 60
+
+[calendar]
+# The scanner knows the regular US market holidays. If the exchanges close on a
+# surprise day (for example a national day of mourning), add it here, like:
+# extra_closed_days = ["2027-01-09"]
+extra_closed_days = []

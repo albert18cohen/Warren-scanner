@@ -1,0 +1,132 @@
+# Warren scanner
+
+A free stock screen that checks the whole US market for Buffett-style businesses
+and flags them when they get cheap or drop sharply. It runs by itself on GitHub,
+costs $0, and writes its findings to **ALERTS.md**, which the Warren analyst reads.
+
+It only reads public data. It never buys or sells anything, and its flags are
+starting points for research, not recommendations.
+
+## What each job does
+
+**Job 1: weekly quality grading** (Sunday about 10 PM New York time)
+Downloads about 10 years of yearly numbers for every US public company from the
+SEC (net income, revenue, operating cash flow, capital spending, shareholders'
+equity, long-term debt). A company makes the **quality list** only if it passes
+all of these (each number can be changed in `settings.toml`):
+
+- At least 8 years of data, and lost money in no more than 1 year.
+- Average return on equity above 15% over the last 5 years.
+- Free cash flow (operating cash flow minus capital spending) negative in no more than 2 years.
+- Long-term debt no more than 4 times the latest year's net income.
+- Earnings growing: the latest 3-year average is above the earliest 3-year average.
+- Latest yearly revenue of at least $100 million (skips shell companies).
+
+For each company that passes, it gets the share count, industry and 52-week high
+from Finnhub and estimates a conservative **intrinsic value per share**:
+
+1. Owner earnings = average free cash flow of the last 3 years.
+2. Grow it for 10 years at the company's own past growth rate, but never more than 8% (and never below 0%).
+3. After that, 3% a year forever.
+4. Discount everything back at 10% a year.
+5. **Buy-below price** = intrinsic value x 0.70 (a 30% margin of safety).
+
+Results go to `data/quality_list.json`. Companies that failed just one test are
+listed in `data/near_misses.json`, in case you want to look at them.
+
+**Job 2: nightly whole-market check** (Tuesday to Saturday about 1 AM New York time)
+Downloads the closing price of every US stock from Massive in one request for each of
+three days: the latest trading day, the day before, and about a month earlier.
+It flags a quality-list stock that:
+- fell 10% or more in one day, or
+- fell 20% or more over about a month, or
+- closed at or below its buy-below price.
+
+**Job 3: market-hours check** (every 30 minutes, 9:30 AM to 4 PM New York time, weekdays)
+Gets a live Finnhub quote for every quality-list stock and flags any that is
+at or below its buy-below price, or down 10% or more today. It does nothing on
+weekends and market holidays.
+
+## Alerts
+
+- **ALERTS.md**: every current flag in a table (ticker, price, buy-below, intrinsic value,
+  discount, reason, time), plus when each job last ran and any problems it had.
+- **data/alerts.json**: the same, for programs.
+- **GitHub Issues**: each NEW flag opens an issue, and GitHub emails you about it.
+  The same stock and reason only opens one issue per day. At most 15 issues per run.
+
+## Changing settings
+
+Every threshold lives in `settings.toml`, with a note next to each one.
+On GitHub: open `settings.toml`, click the pencil icon, change a number, then click
+**Commit changes**. The next run uses the new value. Percentages are written as
+decimals: `0.15` means 15%.
+
+Grading thresholds take effect at the next weekly run (or run it by hand, below).
+
+## Running a job by hand
+
+1. Open the repository on GitHub and click the **Actions** tab.
+2. Click **Warren scanner** on the left.
+3. Click **Run workflow** (on the right), choose the job, and click the green **Run workflow** button.
+   - `weekly` rebuilds the quality list (takes about 10 to 30 minutes).
+   - `nightly` checks the last closing prices.
+   - `intraday` checks live quotes. Run by hand, it works even when the market is closed.
+   - `tests` checks the math with sample data.
+4. Click the run to watch it. A green tick means it worked. The summary at the
+   bottom of a run lists any problems.
+
+## Free limits it respects
+
+| Source | What it provides | Free limit | What the scanner uses |
+|---|---|---|---|
+| SEC EDGAR | 10 years of financials, every company | 10 requests/second, name and email required | 4 per second |
+| Finnhub | live quotes, share counts, industry, 52-week high | 60 calls/minute | 55 per minute |
+| Massive (formerly Polygon.io) | every US stock's daily close in one call | 5 calls/minute, end-of-day only, 2 years of history | 4 per minute, 3 calls a night |
+| GitHub Actions | runs the jobs | unlimited minutes for public repositories | about 1.5 to 2.5 hours a week |
+
+Failed requests are retried politely (waiting longer each time). If one source
+fails, the run logs it and carries on with the rest.
+
+## Honest limits
+
+- **SEC years are calendar years.** The SEC's whole-market "frames" pick the yearly
+  number that best fits each calendar year. Companies whose fiscal year ends mid-year
+  can have a gap, and a company with too few years is simply skipped.
+- **Tag variations.** Companies label the same number in different ways. The scanner
+  checks the common ones (listed in `scanner/sec.py`) but can still miss an unusual
+  label. Banks often report no revenue or capital-spending figure: missing capital
+  spending counts as zero (changeable in settings), and missing revenue skips the size test.
+- **US-format filers only.** Foreign companies that report under international rules
+  (IFRS, for example many ADRs) aren't in the SEC's US-GAAP data, so they aren't graded.
+- **Negative equity.** Companies with negative shareholders' equity (often from big
+  buybacks) fail the return-on-equity test, because the ratio means nothing then.
+- **Intrinsic value is a rough, mechanical estimate.** It ignores cash and debt on the
+  balance sheet and knows nothing about the business's moat. That's Warren's job.
+- **Timing.** GitHub's schedules use UTC and can start 5 to 30 minutes late, and
+  occasionally skip a run when GitHub is busy. Massive's free plan has each day's
+  prices from about 8:15 PM New York time.
+- **Surprise market closures** (like a national day of mourning) aren't known in
+  advance: add the date to `extra_closed_days` in `settings.toml`.
+- GitHub pauses schedules in a repository with no activity for 60 days. The scanner's
+  own weekly save counts as activity, so this shouldn't happen while it's running.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `settings.toml` | every threshold, with notes |
+| `run.py` | starts a job: `python run.py weekly`, `nightly` or `intraday` |
+| `scanner/` | the code (grading, valuation, flags, data sources) |
+| `tests/` | checks of the math using made-up sample data |
+| `data/` | the quality list, current alerts and alert history |
+| `ALERTS.md` | the current flags, for you and Warren |
+| `setup/scanner.yml` | a copy of the GitHub schedule file (the live one is `.github/workflows/scanner.yml`) |
+
+## Running it on your own computer (optional)
+
+```
+pip install -r requirements-dev.txt
+python -m pytest -q
+SEC_USER_AGENT="Your Name you@example.com" FINNHUB_API_KEY=... python run.py weekly
+```
