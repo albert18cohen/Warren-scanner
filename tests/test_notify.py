@@ -105,10 +105,11 @@ def test_watch_items_wait_for_one_daily_email(tmp_path, settings, sent):
     run(tmp_path, [], MON_10AM, settings)
     run(tmp_path, [flag("KO", "down_1d", 80), flag("PEP", "near_buy", 70)], MON_11AM, settings)
     assert sent == []
-    assert notify.send_watch_email(tmp_path, MON_3PM, settings) is None     # before 4:30 PM
-    assert notify.send_watch_email(tmp_path, MON_440PM, settings) == 2
+    assert notify.send_watch_email(tmp_path, MON_10AM, settings) is None    # before noon
+    assert notify.send_watch_email(tmp_path, MON_3PM, settings) == 2         # the noon slot
     assert sent[0][0].startswith("Watch list Mon Dec 7: 2 stocks dropped or getting close: PEP, KO")
-    assert notify.send_watch_email(tmp_path, MON_440PM, settings) is None    # once a day
+    assert notify.send_watch_email(tmp_path, MON_3PM, settings) is None      # once per slot
+    assert notify.send_watch_email(tmp_path, MON_440PM, settings) == 0       # 4:30 slot: nothing new
     run(tmp_path, [flag("KO", "down_1d", 80)], TUE_10AM, settings)          # still the same drop
     assert notify.send_watch_email(tmp_path, datetime(2026, 12, 8, 21, 40, tzinfo=timezone.utc),
                                    settings) == 0                          # nothing new: no email

@@ -34,7 +34,8 @@ from Finnhub and estimates a conservative **intrinsic value per share**:
 Results go to `data/quality_list.json`. Companies that failed just one test are
 listed in `data/near_misses.json`, in case you want to look at them.
 
-**Job 2: nightly whole-market check** (Tuesday to Saturday about 1 AM New York time)
+**Job 2: nightly whole-market check** (weeknights about 8:40 PM New York time, soon after
+Massive has the day's prices; a 1 AM backup run does nothing if the first one worked)
 Downloads the closing price of every US stock from Massive in one request for each of
 three days: the latest trading day, the day before, and about a month earlier.
 It flags a quality-list stock that:
@@ -42,9 +43,13 @@ It flags a quality-list stock that:
 - fell 20% or more over about a month, or
 - closed at or below its buy-below price.
 
-**Job 3: market-hours check** (every 30 minutes, 9:30 AM to 4 PM New York time, weekdays)
-Gets a live Finnhub quote for every quality-list stock and flags any that is
-at or below its buy-below price, or down 10% or more today. It does nothing on
+**Job 3: market-hours watcher** (weekdays from the open to the close, New York time)
+One long run checks a live Finnhub quote for every quality-list stock about every
+10 minutes (a full pass takes about 5 minutes on Finnhub's free limit), so it doesn't
+depend on GitHub starting a run on time. It flags any stock that is at or below its
+buy-below price, down 10% or more today, or within 10% of its buy-below price, and it
+sends the noon and after-close watch emails. GitHub stops runs after 6 hours, so each
+run stops itself in time and the next scheduled one carries on. It does nothing on
 weekends and market holidays.
 
 ## Alerts
@@ -57,8 +62,8 @@ weekends and market holidays.
   1. **Act now**, sent the run it happens, all new items in ONE email: a quality stock
      at or below its buy-below price (later also: insider buying after a drop, a new
      report that changes the grade or price, or the scanner itself breaking).
-  2. **Watch**, ONE email a day after the close (about 4:30 PM New York), only if
-     something is new: 10%+ one-day or 20%+ one-month drops still above buy-below,
+  2. **Watch**, one email at noon and one after the close (about 4:30 PM New York),
+     each only if something is new: 10%+ one-day or 20%+ one-month drops still above buy-below,
      and stocks within 10% of their buy-below price.
   3. **Everything else** goes in the **Sunday digest** (DIGEST.md plus one email):
      who joined or left the quality list, what's closest to buy-below, everything flagged.
@@ -131,7 +136,10 @@ fails, the run logs it and carries on with the rest.
 - **Intrinsic value is a rough, mechanical estimate.** It ignores cash and debt on the
   balance sheet and knows nothing about the business's moat. That's Warren's job.
 - **Timing.** GitHub's schedules use UTC and can start 5 to 30 minutes late, and
-  occasionally skip a run when GitHub is busy. Massive's free plan has each day's
+  occasionally skip a run when GitHub is busy. That's why the market-hours watcher is
+  one long run with two backups, and the nightly check has a 1 AM backup. A run you
+  start by hand during market hours can bump a waiting watcher run, so it's best to
+  start runs by hand outside market hours. Massive's free plan has each day's
   prices from about 8:15 PM New York time.
 - **Surprise market closures** (like a national day of mourning) aren't known in
   advance: add the date to `extra_closed_days` in `settings.toml`.

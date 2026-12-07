@@ -100,7 +100,7 @@ def record_run(data_dir: Path, root: Path, source: str, flags: list[dict], *, ch
     result = notify.process_run(data_dir, flags, now, settings, extra_closed)
     write_json(alerts_path, alerts)
     (root / "ALERTS.md").write_text(render_markdown(alerts), encoding="utf-8")
-    log.info("%s: %d flags, %d emailed now, %d queued for the daily watch email%s; %d stocks checked",
+    log.info("%s: %d flags, %d emailed now, %d queued for the next watch email%s; %d stocks checked",
              source, len(flags), len(result["emailed"]), len(result["queued"]),
              " (first run: starting point)" if result["baseline"] else "", checked)
     return flags

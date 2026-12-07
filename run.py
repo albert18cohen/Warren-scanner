@@ -3,7 +3,8 @@
     python run.py weekly      # Job 1: grade the whole market (Sunday night)
     python run.py nightly     # Job 2: whole-market drop check (about 1 AM New York)
     python run.py intraday    # Job 3: market-hours check (every 30 minutes)
-    python run.py notify      # the one daily "watch" email, after the close
+    python run.py watch       # market hours: checks every ~10 minutes from open to close
+    python run.py notify      # send a due "watch" email now (normally the watcher does it)
 
 Add --force to run the market-hours check even when the market is closed.
 """
@@ -34,7 +35,7 @@ def _summary(lines: list[str]) -> None:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("job", choices=["weekly", "nightly", "intraday", "notify"])
+    parser.add_argument("job", choices=["weekly", "nightly", "intraday", "watch", "notify"])
     parser.add_argument("--force", action="store_true", help="intraday: run even if the market is closed")
     args = parser.parse_args(argv)
 
@@ -61,8 +62,19 @@ def main(argv=None) -> int:
             key = secret("MASSIVE_API_KEY")
             if not key:
                 raise jobs.JobFailed("MASSIVE_API_KEY secret is missing.")
-            new = jobs.run_nightly(settings, data_dir, ROOT, massive_mod.make_client(key, settings), now, problems)
-            headline = f"Nightly check done: {len(new)} current flags (see ALERTS.md)."
+            new = jobs.run_nightly(settings, data_dir, ROOT, massive_mod.make_client(key, settings), now,
+                                   problems, force=args.force)
+            # Backup for the after-close watch email, in case the watcher didn't run.
+            notify.send_watch_email(data_dir, now, settings)
+            headline = ("Nightly check: already done for these prices." if new is None
+                        else f"Nightly check done: {len(new)} current flags (see ALERTS.md).")
+        elif args.job == "watch":
+            from scanner import watch
+            key = secret("FINNHUB_API_KEY")
+            if not key:
+                raise jobs.JobFailed("FINNHUB_API_KEY secret is missing.")
+            passes = watch.run_watch(settings, data_dir, ROOT, finnhub_mod.make_client(key, settings))
+            headline = f"Market-hours watch done: {passes} checks."
         elif args.job == "notify":
             sent = jobs.run_notify(settings, data_dir, now, force=args.force)
             headline = ("No watch email (not time yet, already sent, or not a trading day)." if sent is None
@@ -82,7 +94,7 @@ def main(argv=None) -> int:
         handled = notify.health_failed(data_dir, args.job, str(exc), now, settings)
         return 0 if handled and os.environ.get("GITHUB_TOKEN") else 1
 
-    if args.job != "notify":
+    if args.job not in ("notify", "watch"):
         notify.health_ok(data_dir, args.job)
 
     log.info(headline)

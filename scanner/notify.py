@@ -5,8 +5,8 @@ Each email is a GitHub Issue (GitHub emails it to you). Three tiers:
   act_now  - one email per run, only for NEW items: at or below buy-below,
              insider buying after a drop, a report that changes grade or price,
              or the scanner itself breaking.
-  watch    - collected and sent in ONE email a day after the close, only if
-             something is new: big drops still above buy-below, stocks getting
+  watch    - collected and sent in one email at set times (midday and after the
+             close), only if something is new: big drops still above buy-below, stocks getting
              close to buy-below, new reports from quality companies.
   digest   - everything else, in the Sunday digest.
 
@@ -268,28 +268,31 @@ def send_watch_email(data_dir: Path, now: datetime, settings: dict, extra=frozen
     st = load_state(data_dir)
     local = now.astimezone(NY)
     today = local.date()
-    hh, mm = (int(x) for x in settings["alerts"]["watch_email_time"].split(":"))
+    slots = sorted(settings["alerts"]["watch_email_times"])
+    due = [t for t in slots if local.strftime("%H:%M") >= t]
+    slot = f"{today.isoformat()} {due[-1]}" if due else None
     if not force:
-        if (local.hour, local.minute) < (hh, mm):
-            log.info("Too early for the daily watch email (%s New York).", local.strftime("%H:%M"))
+        if slot is None:
+            log.info("Too early for a watch email (%s New York).", local.strftime("%H:%M"))
             return None
-        if st["last_watch_email"] == today.isoformat():
-            log.info("Daily watch email already sent today.")
+        if st.get("last_watch_slot") == slot:
+            log.info("The %s watch email was already handled.", due[-1])
             return None
     resolve_old(st, today, settings, extra)
     keys = [k for k in dict.fromkeys(st["watch_queue"]) if k in st["active"]
             and st["active"][k]["tier"] == "watch"]
     if not keys:
-        log.info("Nothing new to watch today; no email.")
+        log.info("Nothing new to watch; no email.")
         st["watch_queue"] = []
+        st["last_watch_slot"] = slot or st.get("last_watch_slot")
         save_state(data_dir, st)
         return 0
     rows = [st["active"][k]["flag"] for k in keys]
     rows.sort(key=lambda f: f.get("vs_buy_below") if f.get("vs_buy_below") is not None else 9)
     when = local.strftime("%a %b %-d")
     title = f"Watch list {when}: {_plural(len(rows), 'stock')} dropped or getting close: {_names(rows)}"
-    intro = ("Not at buy-below yet, but worth knowing about. One email a day, after the close, "
-             "only when something is new. Closest to buy-below first.")
+    intro = ("Not at buy-below yet, but worth knowing about: new since the last watch email, "
+             "closest to buy-below first.")
     body = "\n".join([intro, ""] + _blocks(rows) + _footer(_owner(settings)))
     result = _send(title, body, settings)
     if result is False:
@@ -300,6 +303,7 @@ def send_watch_email(data_dir: Path, now: datetime, settings: dict, extra=frozen
         st["active"][k]["emailed"] = stamp if result else "off"
     st["watch_queue"] = []
     st["last_watch_email"] = today.isoformat()
+    st["last_watch_slot"] = slot or st.get("last_watch_slot")
     save_state(data_dir, st)
     return len(rows)
 

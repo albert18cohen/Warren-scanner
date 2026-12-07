@@ -4,10 +4,13 @@ name: Warren scanner
 
 on:
   schedule:
-    - cron: "0 3 * * 1"          # Job 1, weekly grading: Sunday 10 PM New York (11 PM in summer)
-    - cron: "0 6 * * 2-6"        # Job 2, nightly check: Tue-Sat 1 AM New York (2 AM in summer)
-    - cron: "2,32 13-21 * * 1-5" # Job 3, market hours: every 30 min; the script skips closed times
-    - cron: "41 20,21 * * 1-5"   # Daily watch email: sent once, at or after 4:30 PM New York
+    # Times are a few minutes off the hour on purpose: GitHub is busiest on the hour.
+    - cron: "17 3 * * 1"         # Job 1, weekly grading: Sunday 10:17 PM New York (11:17 PM in summer)
+    - cron: "37 1 * * 2-6"       # Job 2, nightly check: Mon-Fri 8:37 PM New York (9:37 PM in summer),
+                                 #   once the day's prices are ready (about 8:15 PM)
+    - cron: "7 6 * * 2-6"        # Job 2 backup: 1:07 AM; does nothing if 8:37 PM already ran
+    - cron: "23 13,16,19 * * 1-5" # Job 3, market-hours watcher: each run checks every ~10 minutes
+                                 #   for up to about 5h35m, and the next one carries on
   workflow_dispatch:             # the "Run workflow" button
     inputs:
       job:
@@ -15,7 +18,7 @@ on:
         required: true
         default: intraday
         type: choice
-        options: [weekly, nightly, intraday, notify, tests]
+        options: [weekly, nightly, watch, intraday, notify, tests]
 
 permissions:
   contents: write   # save ALERTS.md and data/ back to the repository
@@ -28,21 +31,19 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 355   # the market-hours watcher runs for up to about 5h35m
     steps:
       - name: Pick the job
         id: pick
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "job=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 3 * * 1" ]; then
+          elif [ "${{ github.event.schedule }}" = "17 3 * * 1" ]; then
             echo "job=weekly" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 6 * * 2-6" ]; then
+          elif [ "${{ github.event.schedule }}" = "37 1 * * 2-6" ] || [ "${{ github.event.schedule }}" = "7 6 * * 2-6" ]; then
             echo "job=nightly" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "41 20,21 * * 1-5" ]; then
-            echo "job=notify" >> "$GITHUB_OUTPUT"
           else
-            echo "job=intraday" >> "$GITHUB_OUTPUT"
+            echo "job=watch" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/checkout@v4
@@ -70,7 +71,7 @@ jobs:
           MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ steps.pick.outputs.job }}" != "watch" ]; then
             python run.py ${{ steps.pick.outputs.job }} --force
           else
             python run.py ${{ steps.pick.outputs.job }}

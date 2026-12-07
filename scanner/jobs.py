@@ -186,7 +186,7 @@ def _closes_for(massive, day, extra_closed, problems: Problems, step_back: int =
 
 
 def run_nightly(settings: dict, data_dir: Path, root: Path, massive, now: datetime,
-                problems: Problems) -> list[dict]:
+                problems: Problems, force: bool = False) -> list[dict] | None:
     extra = parse_extra_closed(settings["calendar"]["extra_closed_days"])
     stocks = _load_quality(data_dir)
     if not stocks:
@@ -196,6 +196,10 @@ def run_nightly(settings: dict, data_dir: Path, root: Path, massive, now: dateti
     ready = local.hour > 20 or (local.hour == 20 and local.minute >= 15)
     target = local.date() if (ready and is_trading_day(local.date(), extra)) \
         else previous_trading_day(local.date(), extra)
+    done = (read_json(data_dir / "alerts.json", {}).get("nightly") or {}).get("price_date")
+    if done == target.isoformat() and not force:
+        log.info("Prices for %s were already checked (this is the backup run). Nothing to do.", target)
+        return None
 
     latest_day, latest = _closes_for(massive, target, extra, problems)
     if latest_day is None:
