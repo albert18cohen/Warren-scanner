@@ -107,6 +107,27 @@ bank = 0.08
 insurer = 0.15
 broker = 0.05
 
+[insiders]
+# Insiders (officers, directors, 10% owners) buying their own company's stock with
+# their own money on the open market (SEC Form 4, code P). Grants, option exercises
+# and sales are ignored. Only quality-list companies are checked.
+enabled = true
+# Ignore purchases smaller than this in total (one filing).
+min_purchase_value = 50000
+# "After a drop" (emailed right away) = the price is at least this far below the
+# 52-week high, or the stock is already flagged for a drop or near/below buy-below.
+# Otherwise it goes in the daily watch email.
+drop_from_high = 0.20
+
+[berkshire]
+# Berkshire Hathaway's quarterly 13F (its US stock holdings), checked about once an
+# hour during the watcher's day. Changes are listed in ALERTS.md and the digest; a
+# quality-list stock Berkshire bought goes in the watch email.
+enabled = true
+check_every_minutes = 60
+# Ignore position changes smaller than this.
+min_change = 0.05
+
 [nightly]
 # Flag a quality stock that fell at least this much in one day...
 one_day_drop = 0.10
@@ -164,10 +185,11 @@ save_every_minutes = 60
 [alerts]
 # HOW EMAILS WORK (each email is a GitHub Issue, which GitHub emails to you):
 #  1. Act now - one email per run, only when something NEW is at or below its
-#     buy-below price (later also: insider buying after a drop, a new report
-#     that changes the grade or price, or a scanner breakdown).
+#     buy-below price, an insider bought after a drop, a new report changes the
+#     grade or price, or the scanner broke.
 #  2. Watch - one email at midday and one after the close, only if something new:
-#     big drops that are still above buy-below, and stocks getting close.
+#     big drops that are still above buy-below, stocks getting close, new reports,
+#     insider buying, and Berkshire buying a quality-list stock.
 #  3. Everything else waits for the Sunday digest.
 # ALERTS.md always shows every current flag, whatever its tier.
 #

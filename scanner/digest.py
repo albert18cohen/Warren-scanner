@@ -72,6 +72,10 @@ def build(data_dir: Path, quality: dict, previous: dict, now: datetime, settings
                       f"{notify.TIER_TEXT.get(e['tier'], 'Emailed right away')} | {e['first_seen']} | {e['last_seen']} |")
     else:
         md.append("Nothing.")
+    from .alerts import berkshire_lines
+    bl = berkshire_lines(read_json(data_dir / "berkshire.json", {}))
+    if bl:
+        md += [""] + bl[:-1]
     problems = quality.get("problems") or []
     md += ["", "## Scanner health", "",
            f"Weekly grading reported {len(problems)} problems." if problems else "No problems reported."]

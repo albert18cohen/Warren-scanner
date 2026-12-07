@@ -31,8 +31,9 @@ def load_sample(name):
 class FakeSecClient:
     """Answers like data.sec.gov, from tests/sample_data. Unknown frames -> 404."""
 
-    def __init__(self, fail_tags=(), submissions=None, companyfacts=None, feeds=None):
+    def __init__(self, fail_tags=(), submissions=None, companyfacts=None, feeds=None, archives=None):
         self.submissions = submissions or {}
+        self.archives = archives or {}     # full URL -> dict (JSON) or str (text)
         self.companyfacts = companyfacts or {}
         self.feeds = feeds or {}          # form type -> atom text
         self.frames = load_sample("sec_frames.json")
@@ -42,6 +43,10 @@ class FakeSecClient:
 
     def get_json(self, url, params=None):
         self.calls.append(url)
+        if "/Archives/" in url:
+            if url in self.archives:
+                return self.archives[url]
+            raise HttpError("not found: HTTP 404", 404)
         if url.endswith("company_tickers.json"):
             return self.tickers
         if "/companyfacts/" in url:
@@ -66,6 +71,10 @@ class FakeSecClient:
 
     def get_text(self, url, params=None):
         self.calls.append(url)
+        if "/Archives/" in url:
+            if url in self.archives:
+                return self.archives[url]
+            raise HttpError("not found: HTTP 404", 404)
         if params and params.get("start", "0") != "0":
             return EMPTY_FEED
         return self.feeds.get(params["type"], EMPTY_FEED)
@@ -75,15 +84,16 @@ EMPTY_FEED = '<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"></f
 
 
 def atom_feed(entries):
-    """entries: (form, cik, accession, company)"""
+    """entries: (form, cik, accession, company[, role])"""
+    entries = [e if len(e) == 5 else (*e, "Filer") for e in entries]
     body = "".join(
-        f'<entry><title>{form} - {name} ({cik:010d}) (Filer)</title>'
+        f'<entry><title>{form} - {name} ({cik:010d}) ({role})</title>'
         f'<link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace("-", "")}/{acc}-index.htm"/>'
         f'<summary type="html">Filed: 2026-12-07 AccNo: {acc}</summary>'
         f'<updated>2026-12-07T16:05:12-05:00</updated>'
         f'<category scheme="https://www.sec.gov/" label="form type" term="{form}"/>'
         f'<id>urn:tag:sec.gov,2008:accession-number={acc}</id></entry>'
-        for form, cik, acc, name in entries)
+        for form, cik, acc, name, role in entries)
     return f'<?xml version="1.0" encoding="ISO-8859-1" ?><feed xmlns="http://www.w3.org/2005/Atom"><title>Latest Filings</title>{body}</feed>'
 
 

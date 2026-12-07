@@ -355,7 +355,7 @@ def run_notify(settings: dict, data_dir: Path, now: datetime, force: bool = Fals
 def run_filings(settings: dict, data_dir: Path, root: Path, sec_client, now: datetime,
                 problems: Problems) -> list[dict]:
     """Read new 10-Q/10-K/8-K filings from quality-list companies. Returns new flags."""
-    from . import filings, quarterly
+    from . import filings, insiders, quarterly
 
     qpath = data_dir / "quality_list.json"
     ql = read_json(qpath, {})
@@ -375,9 +375,21 @@ def run_filings(settings: dict, data_dir: Path, root: Path, sec_client, now: dat
     else:
         latest = latest_complete_fiscal_year(now)
         years = list(range(latest - settings["quality"]["years_of_history"] + 1, latest + 1))
+        closes = read_json(data_dir / "prices.json", {}).get("closes") or {}
+        active = read_json(data_dir / "notify_state.json", {}).get("active") or {}
         for f in new:
             stock = by_cik.get(f["cik"])
             if not stock or f["form"].endswith("/A"):
+                continue
+            if f["form"] == "4":
+                ins = settings.get("insiders", {})
+                if not ins.get("enabled"):
+                    continue
+                form = insiders.fetch_form4(sec_client, f["cik"], f["accession"], problems)
+                if form:
+                    t = stock["ticker"]
+                    dropped = any(k.startswith(t + "|") and k.split("|")[1] in DROP_REASONS for k in active)
+                    found += insiders.flags_for(stock, f, form, ins, closes.get(t), dropped, now)
                 continue
             if f["form"].startswith("8-K"):
                 items = filings.earnings_items(sec_client, f["cik"], f["accession"], problems)
@@ -405,9 +417,12 @@ def run_filings(settings: dict, data_dir: Path, root: Path, sec_client, now: dat
         if found:
             write_json(qpath, ql)
 
+    if not first:
+        found += check_berkshire(settings, data_dir, sec_client, ql.get("stocks", []), now, problems)
+
     st["started"] = st.get("started") or stamp
     st["last_run"] = stamp
-    st["seen"] = ([f["accession"] for f in new] + st.get("seen", []))[:3000]
+    st["seen"] = ([f["accession"] for f in new] + st.get("seen", []))[:8000]
     write_json(spath, st)
 
     # ALERTS.md lists new reports for 3 days; each one is emailed once.
@@ -416,6 +431,79 @@ def run_filings(settings: dict, data_dir: Path, root: Path, sec_client, now: dat
     keep = [f for f in (alerts_now.get("filings") or {}).get("flags", []) if f.get("timestamp", "") >= cutoff]
     alerts.record_run(data_dir, root, "filings", keep + found, checked=len(by_cik), problems=problems,
                       now=now, settings=settings)
+    return found
+
+
+DROP_REASONS = {"down_1d", "down_1m", "near_buy", "below_buy"}
+
+
+def check_berkshire(settings: dict, data_dir: Path, sec_client, stocks: list[dict], now: datetime,
+                    problems: Problems) -> list[dict]:
+    """About once an hour, look for a new Berkshire 13F. Returns flags for quality-list
+    stocks Berkshire bought (watch email) or sold (Sunday digest)."""
+    from . import berkshire
+    b = settings.get("berkshire", {})
+    if not b.get("enabled"):
+        return []
+    path = data_dir / "berkshire.json"
+    st = read_json(path, {})
+    last = st.get("checked_at")
+    if last and (now - datetime.fromisoformat(last)).total_seconds() < b["check_every_minutes"] * 60:
+        return []
+    st["checked_at"] = now.isoformat()
+    filings_ = berkshire.latest_13f_filings(sec_client, problems)
+    stamp = now.astimezone(NY).strftime("%Y-%m-%d %H:%M %Z")
+    if not filings_ or filings_[0]["accession"] == st.get("latest_accession"):
+        write_json(path, st)
+        return []
+    newest = filings_[0]
+    found: list[dict] = []
+    if not st.get("holdings"):
+        # First look: compare the latest two full 13Fs, as a starting point (no email).
+        full = [f for f in filings_ if f["form"] == "13F-HR"]
+        if not full:
+            write_json(path, st)
+            return []
+        cur = berkshire.fetch_holdings(sec_client, full[0]["accession"], problems)
+        prev = berkshire.fetch_holdings(sec_client, full[1]["accession"], problems) if len(full) > 1 else None
+        if cur is None:
+            write_json(path, st)
+            return []
+        changes = berkshire.compare(prev, cur, b["min_change"]) if prev is not None else []
+        st.update(holdings=cur, changes=changes, filing=full[0], baseline=True)
+    else:
+        cur = berkshire.fetch_holdings(sec_client, newest["accession"], problems)
+        if cur is None:
+            write_json(path, st)
+            return []
+        if newest["form"] == "13F-HR/A":
+            changes = [{"cusip": c, "name": h["name"], "change": "disclosed", "shares": h["shares"],
+                        "old_shares": 0, "pct": None} for c, h in cur.items() if c not in st["holdings"]]
+            st["holdings"] = {**st["holdings"], **cur}
+        else:
+            changes = berkshire.compare(st["holdings"], cur, b["min_change"])
+            st["holdings"] = cur
+        st.update(changes=changes, filing=newest, baseline=False)
+        link = (f"https://www.sec.gov/Archives/edgar/data/{berkshire.BERKSHIRE_CIK}/"
+                f"{newest['accession'].replace('-', '')}/")
+        from .flags import _quality
+        for ticker, c in berkshire.match_quality(changes, stocks).items():
+            stock = next(s for s in stocks if s["ticker"] == ticker)
+            buy = c["change"] in ("new", "added", "disclosed")
+            found.append({"ticker": ticker, "name": stock.get("name", ""), "cik": stock.get("cik"),
+                          "price": None, "intrinsic_value": stock.get("intrinsic_value"),
+                          "buy_below": stock.get("buy_below"), "vs_buy_below": None,
+                          "valuation_note": stock.get("valuation_note"), "quality": _quality(stock),
+                          "timestamp": stamp, "source": "filings",
+                          "reason": "berkshire_buy" if buy else "berkshire_sell",
+                          "detail": (f"Berkshire Hathaway {berkshire.describe(c)}, in its 13F for the "
+                                     f"quarter ending {newest['period']} (filed {newest['filed']})"),
+                          "key_suffix": newest["accession"], "filing_link": link})
+    st["latest_accession"] = newest["accession"]
+    st["updated_at"] = stamp
+    write_json(path, st)
+    log.info("Berkshire 13F %s: %d changes, %d on the quality list", newest["accession"],
+             len(st.get("changes", [])), len(found))
     return found
 
 

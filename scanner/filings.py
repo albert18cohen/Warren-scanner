@@ -1,11 +1,13 @@
 """Reads new SEC reports from quality-list companies the moment they're filed.
 
 Every few minutes it reads EDGAR's "latest filings" feed (one request per form type)
-for 10-Q, 10-K and 8-K filings. For a quality-list company:
+for 10-Q, 10-K, 8-K and Form 4 filings. For a quality-list company:
   - 8-K with Item 2.02 (an earnings press release): noted right away. Press releases
     aren't in SEC's structured data, so the numbers arrive with the 10-Q/10-K.
   - 10-Q / 10-K: downloads the company's structured data, compares this year to date
     with a year earlier, regrades it and recomputes its value and buy-below price.
+  - Form 4: open-market purchases by insiders (see insiders.py).
+It also checks Berkshire Hathaway's 13F filings about once an hour (see berkshire.py).
 """
 from __future__ import annotations
 
@@ -23,7 +25,7 @@ log = get_logger()
 
 FEED_URL = "https://www.sec.gov/cgi-bin/browse-edgar"
 ATOM = "{http://www.w3.org/2005/Atom}"
-FORMS = ("10-Q", "10-K", "8-K")
+FORMS = ("10-Q", "10-K", "8-K", "4")
 
 
 def feed_params(form: str, start: int = 0) -> dict:
@@ -49,21 +51,29 @@ def parse_feed(xml_text: str) -> list[dict]:
     return out
 
 
-def fetch_new(client, seen: set[str], problems: Problems, max_pages: int = 5) -> list[dict]:
-    """New filings (not in `seen`) of the watched form types, newest first."""
+def fetch_new(client, seen: set[str], problems: Problems, max_pages: int = 5,
+              forms: tuple[str, ...] = FORMS) -> list[dict]:
+    """New filings (not in `seen`) of the watched form types, newest first.
+    For Form 4 (insider trades) only the company's own entry is kept (each Form 4 is
+    listed twice: once for the company, once for the insider)."""
     out = []
-    for form in FORMS:
-        for page in range(max_pages):
+    for form in forms:
+        pages = max_pages * 2 if form == "4" else max_pages
+        for page in range(pages):
             try:
                 text = client.get_text(FEED_URL, feed_params(form, page * 100))
             except HttpError as exc:
                 problems.add(f"SEC latest-filings feed ({form}): {exc}")
                 break
-            entries = [e for e in parse_feed(text) if e["form"] in (form, form + "/A")]
+            raw = parse_feed(text)
+            entries = [e for e in raw if e["form"] in (form, form + "/A")
+                       and (form != "4" or "(Issuer)" in e["title"])]
             fresh = [e for e in entries if e["accession"] not in seen]
             out += fresh
-            if len(entries) < 100 or len(fresh) < len(entries):
-                break     # reached filings we've already seen
+            # The feed can mix in other form types that start the same way; page on
+            # until a page is short or reaches filings we've already seen.
+            if len(raw) < 100 or len(fresh) < len(entries):
+                break
     return out
 
 

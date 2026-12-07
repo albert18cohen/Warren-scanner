@@ -67,6 +67,15 @@ One long run that, about every 10 minutes:
   the quality tests or moves the buy-below price by 10% or more, that's an act-now
   email; otherwise it goes in the next watch email. An 8-K earnings press release
   (Item 2.02) is noted right away; its full numbers arrive with the 10-Q or 10-K.
+- **spots insiders buying** (SEC Form 4, code P): an officer, director or 10% owner of a
+  quality-list company buying at least $50,000 of stock on the open market with their
+  own money. If the price is 20% or more below its 52-week high, or the stock is already
+  flagged for a drop or for being near its buy-below price, that's an act-now email;
+  otherwise it goes in the watch email. Grants, option exercises and sales are ignored.
+- **checks Berkshire Hathaway's 13F** about once an hour. When a new one appears, its
+  changes (new positions, additions, reductions, exits of 5% or more) are listed in
+  ALERTS.md and the digest, and a quality-list stock Berkshire bought goes in the
+  watch email. Holdings are matched to the list by company name.
 - **checks a live Finnhub price** for every quality-list stock while the market is open
   (a full pass takes about 5 minutes on Finnhub's free limit), flagging any at or below
   its buy-below price, down 10% or more today, or within 10% of its buy-below price;
@@ -84,11 +93,12 @@ so each run stops itself in time and the next scheduled one carries on.
 - **Emails** (each one is a GitHub Issue, which GitHub emails to you). Few emails,
   but nothing worth acting on is missed:
   1. **Act now**, sent the run it happens, all new items in ONE email: a quality stock
-     at or below its buy-below price (later also: insider buying after a drop, a new
-     report that changes the grade or price, or the scanner itself breaking).
+     at or below its buy-below price, an insider buying after a drop, a new report
+     that changes the grade or price, or the scanner itself breaking.
   2. **Watch**, one email at noon and one after the close (about 4:30 PM New York),
      each only if something is new: 10%+ one-day or 20%+ one-month drops still above buy-below,
-     and stocks within 10% of their buy-below price.
+     stocks within 10% of their buy-below price, new reports, insiders buying, and
+     Berkshire buying a quality-list stock.
   3. **Everything else** goes in the **Sunday digest** (DIGEST.md plus one email):
      who joined or left the quality list, what's closest to buy-below, everything flagged.
 
@@ -181,10 +191,11 @@ fails, the run logs it and carries on with the rest.
 | File | What it is |
 |---|---|
 | `settings.toml` | every threshold, with notes |
-| `run.py` | starts a job: `python run.py weekly`, `nightly` or `intraday` |
+| `run.py` | starts a job: `python run.py weekly`, `nightly`, `watch`, `intraday`, `filings` or `notify` |
 | `scanner/` | the code (grading, valuation, flags, data sources) |
 | `tests/` | checks of the math using made-up sample data |
-| `data/` | the quality list, current alerts and alert history |
+| `data/` | the quality list, current alerts, email state, latest prices, Berkshire's 13F |
+| `DIGEST.md` | the Sunday digest |
 | `ALERTS.md` | the current flags, for you and Warren |
 | `setup/scanner.yml` | a copy of the GitHub schedule file (the live one is `.github/workflows/scanner.yml`) |
 

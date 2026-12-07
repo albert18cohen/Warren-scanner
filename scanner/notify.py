@@ -7,7 +7,8 @@ Each email is a GitHub Issue (GitHub emails it to you). Three tiers:
              or the scanner itself breaking.
   watch    - collected and sent in one email at set times (midday and after the
              close), only if something is new: big drops still above buy-below, stocks getting
-             close to buy-below, new reports from quality companies.
+             close to buy-below, new reports from quality companies, insider buying,
+             Berkshire buying a quality-list stock.
   digest   - everything else, in the Sunday digest.
 
 The same stock + reason is never emailed twice while it lasts. It "resolves"
@@ -29,7 +30,7 @@ from .storage import read_json, write_json
 log = get_logger()
 
 ACT_NOW = {"below_buy", "insider_buy_after_drop", "filing_change", "health"}
-WATCH = {"down_1d", "down_1m", "near_buy", "new_report"}
+WATCH = {"down_1d", "down_1m", "near_buy", "new_report", "insider_buy", "berkshire_buy"}
 TIER_TEXT = {"act_now": "Emailed right away", "watch": "Daily watch email",
              "digest": "Sunday digest"}
 STATE_FILE = "notify_state.json"
@@ -102,6 +103,11 @@ REASON_SENTENCE = {
     "health": "part of the scanner stopped working",
     "new_report": "the company just filed a report",
     "filing_change": "its new report changes the scanner's grade or value",
+    "insider_buy": "an insider bought shares with their own money on the open market",
+    "insider_buy_after_drop": ("an insider bought shares with their own money on the open market after the "
+                               "price fell; the people who know the business best are buying"),
+    "berkshire_buy": "Berkshire Hathaway bought more",
+    "berkshire_sell": "Berkshire Hathaway sold",
 }
 
 

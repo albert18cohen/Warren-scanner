@@ -27,7 +27,7 @@ def _pct(v) -> str:
     return "n/a" if v is None else f"{v:+.1%}"
 
 
-def render_markdown(alerts: dict) -> str:
+def render_markdown(alerts: dict, berkshire_state: dict | None = None) -> str:
     updated = alerts.get("updated_at", "never")
     lines = [
         "# Warren scanner alerts",
@@ -62,6 +62,7 @@ def render_markdown(alerts: dict) -> str:
                 f"{REASON_TEXT[f['reason']]} | {f.get('detail', '')} | "
                 f"{notify.TIER_TEXT.get(f.get('tier') or notify.tier(f), '')} | {key} | {f.get('timestamp', run_at)} |")
         lines.append("")
+    lines += berkshire_lines(berkshire_state)
     lines += ["## Last runs", ""]
     for key, label in SOURCES.items():
         section = alerts.get(key) or {}
@@ -78,6 +79,25 @@ def render_markdown(alerts: dict) -> str:
         lines += ["", f"Quality list: {ql.get('count', 0)} companies, graded {ql.get('generated_at', '?')}."]
     lines.append("")
     return "\n".join(lines)
+
+
+def berkshire_lines(st: dict | None, limit: int = 25) -> list[str]:
+    """Berkshire Hathaway's latest 13F changes, for ALERTS.md and the digest."""
+    from . import berkshire
+    if not st or not st.get("filing"):
+        return []
+    f = st["filing"]
+    ch = st.get("changes") or []
+    out = [f"## Berkshire Hathaway's latest 13F", "",
+           f"Quarter ending {f.get('period') or '?'}, filed {f.get('filed', '?')} "
+           f"({len(st.get('holdings') or {})} US stock holdings). Source: SEC EDGAR, Berkshire's 13F.", ""]
+    if not ch:
+        out += ["No changes of 5% or more from the quarter before.", ""]
+        return out
+    out += [f"- **{c['name'].title()}:** {berkshire.describe(c)}" for c in ch[:limit]]
+    if len(ch) > limit:
+        out.append(f"- and {len(ch) - limit} more (data/berkshire.json)")
+    return out + [""]
 
 
 def record_run(data_dir: Path, root: Path, source: str, flags: list[dict], *, checked: int,
@@ -100,7 +120,8 @@ def record_run(data_dir: Path, root: Path, source: str, flags: list[dict], *, ch
 
     result = notify.process_run(data_dir, flags, now, settings, extra_closed)
     write_json(alerts_path, alerts)
-    (root / "ALERTS.md").write_text(render_markdown(alerts), encoding="utf-8")
+    (root / "ALERTS.md").write_text(render_markdown(alerts, read_json(data_dir / "berkshire.json", {})),
+                                    encoding="utf-8")
     log.info("%s: %d flags, %d emailed now, %d queued for the next watch email%s; %d stocks checked",
              source, len(flags), len(result["emailed"]), len(result["queued"]),
              " (first run: starting point)" if result["baseline"] else "", checked)

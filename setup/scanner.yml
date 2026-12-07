@@ -4,9 +4,13 @@ name: Warren scanner
 
 on:
   schedule:
-    - cron: "0 3 * * 1"          # Job 1, weekly grading: Sunday 10 PM New York (11 PM in summer)
-    - cron: "0 6 * * 2-6"        # Job 2, nightly check: Tue-Sat 1 AM New York (2 AM in summer)
-    - cron: "2,32 13-21 * * 1-5" # Job 3, market hours: every 30 min; the script skips closed times
+    # Times are a few minutes off the hour on purpose: GitHub is busiest on the hour.
+    - cron: "17 3 * * 1"         # Job 1, weekly grading: Sunday 10:17 PM New York (11:17 PM in summer)
+    - cron: "37 1 * * 2-6"       # Job 2, nightly check, backups: the watcher normally runs it at about
+    - cron: "7 6 * * 2-6"        #   8:20 PM New York; these do nothing if it already ran
+    - cron: "53 10 * * 1-5"      # All-day watcher, 6 AM to 10 PM New York: new reports, live prices,
+    - cron: "23 16 * * 1-5"      #   watch emails and the nightly check. Each run works for up to
+    - cron: "53 21 * * 1-5"      #   about 5h35m, then the next one carries on.
   workflow_dispatch:             # the "Run workflow" button
     inputs:
       job:
@@ -14,11 +18,11 @@ on:
         required: true
         default: intraday
         type: choice
-        options: [weekly, nightly, intraday, tests]
+        options: [weekly, nightly, watch, intraday, filings, notify, tests]
 
 permissions:
   contents: write   # save ALERTS.md and data/ back to the repository
-  issues: write     # open an issue (which emails you) for each new alert
+  issues: write     # open an issue (which emails you): at most one per run, batched
 
 concurrency:
   group: warren-scanner   # one job at a time, so saves never collide
@@ -27,22 +31,24 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 355   # the market-hours watcher runs for up to about 5h35m
     steps:
       - name: Pick the job
         id: pick
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "job=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 3 * * 1" ]; then
+          elif [ "${{ github.event.schedule }}" = "17 3 * * 1" ]; then
             echo "job=weekly" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 6 * * 2-6" ]; then
+          elif [ "${{ github.event.schedule }}" = "37 1 * * 2-6" ] || [ "${{ github.event.schedule }}" = "7 6 * * 2-6" ]; then
             echo "job=nightly" >> "$GITHUB_OUTPUT"
           else
-            echo "job=intraday" >> "$GITHUB_OUTPUT"
+            echo "job=watch" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the latest saved results, not the version from when the run was queued
 
       - uses: actions/setup-python@v5
         with:
@@ -65,22 +71,25 @@ jobs:
           MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ steps.pick.outputs.job }}" != "watch" ]; then
             python run.py ${{ steps.pick.outputs.job }} --force
           else
             python run.py ${{ steps.pick.outputs.job }}
           fi
 
       - name: Save results
-        if: steps.pick.outputs.job != 'tests'
+        if: always() && steps.pick.outputs.job != 'tests'
         run: |
           git config user.name "warren-scanner"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ALERTS.md data/
+          if [ -f DIGEST.md ]; then git add DIGEST.md; fi
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git commit -m "Scanner: ${{ steps.pick.outputs.job }} run $(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z')"
           for attempt in 1 2 3; do
-            git pull --rebase && git push && exit 0
+            # If someone saved at the same moment, keep this run's fresh results.
+            git pull --rebase -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep 10
           done
           echo "Could not save results after 3 tries."; exit 1

@@ -8,6 +8,10 @@ REASON_TEXT = {
     "near_buy": "Within reach of buy-below price",
     "new_report": "New report filed",
     "filing_change": "New report changes the grade or value",
+    "insider_buy": "Insider bought shares",
+    "insider_buy_after_drop": "Insider bought shares after a drop",
+    "berkshire_buy": "Berkshire Hathaway bought",
+    "berkshire_sell": "Berkshire Hathaway sold",
     "health": "Scanner problem",
 }
 
