@@ -48,7 +48,8 @@ def tier(flag: dict) -> str:
 
 
 def key(flag: dict) -> str:
-    return f"{flag['ticker']}|{flag['reason']}"
+    k = f"{flag['ticker']}|{flag['reason']}"
+    return f"{k}|{flag['key_suffix']}" if flag.get("key_suffix") else k
 
 
 def _money(v) -> str:
@@ -94,14 +95,13 @@ def _owner(settings: dict) -> str | None:
 
 
 REASON_SENTENCE = {
-    "below_buy": "Why: the price is at or below its buy-below price, which already includes "
-                 "the 30% margin of safety.",
-    "near_buy": "Why: it's getting close to its buy-below price.",
-    "down_1d": "Why: it fell sharply in one day. Worth asking whether the business got worse "
-               "or just the price.",
-    "down_1m": "Why: it has fallen sharply over about a month. Worth asking whether the business "
-               "got worse or just the price.",
-    "health": "Why: part of the scanner stopped working.",
+    "below_buy": "at or below its buy-below price, which already includes the 30% margin of safety",
+    "near_buy": "getting close to its buy-below price",
+    "down_1d": "fell sharply in one day; worth asking whether the business got worse or just the price",
+    "down_1m": "fell sharply over about a month; worth asking whether the business got worse or just the price",
+    "health": "part of the scanner stopped working",
+    "new_report": "the company just filed a report",
+    "filing_change": "its new report changes the scanner's grade or value",
 }
 
 
@@ -116,7 +116,7 @@ def _quality_line(q: dict | None) -> str:
         parts.append(f"free cash flow positive {yrs - q['negative_fcf_years']} of {yrs} years")
     if q.get("debt_to_earnings") is not None:
         parts.append(f"long-term debt {q['debt_to_earnings']:.1f}x a year's earnings")
-    return "Quality: " + ", ".join(parts) + "."
+    return ", ".join(parts)
 
 
 def _links(f: dict) -> str:
@@ -129,43 +129,63 @@ def _links(f: dict) -> str:
     return "Links: " + " · ".join(out)
 
 
-def _block(f: dict) -> list[str]:
-    """One short, plain block per stock."""
+def _why(f: dict) -> str:
+    text = REASON_SENTENCE.get(f["reason"], REASON_TEXT.get(f["reason"], f["reason"]))
+    if f["reason"] != "below_buy" and f.get("detail"):
+        text += f" ({f['detail']})"
+    return text[0].upper() + text[1:] + "."
+
+
+def _block(f: dict, also: list[dict] = ()) -> list[str]:
+    """One short, plain block per stock. GitHub joins plain lines into one paragraph,
+    so the facts go in a bulleted list."""
     name = f.get("name") or ""
-    head = f"### {f['ticker']}" + (f", {name}" if name else "")
+    lines = [f"### {f['ticker']}" + (f", {name}" if name else ""), ""]
     price, bb, iv, vs = f.get("price"), f.get("buy_below"), f.get("intrinsic_value"), f.get("vs_buy_below")
-    if price is None:
-        return [head, "", f.get("detail", ""), ""]
-    where = ""
-    if bb and vs is not None:
-        where = (f", {abs(vs):.1%} below its buy-below price of {_money(bb)}" if vs <= 0
-                 else f", {vs:.1%} above its buy-below price of {_money(bb)}")
     value = f" (scanner's value estimate {_money(iv)})" if iv else ""
-    lines = [head, "",
-             f"**{_money(price)}**{where}{value}.",
-             f"{REASON_SENTENCE.get(f['reason'], REASON_TEXT.get(f['reason'], ''))} "
-             f"Detail: {f.get('detail', '')}.",
-             ]
+    if price is not None:
+        where = ""
+        if bb and vs is not None:
+            where = (f", {abs(vs):.1%} below its buy-below price of {_money(bb)}" if vs <= 0
+                     else f", {vs:.1%} above its buy-below price of {_money(bb)}")
+        lines += [f"**{_money(price)}**{where}{value}.", ""]
+    elif bb:
+        lines += [f"Buy-below price before this report: **{_money(bb)}**{value}.", ""]
+    facts = [f"- **Why:** {_why(f)}"] + [f"- **Also:** {_why(o)}" for o in also]
     if not bb and f.get("valuation_note"):
-        lines.append(f"No buy-below price: {f['valuation_note']}.")
+        facts.append(f"- **No buy-below price:** {f['valuation_note']}.")
     q = _quality_line(f.get("quality"))
     if q:
-        lines.append(q)
+        facts.append(f"- **Quality:** {q}.")
     mo = moat.describe((f.get("quality") or {}).get("moat"))
     if mo:
-        lines.append(mo)
-    lines += [f"Seen: {f.get('timestamp', '')} ({SOURCE_TEXT.get(f.get('source'), f.get('source', ''))}).",
-              _links(f), ""]
-    return lines
+        facts.append(f"- **Moat footprint:** {mo.removeprefix('Moat footprint ')}")
+    if f.get("latest_report") and f["reason"] not in ("new_report", "filing_change"):
+        warn = f.get("report_warnings") or []
+        facts.append(f"- **Latest report:** {f['latest_report']}." + (
+            f" Worse than a year ago: {'; '.join(warn)}." if warn else ""))
+    src = SOURCE_TEXT.get(f.get("source"), f.get("source", ""))
+    facts.append(f"- **Seen:** {f.get('timestamp', '')}" + (f" ({src})" if src else ""))
+    links = _links(f)
+    if f.get("filing_link"):
+        links += f" · [The filing]({f['filing_link']})"
+    facts.append(f"- **{links.split(': ', 1)[0]}:** {links.split(': ', 1)[1]}")
+    return lines + facts + [""]
 
 
-SOURCE_TEXT = {"nightly": "closing price, Massive", "intraday": "live quote, Finnhub"}
+SOURCE_TEXT = {"nightly": "closing price, Massive", "intraday": "live quote, Finnhub",
+               "filings": "SEC EDGAR"}
 
 
 def _blocks(rows: list[dict]) -> list[str]:
-    out = []
+    """One block per stock, in the order given; a second reason for the same stock is
+    added to its block instead of repeating it."""
+    groups: dict[str, list[dict]] = {}
     for f in rows:
-        out += _block(f)
+        groups.setdefault(f["ticker"], []).append(f)
+    out = []
+    for fl in groups.values():
+        out += _block(fl[0], fl[1:])
     return out
 
 
@@ -240,12 +260,13 @@ def process_run(data_dir: Path, flags: list[dict], now: datetime, settings: dict
         all_buy = all(f["reason"] == "below_buy" for f in rows)
         what = "at or below buy-below" if all_buy else "to look at now"
         if baseline:
-            title = f"Starting point: {_plural(len(rows), 'stock')} already at or below buy-below: {_names(rows)}"
+            title = f"Starting point: {_plural(len({f['ticker'] for f in rows}), 'stock')} already at or below buy-below: {_names(rows)}"
             intro = ("Email alerts just started. These were already at or below their buy-below price, "
                      "so you hear about them once here. From now on you're only emailed about new ones.")
         else:
-            title = f"{_plural(len(rows), 'stock')} {what}: {_names(rows)}"
-            intro = "New since the last check, closest to a bargain first."
+            title = f"{_plural(len({f['ticker'] for f in rows}), 'stock')} {what}: {_names(rows)}"
+            intro = "New since the last check, closest to a bargain first." if all_buy \
+                else "New since the last check."
             if len(rows) >= settings["alerts"]["unusual_act_now_count"]:
                 intro += ("\n\n**That's unusually many at once.** With Buffett's approach this should be rare, "
                           "so it may mean bad data or a market-wide drop. Check each one before acting.")
@@ -290,7 +311,9 @@ def send_watch_email(data_dir: Path, now: datetime, settings: dict, extra=frozen
     rows = [st["active"][k]["flag"] for k in keys]
     rows.sort(key=lambda f: f.get("vs_buy_below") if f.get("vs_buy_below") is not None else 9)
     when = local.strftime("%a %b %-d")
-    title = f"Watch list {when}: {_plural(len(rows), 'stock')} dropped or getting close: {_names(rows)}"
+    what = "dropped or getting close" if all(f["reason"] in ("down_1d", "down_1m", "near_buy") for f in rows) \
+        else "to watch"
+    title = f"Watch list {when}: {_plural(len({f['ticker'] for f in rows}), 'stock')} {what}: {_names(rows)}"
     intro = ("Not at buy-below yet, but worth knowing about: new since the last watch email, "
              "closest to buy-below first.")
     body = "\n".join([intro, ""] + _blocks(rows) + _footer(_owner(settings)))

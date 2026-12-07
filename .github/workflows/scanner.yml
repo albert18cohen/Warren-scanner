@@ -6,11 +6,11 @@ on:
   schedule:
     # Times are a few minutes off the hour on purpose: GitHub is busiest on the hour.
     - cron: "17 3 * * 1"         # Job 1, weekly grading: Sunday 10:17 PM New York (11:17 PM in summer)
-    - cron: "37 1 * * 2-6"       # Job 2, nightly check: Mon-Fri 8:37 PM New York (9:37 PM in summer),
-                                 #   once the day's prices are ready (about 8:15 PM)
-    - cron: "7 6 * * 2-6"        # Job 2 backup: 1:07 AM; does nothing if 8:37 PM already ran
-    - cron: "23 13,16,19 * * 1-5" # Job 3, market-hours watcher: each run checks every ~10 minutes
-                                 #   for up to about 5h35m, and the next one carries on
+    - cron: "37 1 * * 2-6"       # Job 2, nightly check, backups: the watcher normally runs it at about
+    - cron: "7 6 * * 2-6"        #   8:20 PM New York; these do nothing if it already ran
+    - cron: "53 10 * * 1-5"      # All-day watcher, 6 AM to 10 PM New York: new reports, live prices,
+    - cron: "23 16 * * 1-5"      #   watch emails and the nightly check. Each run works for up to
+    - cron: "53 21 * * 1-5"      #   about 5h35m, then the next one carries on.
   workflow_dispatch:             # the "Run workflow" button
     inputs:
       job:
@@ -18,7 +18,7 @@ on:
         required: true
         default: intraday
         type: choice
-        options: [weekly, nightly, watch, intraday, notify, tests]
+        options: [weekly, nightly, watch, intraday, filings, notify, tests]
 
 permissions:
   contents: write   # save ALERTS.md and data/ back to the repository

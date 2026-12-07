@@ -104,15 +104,34 @@ near_buy_below = 0.10
 # allowed up to this many minutes after the close.
 grace_minutes_after_close = 20
 
+[quarterly]
+# Quarterly results (10-Q / 10-K), compared with the same period a year earlier.
+# "Worse than a year ago" warning when year-to-date net income falls at least this much...
+net_income_drop = 0.25
+# ...or year-to-date revenue falls at least this much.
+revenue_drop = 0.10
+# When a new report moves the buy-below price by at least this much (up or down),
+# it's an "act now" email.
+buy_below_change_alert = 0.10
+# Also read each quality company's latest quarter during the weekly grading.
+read_in_weekly = true
+
 [watch]
-# Market hours: one long run checks every quality stock about this often (minutes).
+# The all-day watcher runs on weekdays between these New York times. It reads new
+# SEC reports all day (many come out before 9:30 AM or just after 4 PM), checks live
+# prices while the market is open, and runs the nightly check once prices are ready.
+day_start = "06:00"
+day_end = "22:00"
+# It checks every quality stock (and the SEC feed) about this often (minutes).
 # Finnhub's free limit means one full pass over ~300 stocks takes about 5-6 minutes.
 interval_minutes = 10
 # GitHub stops any run after 6 hours, so each run stops itself after this long
 # and the next scheduled run carries on.
 max_run_minutes = 335
-# A run that starts before the open waits at most this long for it.
-max_wait_for_open_minutes = 75
+# A run that starts before day_start waits at most this long for it.
+max_wait_for_start_minutes = 75
+# Earliest New York time to try the nightly check (Massive's prices are ready about 8:15 PM).
+nightly_after = "20:20"
 # Save results to the repository at least this often (and whenever flags change).
 save_every_minutes = 60
 

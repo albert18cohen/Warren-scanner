@@ -62,6 +62,14 @@ class Client:
     def get_json(self, url: str, params: dict | None = None,
                  no_retry_statuses: tuple[int, ...] = (400, 401, 403, 404)) -> Any:
         """GET a URL and return parsed JSON. Raises HttpError after all retries fail."""
+        return self._get(url, params, no_retry_statuses, as_json=True)
+
+    def get_text(self, url: str, params: dict | None = None,
+                 no_retry_statuses: tuple[int, ...] = (400, 401, 403, 404)) -> str:
+        """GET a URL and return its text (for feeds that aren't JSON)."""
+        return self._get(url, params, no_retry_statuses, as_json=False)
+
+    def _get(self, url, params, no_retry_statuses, as_json: bool):
         last_error = "unknown error"
         status = None
         for attempt in range(self.max_retries + 1):
@@ -70,7 +78,7 @@ class Client:
                 resp = self.session.get(url, params=params, timeout=self.timeout)
                 status = resp.status_code
                 if status == 200:
-                    return resp.json()
+                    return resp.json() if as_json else resp.text
                 last_error = f"HTTP {status}"
                 if status in no_retry_statuses or status not in RETRY_STATUSES:
                     break

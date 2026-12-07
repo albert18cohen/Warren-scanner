@@ -3,7 +3,8 @@
     python run.py weekly      # Job 1: grade the whole market (Sunday night)
     python run.py nightly     # Job 2: whole-market drop check (about 1 AM New York)
     python run.py intraday    # Job 3: market-hours check (every 30 minutes)
-    python run.py watch       # market hours: checks every ~10 minutes from open to close
+    python run.py watch       # all day: new reports, live prices, nightly check, watch emails
+    python run.py filings     # one look for new reports from quality companies
     python run.py notify      # send a due "watch" email now (normally the watcher does it)
 
 Add --force to run the market-hours check even when the market is closed.
@@ -35,7 +36,7 @@ def _summary(lines: list[str]) -> None:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("job", choices=["weekly", "nightly", "intraday", "watch", "notify"])
+    parser.add_argument("job", choices=["weekly", "nightly", "intraday", "watch", "filings", "notify"])
     parser.add_argument("--force", action="store_true", help="intraday: run even if the market is closed")
     args = parser.parse_args(argv)
 
@@ -70,11 +71,20 @@ def main(argv=None) -> int:
                         else f"Nightly check done: {len(new)} current flags (see ALERTS.md).")
         elif args.job == "watch":
             from scanner import watch
-            key = secret("FINNHUB_API_KEY")
+            key, ua, mkey = secret("FINNHUB_API_KEY"), secret("SEC_USER_AGENT"), secret("MASSIVE_API_KEY")
             if not key:
                 raise jobs.JobFailed("FINNHUB_API_KEY secret is missing.")
-            passes = watch.run_watch(settings, data_dir, ROOT, finnhub_mod.make_client(key, settings))
-            headline = f"Market-hours watch done: {passes} checks."
+            done = watch.run_watch(settings, data_dir, ROOT, finnhub_mod.make_client(key, settings),
+                                   sec.make_client(ua, settings) if ua and "@" in ua else None,
+                                   massive_mod.make_client(mkey, settings) if mkey else None)
+            headline = (f"Watcher done: {done['price_checks']} price checks, {done['filing_checks']} "
+                        f"report checks, nightly check {'done' if done['nightly'] else 'not run'}.")
+        elif args.job == "filings":
+            ua = secret("SEC_USER_AGENT")
+            if not ua or "@" not in ua:
+                raise jobs.JobFailed("SEC_USER_AGENT secret is missing.")
+            found = jobs.run_filings(settings, data_dir, ROOT, sec.make_client(ua, settings), now, problems)
+            headline = f"Reports check done: {len(found)} new items from quality companies."
         elif args.job == "notify":
             sent = jobs.run_notify(settings, data_dir, now, force=args.force)
             headline = ("No watch email (not time yet, already sent, or not a trading day)." if sent is None

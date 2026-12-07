@@ -31,11 +31,13 @@ from Finnhub and estimates a conservative **intrinsic value per share**:
 4. Discount everything back at 10% a year.
 5. **Buy-below price** = intrinsic value x 0.70 (a 30% margin of safety).
 
-Results go to `data/quality_list.json`. Companies that failed just one test are
+It also reads each company's latest quarterly report (10-Q or 10-K) to show how this
+year to date compares with a year earlier, with a warning if net income fell 25% or
+more or revenue fell 10% or more. Results go to `data/quality_list.json`. Companies that failed just one test are
 listed in `data/near_misses.json`, in case you want to look at them.
 
-**Job 2: nightly whole-market check** (weeknights about 8:40 PM New York time, soon after
-Massive has the day's prices; a 1 AM backup run does nothing if the first one worked)
+**Job 2: nightly whole-market check** (weeknights about 8:20 PM New York time, as soon as
+Massive has the day's prices; backup runs at 8:37 PM and 1 AM do nothing if it already ran)
 Downloads the closing price of every US stock from Massive in one request for each of
 three days: the latest trading day, the day before, and about a month earlier.
 It flags a quality-list stock that:
@@ -43,14 +45,23 @@ It flags a quality-list stock that:
 - fell 20% or more over about a month, or
 - closed at or below its buy-below price.
 
-**Job 3: market-hours watcher** (weekdays from the open to the close, New York time)
-One long run checks a live Finnhub quote for every quality-list stock about every
-10 minutes (a full pass takes about 5 minutes on Finnhub's free limit), so it doesn't
-depend on GitHub starting a run on time. It flags any stock that is at or below its
-buy-below price, down 10% or more today, or within 10% of its buy-below price, and it
-sends the noon and after-close watch emails. GitHub stops runs after 6 hours, so each
-run stops itself in time and the next scheduled one carries on. It does nothing on
-weekends and market holidays.
+**Job 3: the all-day watcher** (weekdays, 6 AM to 10 PM New York time)
+One long run that, about every 10 minutes:
+- **reads new SEC reports** from quality-list companies as soon as they're filed (many
+  come out before 9:30 AM or just after 4 PM). A 10-Q or 10-K is read right away: this
+  year to date is compared with the same period a year earlier, trailing-12-month
+  figures are built, and the company is regraded and revalued. If the report breaks
+  the quality tests or moves the buy-below price by 10% or more, that's an act-now
+  email; otherwise it goes in the next watch email. An 8-K earnings press release
+  (Item 2.02) is noted right away; its full numbers arrive with the 10-Q or 10-K.
+- **checks a live Finnhub price** for every quality-list stock while the market is open
+  (a full pass takes about 5 minutes on Finnhub's free limit), flagging any at or below
+  its buy-below price, down 10% or more today, or within 10% of its buy-below price;
+- **sends the watch emails** at noon and 4:30 PM;
+- **runs the nightly check** (Job 2) once Massive has the day's prices, about 8:20 PM.
+
+It doesn't depend on GitHub starting a run on time. GitHub stops runs after 6 hours,
+so each run stops itself in time and the next scheduled one carries on.
 
 ## Alerts
 

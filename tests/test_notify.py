@@ -44,6 +44,15 @@ def run(tmp_path, flags, when, settings):
     return notify.process_run(tmp_path, [dict(f) for f in flags], when, settings)
 
 
+def test_two_reasons_for_one_stock_share_a_block(tmp_path, settings, sent):
+    run(tmp_path, [], MON_10AM, settings)
+    run(tmp_path, [flag("KO", "down_1d", 70), flag("KO", "near_buy", 70)], MON_11AM, settings)
+    notify.send_watch_email(tmp_path, MON_3PM, settings)
+    body = sent[0][1]
+    assert body.count("### KO") == 1 and "- **Also:**" in body
+    assert sent[0][0].startswith("Watch list Mon Dec 7: 1 stock dropped or getting close: KO")
+
+
 def test_tiers():
     assert notify.tier(flag()) == "act_now"
     assert notify.tier(flag(reason="down_1d", price=80)) == "watch"
@@ -66,9 +75,9 @@ def test_one_email_per_run_with_all_new_items(tmp_path, settings, sent):
     title, body = sent[0]
     assert title == "2 stocks at or below buy-below: ADBE, ROST"   # closest to a bargain first
     assert body.index("### ADBE") < body.index("### ROST")
-    assert "Why: the price is at or below its buy-below price" in body
-    assert "Quality: profitable 10 of 10 years, return on equity 41%" in body
-    assert "Moat footprint 84/100 (strong), a numbers-only proxy" in body
+    assert "- **Why:** At or below its buy-below price" in body
+    assert "- **Quality:** profitable 10 of 10 years, return on equity 41%" in body
+    assert "- **Moat footprint:** 84/100 (strong), a numbers-only proxy" in body
     assert "SEC filings" in body and "ALERTS.md" in body
 
 

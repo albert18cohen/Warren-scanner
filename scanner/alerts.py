@@ -15,6 +15,7 @@ log = get_logger()
 SOURCES = {
     "nightly": "Nightly whole-market check (Massive end-of-day prices)",
     "intraday": "Market-hours check (Finnhub quotes)",
+    "filings": "New reports (SEC EDGAR, last 3 days)",
 }
 
 

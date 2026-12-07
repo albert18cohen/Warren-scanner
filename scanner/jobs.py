@@ -84,6 +84,21 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
         fcf = {int(y): val for y, val in g.metrics["fcf_by_year"].items()}
         ni = {int(y): val for y, val in g.metrics["net_income_by_year"].items()}
         prof = sec.company_profile(sec_client, cik, problems) or {}
+        latest_report = None
+        if settings["quarterly"]["read_in_weekly"]:
+            from . import quarterly
+            try:
+                rep = quarterly.latest_report(sec_client.get_json(quarterly.COMPANYFACTS_URL.format(cik=cik)))
+                if rep:
+                    latest_report = {"summary": quarterly.summary(rep),
+                                     "warnings": quarterly.deterioration(rep, settings["quarterly"]),
+                                     "form": rep["form"], "period_end": rep["period_end"],
+                                     "filed": rep["filed"], "accession": rep["accession"],
+                                     "ttm_net_income": (rep["metrics"].get("net_income") or {}).get("ttm"),
+                                     "ttm_revenue": (rep["metrics"].get("revenue") or {}).get("ttm")}
+            except HttpError as exc:
+                if exc.status != 404:
+                    problems.add(f"SEC company facts for {ticker}: {exc}")
         val = valuation.value_company(fcf, ni, shares, v, q["growth_compare_years"])
         note = None
         if prof.get("financial") and not v["value_financials_with_fcf"]:
@@ -113,6 +128,7 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             "buy_below": val.buy_below if val else None,
             "week52_high": high,
             "valuation_note": note,
+            "latest_report": latest_report,
             "sic": prof.get("sic"),
             "sic_description": prof.get("sic_description"),
             "financial": prof.get("financial", False),
@@ -274,3 +290,71 @@ def run_notify(settings: dict, data_dir: Path, now: datetime, force: bool = Fals
         log.info("Not a trading day; the watch email waits for the next one.")
         return None
     return notify.send_watch_email(data_dir, now, settings, extra, force=force)
+
+
+# --------------------------------------------------------------------------- new reports
+def run_filings(settings: dict, data_dir: Path, root: Path, sec_client, now: datetime,
+                problems: Problems) -> list[dict]:
+    """Read new 10-Q/10-K/8-K filings from quality-list companies. Returns new flags."""
+    from . import filings, quarterly
+
+    qpath = data_dir / "quality_list.json"
+    ql = read_json(qpath, {})
+    by_cik = {s["cik"]: s for s in ql.get("stocks", []) if s.get("cik")}
+    if not by_cik:
+        raise JobFailed("The quality list is empty. Run the weekly grading job first.")
+    spath = data_dir / "filings_state.json"
+    st = read_json(spath, {})
+    seen = set(st.get("seen", []))
+    first = not st.get("started")
+
+    new = filings.fetch_new(sec_client, seen, problems)
+    stamp = now.astimezone(NY).strftime("%Y-%m-%d %H:%M %Z")
+    found = []
+    if first:
+        log.info("First look at the filings feed: %d recent filings noted as the starting point.", len(new))
+    else:
+        latest = latest_complete_fiscal_year(now)
+        years = list(range(latest - settings["quality"]["years_of_history"] + 1, latest + 1))
+        for f in new:
+            stock = by_cik.get(f["cik"])
+            if not stock or f["form"].endswith("/A"):
+                continue
+            if f["form"].startswith("8-K"):
+                items = filings.earnings_items(sec_client, f["cik"], f["accession"], problems)
+                if items is None or "2.02" not in items:
+                    continue
+                found += filings.report_flags(stock, f, None, settings, now)
+                continue
+            try:
+                facts = sec_client.get_json(quarterly.COMPANYFACTS_URL.format(cik=f["cik"]))
+                res = filings.reassess(stock, facts, settings, years)
+            except HttpError as exc:
+                problems.add(f"SEC company facts for {stock['ticker']}: {exc}")
+                res = None
+            flags_ = filings.report_flags(stock, f, res, settings, now)
+            found += flags_
+            if res:
+                stock["latest_report"] = {"summary": quarterly.summary(res["report"]),
+                                          "warnings": res["warnings"], "seen": stamp,
+                                          "accession": f["accession"], "form": f["form"]}
+                if res["buy_below"]:
+                    stock["intrinsic_value"], stock["buy_below"] = res["intrinsic_value"], res["buy_below"]
+                    stock["valued_from"] = f"{f['form']} filed {stamp}"
+                if not res["passed"]:
+                    stock["quality_warning"] = "; ".join(res["failures"][:2]) + f" (after {f['form']}, {stamp})"
+        if found:
+            write_json(qpath, ql)
+
+    st["started"] = st.get("started") or stamp
+    st["last_run"] = stamp
+    st["seen"] = ([f["accession"] for f in new] + st.get("seen", []))[:3000]
+    write_json(spath, st)
+
+    # ALERTS.md lists new reports for 3 days; each one is emailed once.
+    alerts_now = read_json(data_dir / "alerts.json", {})
+    cutoff = (now - timedelta(days=3)).astimezone(NY).strftime("%Y-%m-%d")
+    keep = [f for f in (alerts_now.get("filings") or {}).get("flags", []) if f.get("timestamp", "") >= cutoff]
+    alerts.record_run(data_dir, root, "filings", keep + found, checked=len(by_cik), problems=problems,
+                      now=now, settings=settings)
+    return found

@@ -6,6 +6,8 @@ REASON_TEXT = {
     "down_1d": "Down sharply in one day",
     "down_1m": "Down sharply over about a month",
     "near_buy": "Within reach of buy-below price",
+    "new_report": "New report filed",
+    "filing_change": "New report changes the grade or value",
     "health": "Scanner problem",
 }
 
@@ -41,6 +43,8 @@ def _base(stock: dict, price: float) -> dict:
         "vs_buy_below": round(price / bb - 1, 4) if bb else None,
         "cik": stock.get("cik"),
         "valuation_note": stock.get("valuation_note"),
+        "latest_report": (stock.get("latest_report") or {}).get("summary"),
+        "report_warnings": (stock.get("latest_report") or {}).get("warnings") or [],
         "quality": _quality(stock),
     }
 
