@@ -199,6 +199,7 @@ fails, the run logs it and carries on with the rest.
 | `data/` | the quality list, current alerts, email state, latest prices, Berkshire's 13F |
 | `DIGEST.md` | the Sunday digest |
 | `WARREN_PROMPT.md` | the prompt for Warren, the analyst that reads ALERTS.md |
+| `brain/` | the "Buffett brain" Warren reads every run: `INDEX.md` first, then the checklist, moats, valuation, management, red flags, case library, mistakes, Munger, markets, sector playbooks and verified quotes; `SOURCES.md` lists what it covers and its gaps; `research/` holds the year-by-year notes |
 | `ALERTS.md` | the current flags, for you and Warren |
 | `setup/scanner.yml` | a copy of the GitHub schedule file (the live one is `.github/workflows/scanner.yml`) |
 
