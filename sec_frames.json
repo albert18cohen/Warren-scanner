@@ -1,0 +1,3242 @@
+{
+ "NetIncomeLoss/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2016",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 100000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 80000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 50000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 100000000,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2017",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 108000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 90000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 55000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 110000000,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2018",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 117000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 70000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 60000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 120000000,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2019",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 126000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": -20000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 66000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 130000000,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2020",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 136000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": -40000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 72000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 140000000,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2021",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 147000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 90000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 79000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 40000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 150000000,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2022",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 159000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 110000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 87000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 50000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 160000000,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2023",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 171000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 130000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 95000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 60000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 170000000,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2024",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 185000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 150000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 104000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 70000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 180000000,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "NetIncomeLoss/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "NetIncomeLoss",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "NetIncomeLoss",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 200000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 170000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 115000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 80000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 190000000,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "StockholdersEquity/CY2016Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2016Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 600000000
+   },
+   {
+    "accn": "0000000000-16-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-16-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 250000000
+   },
+   {
+    "accn": "0000000000-16-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2017Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2017Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 640000000
+   },
+   {
+    "accn": "0000000000-17-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-17-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 270000000
+   },
+   {
+    "accn": "0000000000-17-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2018Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2018Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 690000000
+   },
+   {
+    "accn": "0000000000-18-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-18-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 290000000
+   },
+   {
+    "accn": "0000000000-18-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2019Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2019Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 740000000
+   },
+   {
+    "accn": "0000000000-19-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-19-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 320000000
+   },
+   {
+    "accn": "0000000000-19-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2020Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2020Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 800000000
+   },
+   {
+    "accn": "0000000000-20-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-20-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 350000000
+   },
+   {
+    "accn": "0000000000-20-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2021Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2021Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 860000000
+   },
+   {
+    "accn": "0000000000-21-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-21-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 380000000
+   },
+   {
+    "accn": "0000000000-21-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 200000000
+   },
+   {
+    "accn": "0000000000-21-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2022Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2022Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 930000000
+   },
+   {
+    "accn": "0000000000-22-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-22-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 410000000
+   },
+   {
+    "accn": "0000000000-22-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 200000000
+   },
+   {
+    "accn": "0000000000-22-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2023Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2023Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 1000000000
+   },
+   {
+    "accn": "0000000000-23-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-23-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 450000000
+   },
+   {
+    "accn": "0000000000-23-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 200000000
+   },
+   {
+    "accn": "0000000000-23-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2024Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2024Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 1080000000
+   },
+   {
+    "accn": "0000000000-24-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-24-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 490000000
+   },
+   {
+    "accn": "0000000000-24-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 200000000
+   },
+   {
+    "accn": "0000000000-24-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "StockholdersEquity/CY2025Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "StockholdersEquity",
+  "ccp": "CY2025Q4I",
+  "uom": "USD",
+  "label": "StockholdersEquity",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1160000000
+   },
+   {
+    "accn": "0000000000-25-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 500000000
+   },
+   {
+    "accn": "0000000000-25-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 530000000
+   },
+   {
+    "accn": "0000000000-25-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 200000000
+   },
+   {
+    "accn": "0000000000-25-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 500000000
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2016",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 130000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 100000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 70000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 150000000,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2017",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 140000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 100000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 75000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 150000000,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2018",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 150000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 100000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 80000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 150000000,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2019",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 162000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 100000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 88000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 150000000,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2020",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 175000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 100000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 95000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 150000000,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2021",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 189000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 100000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 104000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 50000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 150000000,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2022",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 204000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 100000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 114000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 50000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 150000000,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2023",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 220000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 100000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 125000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 50000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 150000000,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2024",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 238000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 100000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 137000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 50000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 150000000,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "NetCashProvidedByUsedInOperatingActivities/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "NetCashProvidedByUsedInOperatingActivities",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 257000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 100000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 150000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 50000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 150000000,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2016",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 30000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 20000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 10000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 10000000,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2017",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 32000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 20000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 10000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 10000000,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2018",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 34000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 20000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 10000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 10000000,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2019",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 36000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 20000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 10000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 10000000,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2020",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 38000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 20000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 10000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 10000000,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2021",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 41000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 20000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 10000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 5000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 10000000,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2022",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 44000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 20000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 10000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 5000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 10000000,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2023",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 47000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 20000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 10000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 5000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 10000000,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2024",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 51000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 20000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 10000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 5000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 10000000,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "PaymentsToAcquirePropertyPlantAndEquipment/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "PaymentsToAcquirePropertyPlantAndEquipment",
+  "description": "sample",
+  "pts": 5,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 55000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 20000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 10000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 5000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 10000000,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2016",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 1000000000,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2017",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 1080000000,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2018",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 1160000000,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2019",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 1250000000,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2020",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 1350000000,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2021",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 1460000000,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2022",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 1580000000,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2023",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 1700000000,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2024",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 1840000000,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "RevenueFromContractWithCustomerExcludingAssessedTax/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1990000000,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2016Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2016Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2017Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2017Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2018Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2018Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2019Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2019Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2020Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2020Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2021Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2021Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2022Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2022Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2023Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2023Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2024Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2024Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "LongTermDebtNoncurrent/CY2025Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebtNoncurrent",
+  "ccp": "CY2025Q4I",
+  "uom": "USD",
+  "label": "LongTermDebtNoncurrent",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 300000000
+   }
+  ]
+ },
+ "Revenues/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2016",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-16-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 900000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 700000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 1000000000,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2017",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-17-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 900000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 700000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 1000000000,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2018",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-18-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 900000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 700000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 1000000000,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2019",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-19-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 900000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 700000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 1000000000,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2020",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-20-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 900000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 700000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 1000000000,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2021",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-21-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 900000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 700000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 400000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 1000000000,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2022",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-22-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 900000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 700000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 400000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 1000000000,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2023",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-23-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 900000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 700000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 400000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 1000000000,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2024",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-24-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 900000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 700000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 400000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 1000000000,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "Revenues/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "Revenues",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "Revenues",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-25-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 900000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 700000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 400000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1000000000,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "LongTermDebt/CY2016Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2016Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-16-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-16-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-16-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2017Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2017Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-17-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-17-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-17-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2018Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2018Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-18-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-18-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-18-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2019Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2019Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-19-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-19-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-19-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2020Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2020Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 3,
+  "data": [
+   {
+    "accn": "0000000000-20-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-20-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-20-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2021Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2021Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-21-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-21-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-21-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 0
+   },
+   {
+    "accn": "0000000000-21-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2022Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2022Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-22-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-22-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-22-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 0
+   },
+   {
+    "accn": "0000000000-22-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2023Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2023Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-23-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-23-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-23-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 0
+   },
+   {
+    "accn": "0000000000-23-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2024Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2024Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-24-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-24-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-24-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 0
+   },
+   {
+    "accn": "0000000000-24-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "LongTermDebt/CY2025Q4I": {
+  "taxonomy": "us-gaap",
+  "tag": "LongTermDebt",
+  "ccp": "CY2025Q4I",
+  "uom": "USD",
+  "label": "LongTermDebt",
+  "description": "sample",
+  "pts": 4,
+  "data": [
+   {
+    "accn": "0000000000-25-000102",
+    "cik": 102,
+    "entityName": "Bumpy Cyclical Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 100000000
+   },
+   {
+    "accn": "0000000000-25-000103",
+    "cik": 103,
+    "entityName": "Leveraged Holdings Co",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1150000000
+   },
+   {
+    "accn": "0000000000-25-000104",
+    "cik": 104,
+    "entityName": "Young Listing Ltd",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 0
+   },
+   {
+    "accn": "0000000000-25-000105",
+    "cik": 105,
+    "entityName": "Gone Private Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 0
+   }
+  ]
+ },
+ "ProfitLoss/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "ProfitLoss",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "ProfitLoss",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1000000,
+    "start": "2025-01-01"
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+SAMPLE = Path(__file__).parent / "sample_data"
+
+from scanner.config import load_settings  # noqa: E402
+from scanner.http import HttpError  # noqa: E402
+
+
+@pytest.fixture
+def settings():
+    return load_settings(ROOT / "settings.toml")
+
+
+def load_sample(name):
+    return json.loads((SAMPLE / name).read_text())
+
+
+class FakeSecClient:
+    """Answers like data.sec.gov, from tests/sample_data. Unknown frames -> 404."""
+
+    def __init__(self, fail_tags=()):
+        self.frames = load_sample("sec_frames.json")
+        self.tickers = load_sample("company_tickers.json")
+        self.fail_tags = set(fail_tags)
+        self.calls = []
+
+    def get_json(self, url, params=None):
+        self.calls.append(url)
+        if url.endswith("company_tickers.json"):
+            return self.tickers
+        parts = url.split("/")
+        tag, period = parts[-3], parts[-1].removesuffix(".json")
+        if tag in self.fail_tags:
+            raise HttpError(f"SEC {tag} failed: HTTP 503", 503)
+        key = f"{tag}/{period}"
+        if key in self.frames:
+            return self.frames[key]
+        raise HttpError("not found: HTTP 404", 404)
+
+
+class FakeFinnhub:
+    def __init__(self, quote_overrides=None, fail=()):
+        data = load_sample("finnhub.json")
+        self.profiles, self.metrics, self.quotes = data["profile2"], data["metric"], dict(data["quote"])
+        self.quotes.update(quote_overrides or {})
+        self.fail = set(fail)
+
+    def profile(self, t):
+        if t in self.fail:
+            raise HttpError("Finnhub: HTTP 500", 500)
+        return self.profiles.get(t, {})
+
+    def week52_high(self, t):
+        return (self.metrics.get(t) or {}).get("metric", {}).get("52WeekHigh")
+
+    def quote(self, t):
+        if t in self.fail:
+            raise HttpError("Finnhub: HTTP 500", 500)
+        return self.quotes.get(t)
+
+
+class FakeMassive:
+    def __init__(self, not_ready=()):
+        from scanner.massive import parse_grouped
+        self.days = {d: parse_grouped(p) for d, p in load_sample("massive_grouped.json").items()}
+        self.not_ready = set(not_ready)
+        self.requested = []
+
+    def grouped_closes(self, day):
+        from scanner.massive import NotAvailableYet
+        self.requested.append(day.isoformat())
+        if day.isoformat() in self.not_ready:
+            raise NotAvailableYet("HTTP 403")
+        return self.days.get(day.isoformat(), {})

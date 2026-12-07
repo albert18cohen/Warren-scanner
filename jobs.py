@@ -1,0 +1,233 @@
+"""The three jobs. Each one keeps going when a single data source or stock fails,
+and lists every problem at the end."""
+from __future__ import annotations
+
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from . import alerts, flags, grading, valuation
+from .finnhub import symbol_for
+from .http import HttpError
+from .log import Problems, get_logger
+from .market_calendar import (NY, in_market_hours, is_trading_day, parse_extra_closed,
+                              previous_trading_day, trading_day_on_or_before)
+from .massive import NotAvailableYet
+from .storage import read_json, write_json
+
+log = get_logger()
+
+
+class JobFailed(Exception):
+    """Raised when a job can't produce anything useful (nothing is overwritten)."""
+
+
+def latest_complete_fiscal_year(now: datetime) -> int:
+    """Annual reports for a calendar year are mostly filed by the end of March."""
+    local = now.astimezone(NY)
+    return local.year - 1 if local.month >= 4 else local.year - 2
+
+
+# --------------------------------------------------------------------------- Job 1
+def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, now: datetime,
+               problems: Problems) -> dict:
+    from . import sec   # local import keeps the pure modules import-light for tests
+
+    q, v = settings["quality"], settings["valuation"]
+    latest = latest_complete_fiscal_year(now)
+    years = list(range(latest - q["years_of_history"] + 1, latest + 1))
+    log.info("Weekly grading: fiscal years %d-%d", years[0], years[-1])
+
+    try:
+        tickers = sec.ticker_map(sec_client)
+    except HttpError as exc:
+        raise JobFailed(f"Could not download SEC's ticker list: {exc}") from exc
+
+    history = sec.fetch_market_history(sec_client, years, problems)
+    missing_critical = [m for m in sec.CRITICAL if m in history.failed_metrics]
+    if missing_critical:
+        raise JobFailed(f"SEC data unavailable for {', '.join(missing_critical)}; "
+                        "keeping last week's quality list")
+
+    passed, near_misses, graded = [], [], 0
+    for cik, company in history.companies.items():
+        if cik not in tickers:
+            continue          # no longer trades under a ticker SEC knows
+        g = grading.grade_company(company, years, q)
+        if g.metrics.get("years_of_data", 0) >= q["min_years_of_data"]:
+            graded += 1
+        if g.passed:
+            passed.append((cik, g))
+        elif len(g.failures) == 1 and g.metrics.get("years_of_data", 0) >= q["min_years_of_data"]:
+            near_misses.append({"ticker": tickers[cik]["ticker"], "name": tickers[cik]["name"],
+                                "failed": g.failures[0]})
+    log.info("Graded %d companies with enough history; %d passed", graded, len(passed))
+
+    shares_fallback = None
+    stocks = []
+    for cik, g in sorted(passed, key=lambda t: tickers[t[0]]["ticker"]):
+        info = tickers[cik]
+        ticker = info["ticker"]
+        profile, high = {}, None
+        if finnhub is not None:
+            try:
+                profile = finnhub.profile(ticker)
+                high = finnhub.week52_high(ticker)
+            except HttpError as exc:
+                problems.add(f"Finnhub profile/metrics for {ticker}: {exc}")
+        shares = (profile.get("shareOutstanding") or 0) * 1_000_000
+        shares_source = "Finnhub profile2"
+        if not shares:
+            if shares_fallback is None:
+                shares_fallback = sec.fetch_shares_fallback(sec_client, now.astimezone(NY).year, problems)
+            shares = shares_fallback.get(cik, 0)
+            shares_source = "SEC cover page (dei)"
+        fcf = {int(y): val for y, val in g.metrics["fcf_by_year"].items()}
+        ni = {int(y): val for y, val in g.metrics["net_income_by_year"].items()}
+        val = valuation.value_company(fcf, ni, shares, v, q["growth_compare_years"])
+        if val is None:
+            problems.add(f"{ticker}: passed grading but has no valuation "
+                         f"({'no share count' if not shares else 'owner earnings not positive'})")
+        m = g.metrics
+        stocks.append({
+            "ticker": ticker,
+            "name": profile.get("name") or info["name"],
+            "industry": profile.get("finnhubIndustry") or "",
+            "cik": cik,
+            "intrinsic_value": val.intrinsic_value_per_share if val else None,
+            "buy_below": val.buy_below if val else None,
+            "week52_high": high,
+            "shares_outstanding": round(shares) if shares else None,
+            "shares_source": shares_source if shares else None,
+            "metrics": {
+                "years_of_data": m["years_of_data"],
+                "loss_years": m["loss_years"],
+                "avg_roe_5y": m["avg_roe"],
+                "negative_fcf_years": m["negative_fcf_years"],
+                "latest_fiscal_year": m["latest_year"],
+                "latest_net_income": m["latest_net_income"],
+                "latest_revenue": m["latest_revenue"],
+                "long_term_debt": m["long_term_debt"],
+                "debt_reported": m["debt_reported"],
+                "debt_to_earnings": m["debt_to_earnings"],
+                "owner_earnings": round(val.owner_earnings) if val else None,
+                "historical_growth": val.historical_growth if val else None,
+                "growth_used": val.growth_used if val else None,
+            },
+            "net_income_by_year": m["net_income_by_year"],
+            "fcf_by_year": m["fcf_by_year"],
+            "sec_filings": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik:010d}&type=10-K",
+        })
+
+    stamp = now.astimezone(NY).strftime("%Y-%m-%d %H:%M %Z")
+    out = {
+        "generated_at": stamp,
+        "fiscal_years": [years[0], years[-1]],
+        "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
+        "companies_with_ticker": sum(1 for c in history.companies if c in tickers),
+        "companies_graded": graded,
+        "count": len(stocks),
+        "settings": {"quality": q, "valuation": v},
+        "problems": problems.items[:50],
+        "stocks": stocks,
+    }
+    write_json(data_dir / "quality_list.json", out)
+    write_json(data_dir / "near_misses.json",
+               {"generated_at": stamp, "note": "Companies that failed exactly one quality test.",
+                "count": len(near_misses), "stocks": sorted(near_misses, key=lambda s: s["ticker"])})
+    return out
+
+
+def _load_quality(data_dir: Path) -> list[dict]:
+    ql = read_json(data_dir / "quality_list.json", {})
+    return ql.get("stocks", [])
+
+
+# --------------------------------------------------------------------------- Job 2
+def _closes_for(massive, day, extra_closed, problems: Problems, step_back: int = 3):
+    """Grouped daily closes for `day`, stepping back to earlier trading days if a day
+    is not available. Returns (day_used, closes) or (None, {})."""
+    for _ in range(step_back + 1):
+        try:
+            closes = massive.grouped_closes(day)
+        except NotAvailableYet:
+            log.info("Massive: %s not available (HTTP 403); trying the trading day before", day)
+            closes = {}
+        except HttpError as exc:
+            problems.add(f"Massive grouped daily {day}: {exc}")
+            closes = {}
+        if closes:
+            return day, closes
+        day = previous_trading_day(day, extra_closed)
+    return None, {}
+
+
+def run_nightly(settings: dict, data_dir: Path, root: Path, massive, now: datetime,
+                problems: Problems) -> list[dict]:
+    extra = parse_extra_closed(settings["calendar"]["extra_closed_days"])
+    stocks = _load_quality(data_dir)
+    if not stocks:
+        raise JobFailed("The quality list is empty. Run the weekly grading job first.")
+
+    local = now.astimezone(NY)
+    ready = local.hour > 20 or (local.hour == 20 and local.minute >= 15)
+    target = local.date() if (ready and is_trading_day(local.date(), extra)) \
+        else previous_trading_day(local.date(), extra)
+
+    latest_day, latest = _closes_for(massive, target, extra, problems)
+    if latest_day is None:
+        raise JobFailed("Massive returned no prices for the last few trading days")
+    prev_day, prev = _closes_for(massive, previous_trading_day(latest_day, extra), extra, problems)
+    month_target = trading_day_on_or_before(
+        latest_day - timedelta(days=settings["nightly"]["month_lookback_days"]), extra)
+    month_day, month = _closes_for(massive, month_target, extra, problems)
+    log.info("Prices: latest %s, previous %s, month-ago %s", latest_day, prev_day, month_day)
+
+    found, checked = [], 0
+    for s in stocks:
+        sym = symbol_for(s["ticker"]).upper()
+        close = latest.get(sym)
+        if close is None:
+            continue
+        checked += 1
+        for f in flags.nightly_flags(s, close, prev.get(sym), month.get(sym), settings["nightly"]):
+            f["price_date"] = latest_day.isoformat()
+            found.append(f)
+    missing = len(stocks) - checked
+    if missing:
+        log.info("%d quality stocks had no Massive close for %s", missing, latest_day)
+    return alerts.record_run(data_dir, root, "nightly", found, checked=checked, problems=problems,
+                             now=now, settings=settings, price_date=latest_day.isoformat())
+
+
+# --------------------------------------------------------------------------- Job 3
+def run_intraday(settings: dict, data_dir: Path, root: Path, finnhub, now: datetime,
+                 problems: Problems, force: bool = False) -> list[dict] | None:
+    extra = parse_extra_closed(settings["calendar"]["extra_closed_days"])
+    s = settings["intraday"]
+    if not force and not in_market_hours(now, s["grace_minutes_after_close"], extra):
+        log.info("Market is closed (%s New York time). Nothing to do.",
+                 now.astimezone(NY).strftime("%a %Y-%m-%d %H:%M"))
+        return None
+    stocks = _load_quality(data_dir)
+    if not stocks:
+        raise JobFailed("The quality list is empty. Run the weekly grading job first.")
+
+    found, checked, failures = [], 0, 0
+    for st in stocks:
+        try:
+            quote = finnhub.quote(st["ticker"])
+        except HttpError as exc:
+            failures += 1
+            if failures <= 10:
+                problems.add(f"Finnhub quote {st['ticker']}: {exc}")
+            continue
+        if quote is None:
+            continue
+        checked += 1
+        found.extend(flags.intraday_flags(st, quote, s))
+    if failures > 10:
+        problems.add(f"...and {failures - 10} more Finnhub quote failures")
+    if checked == 0:
+        raise JobFailed("Finnhub returned no quotes")
+    return alerts.record_run(data_dir, root, "intraday", found, checked=checked, problems=problems,
+                             now=now, settings=settings)

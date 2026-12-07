@@ -1,0 +1,31 @@
+{
+ "profile2": {
+  "STDY": {
+   "name": "Steady Compounder Inc",
+   "finnhubIndustry": "Industrial Machinery",
+   "shareOutstanding": 100.0,
+   "ticker": "STDY"
+  }
+ },
+ "metric": {
+  "STDY": {
+   "metric": {
+    "52WeekHigh": 75.5,
+    "52WeekLow": 40.1
+   },
+   "symbol": "STDY"
+  }
+ },
+ "quote": {
+  "STDY": {
+   "c": 21.0,
+   "d": -2.9,
+   "dp": -12.13,
+   "h": 24.0,
+   "l": 20.5,
+   "o": 23.8,
+   "pc": 23.9,
+   "t": 1765213200
+  }
+ }
+}
