@@ -1111,9 +1111,16 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-07 15:30 EST",
+  "updated_at": "2026-12-07 16:40 EST",
   "quality_list": {
-    "generated_at": "2026-12-07 15:18 EST",
-    "count": 283
+    "generated_at": "2026-12-07 16:23 EST",
+    "count": 319
+  },
+  "filings": {
+    "run_at": "2026-12-07 16:40 EST",
+    "price_date": null,
+    "checked": 319,
+    "flags": [],
+    "problems": []
   }
 }
