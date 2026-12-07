@@ -52,8 +52,27 @@ weekends and market holidays.
 - **ALERTS.md**: every current flag in a table (ticker, price, buy-below, intrinsic value,
   discount, reason, time), plus when each job last ran and any problems it had.
 - **data/alerts.json**: the same, for programs.
-- **GitHub Issues**: each NEW flag opens an issue, and GitHub emails you about it.
-  The same stock and reason only opens one issue per day. At most 15 issues per run.
+- **Emails** (each one is a GitHub Issue, which GitHub emails to you). Few emails,
+  but nothing worth acting on is missed:
+  1. **Act now**, sent the run it happens, all new items in ONE email: a quality stock
+     at or below its buy-below price (later also: insider buying after a drop, a new
+     report that changes the grade or price, or the scanner itself breaking).
+  2. **Watch**, ONE email a day after the close (about 4:30 PM New York), only if
+     something is new: 10%+ one-day or 20%+ one-month drops still above buy-below,
+     and stocks within 10% of their buy-below price.
+  3. **Everything else** goes in the **Sunday digest** (DIGEST.md plus one email):
+     who joined or left the quality list, what's closest to buy-below, everything flagged.
+
+  Each email has a short block per stock: price, buy-below, how far above or below it,
+  why it was flagged in a plain sentence, its key quality numbers, its moat footprint,
+  and links to its SEC filings and ALERTS.md. The same stock and reason is never
+  emailed twice while it lasts; if it goes away for two trading days and comes back,
+  you hear about it again. If one email lists many stocks at once, it says so, because
+  with Buffett's approach that should be rare.
+- **Moat footprint** (0-100, in each email and in data/quality_list.json): a
+  numbers-only proxy built from SEC data (return on equity level and consistency,
+  gross-margin steadiness, how rarely profits fall hard, steady free cash flow).
+  It hints at a moat; judging the real moat is Warren's job.
 
 ## Changing settings
 

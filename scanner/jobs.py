@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import alerts, flags, grading, valuation
+from . import alerts, digest, flags, grading, moat, valuation
 from .finnhub import symbol_for
 from .http import HttpError
 from .log import Problems, get_logger
@@ -96,6 +96,7 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             "intrinsic_value": val.intrinsic_value_per_share if val else None,
             "buy_below": val.buy_below if val else None,
             "week52_high": high,
+            "moat": moat.moat_score(history.companies[cik], years, q["treat_missing_capex_as_zero"]),
             "shares_outstanding": round(shares) if shares else None,
             "shares_source": shares_source if shares else None,
             "metrics": {
@@ -130,10 +131,12 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
         "problems": problems.items[:50],
         "stocks": stocks,
     }
+    previous = read_json(data_dir / "quality_list.json", {})
     write_json(data_dir / "quality_list.json", out)
     write_json(data_dir / "near_misses.json",
                {"generated_at": stamp, "note": "Companies that failed exactly one quality test.",
                 "count": len(near_misses), "stocks": sorted(near_misses, key=lambda s: s["ticker"])})
+    digest.write_and_send(root, data_dir, out, previous, now, settings)
     return out
 
 
@@ -192,11 +195,16 @@ def run_nightly(settings: dict, data_dir: Path, root: Path, massive, now: dateti
         for f in flags.nightly_flags(s, close, prev.get(sym), month.get(sym), settings["nightly"]):
             f["price_date"] = latest_day.isoformat()
             found.append(f)
+    write_json(data_dir / "prices.json", {
+        "date": latest_day.isoformat(), "source": "Massive grouped daily (adjusted closes)",
+        "closes": {s["ticker"]: latest[symbol_for(s["ticker"]).upper()] for s in stocks
+                   if symbol_for(s["ticker"]).upper() in latest}})
     missing = len(stocks) - checked
     if missing:
         log.info("%d quality stocks had no Massive close for %s", missing, latest_day)
     return alerts.record_run(data_dir, root, "nightly", found, checked=checked, problems=problems,
-                             now=now, settings=settings, price_date=latest_day.isoformat())
+                             now=now, settings=settings, price_date=latest_day.isoformat(),
+                             extra_closed=extra)
 
 
 # --------------------------------------------------------------------------- Job 3
@@ -230,4 +238,14 @@ def run_intraday(settings: dict, data_dir: Path, root: Path, finnhub, now: datet
     if checked == 0:
         raise JobFailed("Finnhub returned no quotes")
     return alerts.record_run(data_dir, root, "intraday", found, checked=checked, problems=problems,
-                             now=now, settings=settings)
+                             now=now, settings=settings, extra_closed=extra)
+
+
+# --------------------------------------------------------------------------- daily watch email
+def run_notify(settings: dict, data_dir: Path, now: datetime, force: bool = False) -> int | None:
+    from . import notify
+    extra = parse_extra_closed(settings["calendar"]["extra_closed_days"])
+    if not force and not is_trading_day(now.astimezone(NY).date(), extra):
+        log.info("Not a trading day; the watch email waits for the next one.")
+        return None
+    return notify.send_watch_email(data_dir, now, settings, extra, force=force)

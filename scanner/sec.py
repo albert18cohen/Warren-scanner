@@ -32,6 +32,9 @@ CONCEPTS: dict[str, tuple[list[str], str]] = {
                 "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"], "instant"),
     "long_term_debt": (["LongTermDebt", "LongTermDebtNoncurrent",
                         "LongTermDebtAndCapitalLeaseObligations"], "instant"),
+    # Only for the moat score (gross-margin stability). Optional.
+    "gross_profit": (["GrossProfit"], "duration"),
+    "cost_of_revenue": (["CostOfRevenue", "CostOfGoodsAndServicesSold"], "duration"),
 }
 
 # Metrics without which a run is pointless: if every request for these fails,

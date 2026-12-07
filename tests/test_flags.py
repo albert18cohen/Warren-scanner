@@ -30,7 +30,14 @@ def test_nightly_quiet_day(settings):
 
 def test_nightly_missing_prices(settings):
     assert flags.nightly_flags(STOCK, None, 40.0, 40.0, settings["nightly"]) == []
-    assert flags.nightly_flags(STOCK, 30.0, None, None, settings["nightly"]) == []
+    # No previous closes: no drop flags, only "getting close" ($30 is 7% above $28).
+    assert reasons(flags.nightly_flags(STOCK, 30.0, None, None, settings["nightly"])) == ["near_buy"]
+
+
+def test_near_buy_below(settings):
+    assert reasons(flags.nightly_flags(STOCK, 30.8, 31.0, 31.0, settings["nightly"])) == ["near_buy"]   # +10.0%
+    assert flags.nightly_flags(STOCK, 30.9, 31.0, 31.0, settings["nightly"]) == []                      # +10.4%
+    assert reasons(flags.intraday_flags(STOCK, {"c": 28.1, "pc": 28.2}, settings["intraday"])) == ["near_buy"]
 
 
 def test_no_buy_below_means_drop_flags_only(settings):

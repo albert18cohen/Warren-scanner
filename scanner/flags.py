@@ -5,7 +5,18 @@ REASON_TEXT = {
     "below_buy": "At or below buy-below price",
     "down_1d": "Down sharply in one day",
     "down_1m": "Down sharply over about a month",
+    "near_buy": "Within reach of buy-below price",
+    "health": "Scanner problem",
 }
+
+
+def _near(stock: dict, price: float, s: dict, extra: dict, verb: str) -> list[dict]:
+    bb = stock.get("buy_below")
+    near = s.get("near_buy_below", 0)
+    if not bb or not near or price <= bb or price > bb * (1 + near):
+        return []
+    return [{**_base(stock, price), **extra, "reason": "near_buy",
+             "detail": f"{verb} ${price:,.2f}, {price / bb - 1:.1%} above buy-below ${bb:,.2f}"}]
 
 
 def _pct(new: float, old: float) -> float | None:
@@ -28,7 +39,18 @@ def _base(stock: dict, price: float) -> dict:
         "discount_to_value": round(1 - price / iv, 4) if iv else None,
         # Negative = price is below the buy-below price by this much.
         "vs_buy_below": round(price / bb - 1, 4) if bb else None,
+        "cik": stock.get("cik"),
+        "quality": _quality(stock),
     }
+
+
+def _quality(stock: dict) -> dict:
+    """The few quality numbers an email shows in one line."""
+    m = stock.get("metrics") or {}
+    out = {k: m.get(k) for k in ("years_of_data", "loss_years", "avg_roe_5y", "negative_fcf_years",
+                                 "debt_to_earnings", "growth_used")}
+    out["moat"] = stock.get("moat")
+    return out
 
 
 def nightly_flags(stock: dict, close: float | None, prev_close: float | None,
@@ -51,6 +73,7 @@ def nightly_flags(stock: dict, close: float | None, prev_close: float | None,
     if s["flag_below_buy_price"] and bb and close <= bb:
         out.append({**_base(stock, close), **extra, "reason": "below_buy",
                     "detail": f"closed at ${close:,.2f}, at or below buy-below ${bb:,.2f}"})
+    out += _near(stock, close, s, extra, "closed at")
     return out
 
 
@@ -67,4 +90,5 @@ def intraday_flags(stock: dict, quote: dict, s: dict) -> list[dict]:
     if s["flag_below_buy_price"] and bb and price <= bb:
         out.append({**_base(stock, price), **extra, "reason": "below_buy",
                     "detail": f"trading at ${price:,.2f}, at or below buy-below ${bb:,.2f}"})
+    out += _near(stock, price, s, extra, "trading at")
     return out

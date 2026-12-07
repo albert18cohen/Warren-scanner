@@ -3,6 +3,7 @@
     python run.py weekly      # Job 1: grade the whole market (Sunday night)
     python run.py nightly     # Job 2: whole-market drop check (about 1 AM New York)
     python run.py intraday    # Job 3: market-hours check (every 30 minutes)
+    python run.py notify      # the one daily "watch" email, after the close
 
 Add --force to run the market-hours check even when the market is closed.
 """
@@ -15,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from scanner import finnhub as finnhub_mod
-from scanner import jobs, sec
+from scanner import jobs, notify, sec
 from scanner import massive as massive_mod
 from scanner.config import ROOT, load_settings, secret
 from scanner.log import Problems, get_logger
@@ -33,7 +34,7 @@ def _summary(lines: list[str]) -> None:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("job", choices=["weekly", "nightly", "intraday"])
+    parser.add_argument("job", choices=["weekly", "nightly", "intraday", "notify"])
     parser.add_argument("--force", action="store_true", help="intraday: run even if the market is closed")
     args = parser.parse_args(argv)
 
@@ -61,18 +62,28 @@ def main(argv=None) -> int:
             if not key:
                 raise jobs.JobFailed("MASSIVE_API_KEY secret is missing.")
             new = jobs.run_nightly(settings, data_dir, ROOT, massive_mod.make_client(key, settings), now, problems)
-            headline = f"Nightly check done: {len(new)} new flags."
+            headline = f"Nightly check done: {len(new)} current flags (see ALERTS.md)."
+        elif args.job == "notify":
+            sent = jobs.run_notify(settings, data_dir, now, force=args.force)
+            headline = ("No watch email (not time yet, already sent, or not a trading day)." if sent is None
+                        else f"Watch email: {sent} new items." if sent else "Nothing new to watch; no email.")
         else:
             key = secret("FINNHUB_API_KEY")
             if not key:
                 raise jobs.JobFailed("FINNHUB_API_KEY secret is missing.")
             new = jobs.run_intraday(settings, data_dir, ROOT, finnhub_mod.make_client(key, settings),
                                     now, problems, force=args.force)
-            headline = "Market closed; nothing checked." if new is None else f"Market-hours check done: {len(new)} new flags."
+            headline = "Market closed; nothing checked." if new is None else f"Market-hours check done: {len(new)} current flags (see ALERTS.md)."
     except jobs.JobFailed as exc:
         log.error("STOPPED: %s", exc)
         _summary([f"## {args.job}: stopped", "", str(exc)] + [f"- {p}" for p in problems.items])
-        return 1
+        # One "act now" email until this job works again. If that email went out (or went out
+        # earlier), finish quietly so GitHub doesn't send a second "run failed" email too.
+        handled = notify.health_failed(data_dir, args.job, str(exc), now, settings)
+        return 0 if handled and os.environ.get("GITHUB_TOKEN") else 1
+
+    if args.job != "notify":
+        notify.health_ok(data_dir, args.job)
 
     log.info(headline)
     lines = [f"## {headline}"]

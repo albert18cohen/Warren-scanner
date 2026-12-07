@@ -1,11 +1,10 @@
-"""Writes ALERTS.md and data/alerts.json, and opens issues for NEW flags only."""
+"""Writes ALERTS.md and data/alerts.json; hands flags to notify.py, which decides what gets emailed."""
 from __future__ import annotations
 
-import os
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 
-from . import github_issues
+from . import notify
 from .flags import REASON_TEXT
 from .log import Problems, get_logger
 from .market_calendar import NY
@@ -37,6 +36,8 @@ def render_markdown(alerts: dict) -> str:
         "Research flags from a mechanical screen of the US market, not buy recommendations.",
         "Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.",
         "\"Discount\" = how far the price is below the scanner's intrinsic value estimate.",
+        "\"Email\" = how you hear about it: right away, in the daily watch email after the close, "
+        "or in the Sunday digest. Each stock + reason is emailed once while it lasts.",
         "",
     ]
     all_flags = []
@@ -49,15 +50,16 @@ def render_markdown(alerts: dict) -> str:
                   "or reached its buy-below price.", ""]
     else:
         lines += ["## Current flags", "",
-                  "| Ticker | Name | Price | Buy-below | Intrinsic value | Discount | Reason | Detail | Source | Timestamp |",
-                  "|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Ticker | Name | Price | Buy-below | Intrinsic value | Discount | Reason | Detail | Email | Source | Timestamp |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|"]
         all_flags.sort(key=lambda t: -(t[2].get("discount_to_value") or -9))
         for key, run_at, f in all_flags:
             name = (f.get("name") or "").replace("|", "/")
             lines.append(
                 f"| {f['ticker']} | {name} | {_money(f['price'])} | {_money(f.get('buy_below'))} | "
                 f"{_money(f.get('intrinsic_value'))} | {_pct(f.get('discount_to_value'))} | "
-                f"{REASON_TEXT[f['reason']]} | {f.get('detail', '')} | {key} | {f.get('timestamp', run_at)} |")
+                f"{REASON_TEXT[f['reason']]} | {f.get('detail', '')} | "
+                f"{notify.TIER_TEXT.get(f.get('tier') or notify.tier(f), '')} | {key} | {f.get('timestamp', run_at)} |")
         lines.append("")
     lines += ["## Last runs", ""]
     for key, label in SOURCES.items():
@@ -79,9 +81,9 @@ def render_markdown(alerts: dict) -> str:
 
 def record_run(data_dir: Path, root: Path, source: str, flags: list[dict], *, checked: int,
                problems: Problems, now: datetime, settings: dict, price_date: str | None = None,
-               ) -> list[dict]:
+               extra_closed=frozenset()) -> list[dict]:
     """Save this run's flags as the current ones for `source`, rewrite ALERTS.md,
-    and open issues for flags not already alerted today. Returns the new flags."""
+    and let notify.py email what's new. Returns this run's flags (each with its email tier)."""
     stamp = now.astimezone(NY).strftime("%Y-%m-%d %H:%M %Z")
     for f in flags:
         f.setdefault("timestamp", stamp)
@@ -95,40 +97,11 @@ def record_run(data_dir: Path, root: Path, source: str, flags: list[dict], *, ch
     quality = read_json(data_dir / "quality_list.json", {})
     alerts["quality_list"] = {"generated_at": quality.get("generated_at"), "count": quality.get("count", 0)}
 
-    new = _new_flags(data_dir, flags, now, settings, source)
+    result = notify.process_run(data_dir, flags, now, settings, extra_closed)
     write_json(alerts_path, alerts)
     (root / "ALERTS.md").write_text(render_markdown(alerts), encoding="utf-8")
-    log.info("%s: %d flags (%d new), %d stocks checked", source, len(flags), len(new), checked)
-    return new
+    log.info("%s: %d flags, %d emailed now, %d queued for the daily watch email%s; %d stocks checked",
+             source, len(flags), len(result["emailed"]), len(result["queued"]),
+             " (first run: starting point)" if result["baseline"] else "", checked)
+    return flags
 
-
-def _new_flags(data_dir: Path, flags: list[dict], now: datetime, settings: dict, source: str) -> list[dict]:
-    """Same ticker + same reason alerts at most once per New York calendar day."""
-    hist_path = data_dir / "alert_history.json"
-    history: dict = read_json(hist_path, {})
-    today = now.astimezone(NY).date()
-    cutoff = (today - timedelta(days=14)).isoformat()
-    history = {d: v for d, v in history.items() if d >= cutoff}
-    seen = set(history.get(today.isoformat(), []))
-
-    a = settings["alerts"]
-    owner = os.environ.get("GITHUB_REPOSITORY_OWNER") if a["mention_owner"] else None
-    new, opened = [], 0
-    for f in flags:
-        key = f"{f['ticker']}|{f['reason']}"
-        if key in seen:
-            continue
-        new.append(f)
-        if a["open_github_issues"]:
-            if opened >= a["max_issues_per_run"]:
-                log.warning("Issue limit (%d) reached; %s will be retried next run", a["max_issues_per_run"], key)
-                continue
-            ok = github_issues.open_issue(github_issues.issue_title(f),
-                                          github_issues.issue_body(f, source, f["timestamp"], owner))
-            opened += 1
-            if not ok and os.environ.get("GITHUB_TOKEN"):
-                continue   # on GitHub but failed: try again next run
-        seen.add(key)
-    history[today.isoformat()] = sorted(seen)
-    write_json(hist_path, history)
-    return new

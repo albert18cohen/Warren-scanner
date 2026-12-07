@@ -71,25 +71,49 @@ one_month_drop = 0.20
 month_lookback_days = 30
 # Also flag any close at or below the buy-below price.
 flag_below_buy_price = true
+# "Getting close": flag a close above buy-below but within this much of it.
+near_buy_below = 0.10
 
 [intraday]
 # Flag a stock down at least this much today (from yesterday's close).
 one_day_drop = 0.10
 # Flag a price at or below the buy-below price.
 flag_below_buy_price = true
+# "Getting close": flag a price above buy-below but within this much of it.
+near_buy_below = 0.10
 # Market-hours window, New York time. Runs that GitHub starts late are still
 # allowed up to this many minutes after the close.
 grace_minutes_after_close = 20
 
 [alerts]
-# Open a GitHub Issue (which emails you) for each NEW flag.
-open_github_issues = false
-# The same ticker + reason opens at most one issue per day (New York date).
-# Mention the repository owner in each issue so GitHub is sure to notify you.
+# HOW EMAILS WORK (each email is a GitHub Issue, which GitHub emails to you):
+#  1. Act now - one email per run, only when something NEW is at or below its
+#     buy-below price (later also: insider buying after a drop, a new report
+#     that changes the grade or price, or a scanner breakdown).
+#  2. Watch - one email a day after the close, only if something new:
+#     big drops that are still above buy-below, and stocks getting close.
+#  3. Everything else waits for the Sunday digest.
+# ALERTS.md always shows every current flag, whatever its tier.
+#
+# Set to false to turn every email off (ALERTS.md still updates).
+open_github_issues = true
+# Mention you in each email-issue so GitHub notifies you even if you only
+# follow "Participating and @mentions" on this repository.
 mention_owner = true
-# Never open more than this many issues in a single run (a safety valve
-# in case something goes wrong and everything gets flagged at once).
-max_issues_per_run = 15
+# There's no daily cap: each run sends at most ONE "act now" email, with every new
+# item in it. If one email lists this many or more, it says so plainly, because
+# with Buffett's approach that should be rare (often bad data or a market-wide drop).
+unusual_act_now_count = 8
+# The daily "Watch" email goes out at or after this New York time.
+watch_email_time = "16:30"
+# The same stock + reason never emails twice while it lasts. It counts as over
+# once it hasn't shown up for this many trading days; if it comes back after
+# that, you get emailed again.
+resolve_after_trading_days = 2
+# Send the Sunday digest (DIGEST.md plus one email) after the weekly grading.
+weekly_digest = true
+# How many "closest to buy-below" stocks the digest lists.
+digest_closest = 10
 
 [limits]
 # Stay safely under each service's published limit.

@@ -75,11 +75,15 @@ def test_nightly_end_to_end(repo, settings):
     massive = FakeMassive()
     new = jobs.run_nightly(settings, repo / "data", repo, massive, SATURDAY_1AM, Problems())
     assert massive.requested == ["2026-12-04", "2026-12-03", "2026-11-04"]
-    assert sorted(f["reason"] for f in new) == ["down_1d", "down_1m"]   # 30 vs 34, 30 vs 40
+    # 30 vs 34, 30 vs 40, and $30 is within 10% of its buy-below price
+    assert sorted(f["reason"] for f in new) == ["down_1d", "down_1m", "near_buy"]
     md = (repo / "ALERTS.md").read_text()
     assert "STDY" in md and "Down sharply in one day" in md and "prices from 2026-12-04" in md
     data = read_json(repo / "data" / "alerts.json", {})
-    assert len(data["nightly"]["flags"]) == 2
+    assert len(data["nightly"]["flags"]) == 3
+    assert "Daily watch email" in md
+    prices = read_json(repo / "data" / "prices.json", {})
+    assert prices["date"] == "2026-12-04" and prices["closes"]["STDY"] == 30.0
 
 
 def test_nightly_steps_back_when_day_not_ready(repo, settings):
@@ -89,28 +93,6 @@ def test_nightly_steps_back_when_day_not_ready(repo, settings):
     when = datetime(2026, 12, 8, 2, 0, tzinfo=timezone.utc)
     jobs.run_nightly(settings, repo / "data", repo, massive, when, Problems())
     assert massive.requested[:2] == ["2026-12-07", "2026-12-04"]
-
-
-def test_same_alert_only_once_per_day(repo, settings, monkeypatch):
-    weekly(repo, settings)
-    opened = []
-    monkeypatch.setattr(alerts.github_issues, "open_issue", lambda t, b: opened.append(t) or True)
-    first = jobs.run_nightly(settings, repo / "data", repo, FakeMassive(), SATURDAY_1AM, Problems())
-    second = jobs.run_nightly(settings, repo / "data", repo, FakeMassive(), SATURDAY_1AM, Problems())
-    assert len(first) == 2 and second == [] and len(opened) == 2
-    # Still listed as current flags in ALERTS.md on the second run
-    assert len(read_json(repo / "data" / "alerts.json", {})["nightly"]["flags"]) == 2
-
-
-def test_issue_limit_per_run(repo, settings, monkeypatch):
-    weekly(repo, settings)
-    opened = []
-    monkeypatch.setattr(alerts.github_issues, "open_issue", lambda t, b: opened.append(t) or True)
-    settings = dict(settings, alerts=dict(settings["alerts"], max_issues_per_run=1))
-    jobs.run_nightly(settings, repo / "data", repo, FakeMassive(), SATURDAY_1AM, Problems())
-    assert len(opened) == 1
-    hist = read_json(repo / "data" / "alert_history.json", {})
-    assert len(hist["2026-12-05"]) == 1     # the other one will be retried next run
 
 
 def test_intraday_end_to_end(repo, settings):
