@@ -51,8 +51,8 @@ def weekly(tmp_path, submissions):
 
 
 def load():
-    from scanner.config import ROOT, load_settings
-    return load_settings(ROOT / "settings.toml")
+    from conftest import test_settings
+    return test_settings()
 
 
 def test_financials_get_no_buy_below(tmp_path):
@@ -70,3 +70,28 @@ def test_normal_company_keeps_buy_below_and_gets_moat(tmp_path):
     s = weekly(tmp_path, {101: {"sic": "3560", "filings": {"recent": {"form": ["10-K"], "filingDate": ["2026-02-20"]}}}})
     assert s["buy_below"] and s["valuation_note"] is None
     assert s["moat"]["score"] is not None
+
+
+def test_health_checks_refuse_silent_empties(tmp_path, settings):
+    import json
+    import pytest
+    from conftest import FakeMassive
+    (tmp_path / "data").mkdir()
+    real = dict(settings, health=dict(settings["health"], min_companies_per_year=1000))
+    with pytest.raises(jobs.JobFailed, match="too few companies"):
+        jobs.run_weekly(real, tmp_path / "data", tmp_path, FakeSecClient(), FakeFinnhub(),
+                        datetime(2026, 12, 7, 4, 0, tzinfo=timezone.utc), Problems())
+    # A quality list that would collapse from 100 to 1 is not saved.
+    (tmp_path / "data" / "quality_list.json").write_text(json.dumps({"count": 100, "stocks": []}))
+    with pytest.raises(jobs.JobFailed, match="shrink"):
+        jobs.run_weekly(settings, tmp_path / "data", tmp_path, FakeSecClient(), FakeFinnhub(),
+                        datetime(2026, 12, 7, 4, 0, tzinfo=timezone.utc), Problems())
+    assert read_json(tmp_path / "data" / "quality_list.json", {})["count"] == 100
+    # Massive returning a handful of prices is treated as broken, not as "no drops".
+    (tmp_path / "data" / "quality_list.json").unlink()
+    jobs.run_weekly(settings, tmp_path / "data", tmp_path, FakeSecClient(), FakeFinnhub(),
+                    datetime(2026, 12, 7, 4, 0, tzinfo=timezone.utc), Problems())
+    real = dict(settings, health=dict(settings["health"], min_massive_tickers=3000))
+    with pytest.raises(jobs.JobFailed, match="incomplete"):
+        jobs.run_nightly(real, tmp_path / "data", tmp_path, FakeMassive(),
+                         datetime(2026, 12, 5, 6, 0, tzinfo=timezone.utc), Problems())

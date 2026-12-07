@@ -166,6 +166,21 @@ weekly_digest = true
 # How many "closest to buy-below" stocks the digest lists.
 digest_closest = 10
 
+[health]
+# Checks that catch silent failures (a source returning almost nothing), so a
+# broken data feed never quietly turns into "no alerts". A failed check keeps the
+# previous results and sends one "scanner problem" email until it works again.
+# Weekly: each year should have net income for at least this many companies...
+min_companies_per_year = 1000
+# ...and the quality list may not shrink by more than this share in one week.
+max_quality_list_drop = 0.6
+# Nightly: Massive should return prices for at least this many US stocks.
+min_massive_tickers = 3000
+# Market hours: Finnhub should return quotes for at least this share of the list.
+min_quote_share = 0.5
+# If the nightly check hasn't produced prices for this many trading days, email.
+stale_after_trading_days = 2
+
 [limits]
 # Stay safely under each service's published limit.
 sec_requests_per_second = 4        # SEC allows 10

@@ -46,6 +46,7 @@ def run_watch(settings: dict, data_dir, root, finnhub, sec_client=None, massive=
     nightly_after = _at(today, w["nightly_after"])
     last_nightly_try = None
 
+    jobs.check_staleness(settings, data_dir, start)
     last_keys, last_save = None, start
     while True:
         now = clock()

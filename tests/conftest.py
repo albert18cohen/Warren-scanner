@@ -12,9 +12,16 @@ from scanner.config import load_settings  # noqa: E402
 from scanner.http import HttpError  # noqa: E402
 
 
+def test_settings():
+    """The real settings, with the health minimums scaled down to the tiny sample data."""
+    s = load_settings(ROOT / "settings.toml")
+    s["health"].update(min_companies_per_year=1, min_massive_tickers=1)
+    return s
+
+
 @pytest.fixture
 def settings():
-    return load_settings(ROOT / "settings.toml")
+    return test_settings()
 
 
 def load_sample(name):

@@ -85,6 +85,11 @@ so each run stops itself in time and the next scheduled one carries on.
   emailed twice while it lasts; if it goes away for two trading days and comes back,
   you hear about it again. If one email lists many stocks at once, it says so, because
   with Buffett's approach that should be rare.
+- **Health checks**: a broken data feed must never look like "no alerts". If SEC returns
+  numbers for too few companies, the quality list would shrink by more than 60% in a
+  week, Massive returns prices for fewer than 3,000 stocks, Finnhub answers for less
+  than half the list, or the nightly prices or weekly list go stale, the scanner keeps
+  the previous results and sends one "Scanner problem" email until it works again.
 - **Moat footprint** (0-100, in each email and in data/quality_list.json): a
   numbers-only proxy built from SEC data (return on equity level and consistency,
   gross-margin steadiness, how rarely profits fall hard, steady free cash flow).

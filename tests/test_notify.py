@@ -147,7 +147,7 @@ def test_failed_send_is_retried_next_run(tmp_path, settings, monkeypatch):
 def test_health_emails_once_until_fixed(tmp_path, settings, sent):
     assert notify.health_failed(tmp_path, "nightly", "Massive returned no prices", MON_10AM, settings)
     assert notify.health_failed(tmp_path, "nightly", "Massive returned no prices", TUE_10AM, settings)
-    assert len(sent) == 1 and sent[0][0] == "Scanner problem: the nightly check stopped working"
+    assert len(sent) == 1 and sent[0][0] == "Scanner problem: nightly check stopped working"
     notify.health_ok(tmp_path, "nightly")
     notify.health_failed(tmp_path, "nightly", "again", FRI_10AM, settings)
     assert len(sent) == 2
@@ -195,3 +195,13 @@ def test_moat_score():
     no_margin = {y: {k: v for k, v in d.items() if k != "gross_profit"} for y, d in great.items()}
     m3 = moat.moat_score(no_margin, years)
     assert "margin_stability" in m3["missing"] and "no gross-margin data" in moat.describe(m3)
+
+
+def test_stale_data_emails_once(tmp_path, settings, sent):
+    import json
+    (tmp_path / "alerts.json").write_text(json.dumps({"nightly": {"price_date": "2026-12-01"}}))
+    (tmp_path / "quality_list.json").write_text(json.dumps({"generated_at": "2026-12-06 22:30 EST"}))
+    assert jobs.check_staleness(settings, tmp_path, TUE_10AM) == [
+        "the nightly check's latest prices are from 2026-12-01"]
+    jobs.check_staleness(settings, tmp_path, TUE_10AM)
+    assert len(sent) == 1 and "nightly prices" in sent[0][0]

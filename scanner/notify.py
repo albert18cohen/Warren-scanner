@@ -346,7 +346,7 @@ def health_failed(data_dir: Path, job: str, message: str, now: datetime, setting
     stamp = local.strftime("%Y-%m-%d %H:%M %Z")
     flag = {"ticker": f"SCANNER-{job}", "name": f"{job} job", "reason": "health", "detail": message,
             "timestamp": stamp, "source": job}
-    title = f"Scanner problem: the {job} check stopped working"
+    title = f"Scanner problem: {job.replace('-', ' ')} check stopped working"
     body = "\n".join([f"The {job} check stopped on {stamp}:", "", f"> {message}", "",
                       "You won't get another email about this until it works again and then breaks "
                       "again. The run page on the Actions tab has the details."]

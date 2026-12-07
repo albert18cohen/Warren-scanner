@@ -47,6 +47,14 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
     if missing_critical:
         raise JobFailed(f"SEC data unavailable for {', '.join(missing_critical)}; "
                         "keeping last week's quality list")
+    h = settings["health"]
+    ni_counts = {y: sum(1 for c in history.companies.values() if "net_income" in c.get(y, {})) for y in years}
+    thin = [y for y, n in ni_counts.items() if n < h["min_companies_per_year"]]
+    if len(thin) > len(years) // 2:
+        raise JobFailed(f"SEC returned net income for too few companies in {len(thin)} of {len(years)} years "
+                        f"(fewest: {min(ni_counts.values())}); keeping last week's quality list")
+    for y in thin:
+        problems.add(f"SEC returned net income for only {ni_counts[y]} companies for {y}")
 
     passed, near_misses, graded = [], [], 0
     for cik, company in history.companies.items():
@@ -169,6 +177,11 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
         "stocks": stocks,
     }
     previous = read_json(data_dir / "quality_list.json", {})
+    before = previous.get("count") or 0
+    if before >= 20 and len(stocks) < before * (1 - settings["health"]["max_quality_list_drop"]):
+        raise JobFailed(f"The quality list would shrink from {before} to {len(stocks)} companies in one week, "
+                        "which usually means missing data; keeping last week's list. If it's real, "
+                        "raise max_quality_list_drop in settings.toml and run the weekly job again.")
     write_json(data_dir / "quality_list.json", out)
     write_json(data_dir / "near_misses.json",
                {"generated_at": stamp, "note": "Companies that failed exactly one quality test.",
@@ -220,6 +233,9 @@ def run_nightly(settings: dict, data_dir: Path, root: Path, massive, now: dateti
     latest_day, latest = _closes_for(massive, target, extra, problems)
     if latest_day is None:
         raise JobFailed("Massive returned no prices for the last few trading days")
+    if len(latest) < settings["health"]["min_massive_tickers"]:
+        raise JobFailed(f"Massive returned prices for only {len(latest)} stocks for {latest_day} "
+                        "(usually 10,000+), so the data looks incomplete")
     prev_day, prev = _closes_for(massive, previous_trading_day(latest_day, extra), extra, problems)
     month_target = trading_day_on_or_before(
         latest_day - timedelta(days=settings["nightly"]["month_lookback_days"]), extra)
@@ -278,6 +294,8 @@ def run_intraday(settings: dict, data_dir: Path, root: Path, finnhub, now: datet
         problems.add(f"...and {failures - 10} more Finnhub quote failures")
     if checked == 0:
         raise JobFailed("Finnhub returned no quotes")
+    if checked < len(stocks) * settings["health"]["min_quote_share"]:
+        raise JobFailed(f"Finnhub returned quotes for only {checked} of {len(stocks)} quality stocks")
     return alerts.record_run(data_dir, root, "intraday", found, checked=checked, problems=problems,
                              now=now, settings=settings, extra_closed=extra)
 
@@ -358,3 +376,27 @@ def run_filings(settings: dict, data_dir: Path, root: Path, sec_client, now: dat
     alerts.record_run(data_dir, root, "filings", keep + found, checked=len(by_cik), problems=problems,
                       now=now, settings=settings)
     return found
+
+
+# --------------------------------------------------------------------------- stale data
+def check_staleness(settings: dict, data_dir: Path, now: datetime) -> list[str]:
+    """Problems with data that should have been refreshed by now (one email each, via notify)."""
+    from . import notify
+    extra = parse_extra_closed(settings["calendar"]["extra_closed_days"])
+    today = now.astimezone(NY).date()
+    found = []
+    nightly = (read_json(data_dir / "alerts.json", {}).get("nightly") or {})
+    oldest_ok = today
+    for _ in range(settings["health"]["stale_after_trading_days"] + 1):
+        oldest_ok = previous_trading_day(oldest_ok, extra)
+    pd = nightly.get("price_date")
+    if pd and pd < oldest_ok.isoformat():
+        found.append(("nightly-prices", f"the nightly check's latest prices are from {pd}"))
+    gen = read_json(data_dir / "quality_list.json", {}).get("generated_at", "")
+    if gen and gen[:10] < (today - timedelta(days=9)).isoformat():
+        found.append(("weekly-list", f"the quality list was last graded {gen[:10]}"))
+    for job, msg in found:
+        notify.health_failed(data_dir, job, msg + ", so it hasn't been refreshed on schedule", now, settings)
+    for job in {"nightly-prices", "weekly-list"} - {j for j, _ in found}:
+        notify.health_ok(data_dir, job)
+    return [m for _, m in found]
