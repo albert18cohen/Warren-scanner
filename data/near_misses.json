@@ -1,0 +1,2647 @@
+{
+  "generated_at": "2026-12-07 15:18 EST",
+  "note": "Companies that failed exactly one quality test.",
+  "count": 528,
+  "stocks": [
+    {
+      "ticker": "AB",
+      "name": "ALLIANCEBERNSTEIN HOLDING L.P.",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "ABBNY",
+      "name": "ABB LTD",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "ABG",
+      "name": "ASBURY AUTOMOTIVE GROUP INC",
+      "failed": "long-term debt is 6.29x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ACI",
+      "name": "Albertsons Companies, Inc.",
+      "failed": "long-term debt is 38.72x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ACIW",
+      "name": "ACI WORLDWIDE, INC.",
+      "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "ACU",
+      "name": "ACME UNITED CORP",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES INC",
+      "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "failed": "lost money in 3 years (2016, 2017, 2018)"
+    },
+    {
+      "ticker": "ADUS",
+      "name": "Addus HomeCare Corp",
+      "failed": "average return on equity 8.1% is not above 15%"
+    },
+    {
+      "ticker": "AGX",
+      "name": "ARGAN INC",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "AGYS",
+      "name": "AGILYSYS INC",
+      "failed": "lost money in 5 years (2016, 2017, 2018, 2019, 2020)"
+    },
+    {
+      "ticker": "AIZ",
+      "name": "ASSURANT, INC.",
+      "failed": "average return on equity 14.9% is not above 15%"
+    },
+    {
+      "ticker": "AKAM",
+      "name": "AKAMAI TECHNOLOGIES INC",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "ALG",
+      "name": "ALAMO GROUP INC",
+      "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "ALGN",
+      "name": "ALIGN TECHNOLOGY INC",
+      "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "ALRM",
+      "name": "Alarm.com Holdings, Inc.",
+      "failed": "average return on equity 12.3% is not above 15%"
+    },
+    {
+      "ticker": "ALSN",
+      "name": "Allison Transmission Holdings Inc",
+      "failed": "long-term debt is 4.67x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ALX",
+      "name": "ALEXANDERS INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "AMAL",
+      "name": "Amalgamated Financial Corp.",
+      "failed": "average return on equity 13.7% is not above 15%"
+    },
+    {
+      "ticker": "AME",
+      "name": "AMETEK INC/",
+      "failed": "average return on equity 14.6% is not above 15%"
+    },
+    {
+      "ticker": "AMGN",
+      "name": "AMGEN INC",
+      "failed": "long-term debt is 7.08x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AMKR",
+      "name": "AMKOR TECHNOLOGY, INC.",
+      "failed": "average return on equity 13.7% is not above 15%"
+    },
+    {
+      "ticker": "AMPH",
+      "name": "Amphastar Pharmaceuticals, Inc.",
+      "failed": "long-term debt is 6.32x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AMSF",
+      "name": "AMERISAFE INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "AMT",
+      "name": "AMERICAN TOWER CORP /MA/",
+      "failed": "long-term debt is 12.87x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AN",
+      "name": "AUTONATION, INC.",
+      "failed": "long-term debt is 5.71x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ANG-PD",
+      "name": "American National Group Inc.",
+      "failed": "long-term debt is 5.54x net income (max 4.0x)"
+    },
+    {
+      "ticker": "APOG",
+      "name": "APOGEE ENTERPRISES, INC.",
+      "failed": "long-term debt is 4.71x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ARES",
+      "name": "Ares Management Corp",
+      "failed": "free cash flow negative in 8 years"
+    },
+    {
+      "ticker": "ARLP",
+      "name": "ALLIANCE RESOURCE PARTNERS LP",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "AROW",
+      "name": "ARROW FINANCIAL CORP",
+      "failed": "average return on equity 10.5% is not above 15%"
+    },
+    {
+      "ticker": "ASB",
+      "name": "ASSOCIATED BANC-CORP",
+      "failed": "average return on equity 6.9% is not above 15%"
+    },
+    {
+      "ticker": "ASII",
+      "name": "Accredited Solutions, Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "ATH-PA",
+      "name": "Athene Holding Ltd.",
+      "failed": "average return on equity 9.3% is not above 15%"
+    },
+    {
+      "ticker": "ATLC",
+      "name": "Atlanticus Holdings Corp",
+      "failed": "lost money in 2 years (2016, 2017)"
+    },
+    {
+      "ticker": "ATR",
+      "name": "APTARGROUP, INC.",
+      "failed": "average return on equity 13.2% is not above 15%"
+    },
+    {
+      "ticker": "AUB",
+      "name": "Atlantic Union Bankshares Corp",
+      "failed": "average return on equity 7.9% is not above 15%"
+    },
+    {
+      "ticker": "AVY",
+      "name": "Avery Dennison Corp",
+      "failed": "long-term debt is 4.65x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AX",
+      "name": "Axos Financial, Inc.",
+      "failed": "latest revenue $65,789,000 is below the minimum"
+    },
+    {
+      "ticker": "AXIM",
+      "name": "AXIM BIOTECHNOLOGIES, INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "AXP",
+      "name": "AMERICAN EXPRESS CO",
+      "failed": "long-term debt is 5.21x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AXTA",
+      "name": "Axalta Coating Systems Ltd.",
+      "failed": "long-term debt is 8.39x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AZZ",
+      "name": "AZZ INC",
+      "failed": "average return on equity 9.5% is not above 15%"
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "BABB",
+      "name": "BAB, INC.",
+      "failed": "latest revenue $3,439,398 is below the minimum"
+    },
+    {
+      "ticker": "BAH",
+      "name": "Booz Allen Hamilton Holding Corp",
+      "failed": "long-term debt is 4.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "BANF",
+      "name": "BANCFIRST CORP /OK/",
+      "failed": "average return on equity 14.2% is not above 15%"
+    },
+    {
+      "ticker": "BBSI",
+      "name": "BARRETT BUSINESS SERVICES INC",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "BBW",
+      "name": "BUILD-A-BEAR WORKSHOP INC",
+      "failed": "lost money in 2 years (2018, 2020)"
+    },
+    {
+      "ticker": "BBY",
+      "name": "BEST BUY CO INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "BCLI",
+      "name": "BRAINSTORM CELL THERAPEUTICS INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "BCML",
+      "name": "BayCom Corp",
+      "failed": "average return on equity 7.7% is not above 15%"
+    },
+    {
+      "ticker": "BCO",
+      "name": "BRINKS CO",
+      "failed": "long-term debt is 19.08x net income (max 4.0x)"
+    },
+    {
+      "ticker": "BCPC",
+      "name": "BALCHEM CORP",
+      "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "BDL",
+      "name": "FLANIGANS ENTERPRISES INC",
+      "failed": "average return on equity 11.7% is not above 15%"
+    },
+    {
+      "ticker": "BELFA",
+      "name": "BEL FUSE INC /NJ",
+      "failed": "lost money in 3 years (2016, 2017, 2019)"
+    },
+    {
+      "ticker": "BFC",
+      "name": "Bank First Corp",
+      "failed": "average return on equity 11.5% is not above 15%"
+    },
+    {
+      "ticker": "BFLR",
+      "name": "BLUEFLARE, INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "BLDR",
+      "name": "Builders FirstSource, Inc.",
+      "failed": "long-term debt is 10.17x net income (max 4.0x)"
+    },
+    {
+      "ticker": "BOOT",
+      "name": "Boot Barn Holdings, Inc.",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "BERKSHIRE HATHAWAY INC",
+      "failed": "average return on equity 10.6% is not above 15%"
+    },
+    {
+      "ticker": "BRKR",
+      "name": "BRUKER CORP",
+      "failed": "latest year's net income is not positive"
+    },
+    {
+      "ticker": "BSM",
+      "name": "Black Stone Minerals, L.P.",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "BSRR",
+      "name": "SIERRA BANCORP",
+      "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "BSX",
+      "name": "BOSTON SCIENTIFIC CORP",
+      "failed": "average return on equity 7.8% is not above 15%"
+    },
+    {
+      "ticker": "BSY",
+      "name": "BENTLEY SYSTEMS INC",
+      "failed": "long-term debt is 4.49x net income (max 4.0x)"
+    },
+    {
+      "ticker": "BUKS",
+      "name": "BUTLER NATIONAL CORP",
+      "failed": "latest revenue $97,967,000 is below the minimum"
+    },
+    {
+      "ticker": "BUSE",
+      "name": "FIRST BUSEY CORP /NV/",
+      "failed": "average return on equity 8.8% is not above 15%"
+    },
+    {
+      "ticker": "BWB",
+      "name": "Bridgewater Bancshares Inc",
+      "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "BWXT",
+      "name": "BWX Technologies, Inc.",
+      "failed": "long-term debt is 6.13x net income (max 4.0x)"
+    },
+    {
+      "ticker": "BX",
+      "name": "Blackstone Inc.",
+      "failed": "long-term debt is 4.17x net income (max 4.0x)"
+    },
+    {
+      "ticker": "BY",
+      "name": "BYLINE BANCORP, INC.",
+      "failed": "average return on equity 11.0% is not above 15%"
+    },
+    {
+      "ticker": "CALM",
+      "name": "CAL-MAINE FOODS INC",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "CANN",
+      "name": "TREES Corp (Colorado)",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "CARR",
+      "name": "CARRIER GLOBAL Corp",
+      "failed": "long-term debt is 7.66x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CASS",
+      "name": "CASS INFORMATION SYSTEMS INC",
+      "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "CB",
+      "name": "Chubb Ltd",
+      "failed": "average return on equity 13.7% is not above 15%"
+    },
+    {
+      "ticker": "CBRE",
+      "name": "CBRE GROUP, INC.",
+      "failed": "long-term debt is 4.36x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CBT",
+      "name": "CABOT CORP",
+      "failed": "lost money in 2 years (2018, 2020)"
+    },
+    {
+      "ticker": "CCB",
+      "name": "COASTAL FINANCIAL CORP",
+      "failed": "average return on equity 13.0% is not above 15%"
+    },
+    {
+      "ticker": "CCBG",
+      "name": "CAPITAL CITY BANK GROUP INC",
+      "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "CCNE",
+      "name": "CNB FINANCIAL CORP/PA",
+      "failed": "average return on equity 10.3% is not above 15%"
+    },
+    {
+      "ticker": "CCS",
+      "name": "Century Communities, Inc.",
+      "failed": "free cash flow negative in 6 years"
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corp",
+      "failed": "long-term debt is 4.33x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CFFI",
+      "name": "C & F FINANCIAL CORP",
+      "failed": "average return on equity 11.7% is not above 15%"
+    },
+    {
+      "ticker": "CFR",
+      "name": "CULLEN/FROST BANKERS, INC.",
+      "failed": "average return on equity 14.7% is not above 15%"
+    },
+    {
+      "ticker": "CG",
+      "name": "Carlyle Group Inc.",
+      "failed": "free cash flow negative in 7 years"
+    },
+    {
+      "ticker": "CHCO",
+      "name": "CITY HOLDING CO",
+      "failed": "latest revenue $74,288,000 is below the minimum"
+    },
+    {
+      "ticker": "CHDN",
+      "name": "Churchill Downs Inc",
+      "failed": "long-term debt is 13.23x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CHMG",
+      "name": "CHEMUNG FINANCIAL CORP",
+      "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "CHR",
+      "name": "Cheer Holding, Inc.",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "CHRW",
+      "name": "C. H. ROBINSON WORLDWIDE, INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "CHSCL",
+      "name": "CHS INC",
+      "failed": "average return on equity 11.3% is not above 15%"
+    },
+    {
+      "ticker": "CINF",
+      "name": "CINCINNATI FINANCIAL CORP",
+      "failed": "average return on equity 13.1% is not above 15%"
+    },
+    {
+      "ticker": "CIX",
+      "name": "COMPX INTERNATIONAL INC",
+      "failed": "average return on equity 12.3% is not above 15%"
+    },
+    {
+      "ticker": "CIZN",
+      "name": "CITIZENS HOLDING CO /MS/",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "CLH",
+      "name": "CLEAN HARBORS INC",
+      "failed": "long-term debt is 7.07x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "COMCAST CORP",
+      "failed": "long-term debt is 4.65x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CME",
+      "name": "CME GROUP INC.",
+      "failed": "average return on equity 11.8% is not above 15%"
+    },
+    {
+      "ticker": "CMRE",
+      "name": "Costamare Inc.",
+      "failed": "long-term debt is 4.16x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CNA",
+      "name": "CNA FINANCIAL CORP",
+      "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "CNH",
+      "name": "CNH Industrial N.V.",
+      "failed": "lost money in 2 years (2016, 2020)"
+    },
+    {
+      "ticker": "CNOB",
+      "name": "ConnectOne Bancorp, Inc.",
+      "failed": "average return on equity 8.1% is not above 15%"
+    },
+    {
+      "ticker": "CNXN",
+      "name": "PC CONNECTION INC",
+      "failed": "average return on equity 10.1% is not above 15%"
+    },
+    {
+      "ticker": "COFS",
+      "name": "CHOICEONE FINANCIAL SERVICES INC",
+      "failed": "average return on equity 10.4% is not above 15%"
+    },
+    {
+      "ticker": "COLB",
+      "name": "COLUMBIA BANKING SYSTEM, INC.",
+      "failed": "average return on equity 10.8% is not above 15%"
+    },
+    {
+      "ticker": "COLL",
+      "name": "COLLEGIUM PHARMACEUTICAL, INC",
+      "failed": "lost money in 5 years (2016, 2017, 2018, 2019, 2022)"
+    },
+    {
+      "ticker": "COLM",
+      "name": "COLUMBIA SPORTSWEAR CO",
+      "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "COP",
+      "name": "CONOCOPHILLIPS",
+      "failed": "lost money in 3 years (2016, 2017, 2020)"
+    },
+    {
+      "ticker": "CPAY",
+      "name": "CORPAY, INC.",
+      "failed": "long-term debt is 9.35x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CPB",
+      "name": "CAMPBELL'S Co",
+      "failed": "long-term debt is 11.04x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CPSS",
+      "name": "CONSUMER PORTFOLIO SERVICES, INC.",
+      "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "CRC",
+      "name": "California Resources Corp",
+      "failed": "lost money in 2 years (2017, 2019)"
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "failed": "average return on equity 6.5% is not above 15%"
+    },
+    {
+      "ticker": "CRTO",
+      "name": "Criteo S.A.",
+      "failed": "average return on equity 8.4% is not above 15%"
+    },
+    {
+      "ticker": "CSBB",
+      "name": "CSB Bancorp, Inc.",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "CSV",
+      "name": "CARRIAGE SERVICES INC",
+      "failed": "long-term debt is 10.26x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CTBI",
+      "name": "COMMUNITY TRUST BANCORP INC /KY/",
+      "failed": "average return on equity 11.8% is not above 15%"
+    },
+    {
+      "ticker": "CTRE",
+      "name": "CareTrust REIT, Inc.",
+      "failed": "average return on equity 4.6% is not above 15%"
+    },
+    {
+      "ticker": "CTS",
+      "name": "CTS CORP",
+      "failed": "average return on equity 7.3% is not above 15%"
+    },
+    {
+      "ticker": "CUBE",
+      "name": "CubeSmart",
+      "failed": "average return on equity 11.8% is not above 15%"
+    },
+    {
+      "ticker": "CVBF",
+      "name": "CVB FINANCIAL CORP",
+      "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "CVI",
+      "name": "CVR ENERGY INC",
+      "failed": "long-term debt is 62.96x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CVLT",
+      "name": "COMMVAULT SYSTEMS INC",
+      "failed": "lost money in 5 years (2016, 2017, 2019, 2020, 2022)"
+    },
+    {
+      "ticker": "CWBC",
+      "name": "Community West Bancshares",
+      "failed": "average return on equity 10.3% is not above 15%"
+    },
+    {
+      "ticker": "CWCO",
+      "name": "Consolidated Water Co. Ltd.",
+      "failed": "average return on equity 8.4% is not above 15%"
+    },
+    {
+      "ticker": "CZNC",
+      "name": "CITIZENS & NORTHERN CORP",
+      "failed": "average return on equity 9.3% is not above 15%"
+    },
+    {
+      "ticker": "CZWI",
+      "name": "Citizens Community Bancorp Inc.",
+      "failed": "average return on equity 9.2% is not above 15%"
+    },
+    {
+      "ticker": "DAC",
+      "name": "Danaos Corp",
+      "failed": "lost money in 2 years (2016, 2018)"
+    },
+    {
+      "ticker": "DFIN",
+      "name": "Donnelley Financial Solutions, Inc.",
+      "failed": "long-term debt is 5.29x net income (max 4.0x)"
+    },
+    {
+      "ticker": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "DGII",
+      "name": "DIGI INTERNATIONAL INC",
+      "failed": "average return on equity 4.1% is not above 15%"
+    },
+    {
+      "ticker": "DGX",
+      "name": "QUEST DIAGNOSTICS INC",
+      "failed": "long-term debt is 5.72x net income (max 4.0x)"
+    },
+    {
+      "ticker": "DIOD",
+      "name": "DIODES INC /DEL/",
+      "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "DLB",
+      "name": "Dolby Laboratories, Inc.",
+      "failed": "average return on equity 9.7% is not above 15%"
+    },
+    {
+      "ticker": "DLR",
+      "name": "DIGITAL REALTY TRUST, INC.",
+      "failed": "average return on equity 5.1% is not above 15%"
+    },
+    {
+      "ticker": "DLTI",
+      "name": "DLT Resolution Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "DMLP",
+      "name": "DORCHESTER MINERALS, L.P.",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "DORM",
+      "name": "Dorman Products, Inc.",
+      "failed": "average return on equity 13.1% is not above 15%"
+    },
+    {
+      "ticker": "DOX",
+      "name": "AMDOCS LTD",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "DSGX",
+      "name": "DESCARTES SYSTEMS GROUP INC",
+      "failed": "average return on equity 9.6% is not above 15%"
+    },
+    {
+      "ticker": "DTGI",
+      "name": "Digerati Technologies, Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "DVN",
+      "name": "DEVON ENERGY CORP/DE",
+      "failed": "lost money in 3 years (2016, 2019, 2020)"
+    },
+    {
+      "ticker": "DXCM",
+      "name": "DEXCOM INC",
+      "failed": "lost money in 3 years (2016, 2017, 2018)"
+    },
+    {
+      "ticker": "EACO",
+      "name": "EACO CORP",
+      "failed": "free cash flow negative in 5 years"
+    },
+    {
+      "ticker": "EBC",
+      "name": "Eastern Bankshares, Inc.",
+      "failed": "average return on equity 5.1% is not above 15%"
+    },
+    {
+      "ticker": "EBF",
+      "name": "ENNIS, INC.",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "EDU",
+      "name": "New Oriental Education & Technology Group Inc.",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "EFSC",
+      "name": "ENTERPRISE FINANCIAL SERVICES CORP",
+      "failed": "average return on equity 10.7% is not above 15%"
+    },
+    {
+      "ticker": "EFX",
+      "name": "EQUIFAX INC",
+      "failed": "long-term debt is 7.75x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EG",
+      "name": "EVEREST GROUP, LTD.",
+      "failed": "average return on equity 12.0% is not above 15%"
+    },
+    {
+      "ticker": "EHC",
+      "name": "Encompass Health Corp",
+      "failed": "long-term debt is 4.32x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ELA",
+      "name": "Envela Corp",
+      "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "ELS",
+      "name": "EQUITY LIFESTYLE PROPERTIES INC",
+      "failed": "long-term debt is 8.32x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ELV",
+      "name": "Elevance Health, Inc.",
+      "failed": "long-term debt is 5.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EMYB",
+      "name": "Embassy Bancorp, Inc.",
+      "failed": "average return on equity 13.2% is not above 15%"
+    },
+    {
+      "ticker": "ENBP",
+      "name": "ENB Financial Corp",
+      "failed": "average return on equity 12.3% is not above 15%"
+    },
+    {
+      "ticker": "ENS",
+      "name": "EnerSys",
+      "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "ENVA",
+      "name": "Enova International, Inc.",
+      "failed": "long-term debt is 14.59x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EOG",
+      "name": "EOG RESOURCES INC",
+      "failed": "lost money in 2 years (2016, 2020)"
+    },
+    {
+      "ticker": "EPAM",
+      "name": "EPAM Systems, Inc.",
+      "failed": "average return on equity 13.6% is not above 15%"
+    },
+    {
+      "ticker": "ERII",
+      "name": "Energy Recovery, Inc.",
+      "failed": "average return on equity 10.6% is not above 15%"
+    },
+    {
+      "ticker": "ESE",
+      "name": "ESCO TECHNOLOGIES INC",
+      "failed": "average return on equity 9.9% is not above 15%"
+    },
+    {
+      "ticker": "ESNT",
+      "name": "Essent Group Ltd.",
+      "failed": "average return on equity 14.7% is not above 15%"
+    },
+    {
+      "ticker": "ESS",
+      "name": "ESSEX PROPERTY TRUST, INC.",
+      "failed": "average return on equity 10.3% is not above 15%"
+    },
+    {
+      "ticker": "EVTC",
+      "name": "EVERTEC, Inc.",
+      "failed": "long-term debt is 7.26x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EWBC",
+      "name": "EAST WEST BANCORP INC",
+      "failed": "latest revenue $55,316,000 is below the minimum"
+    },
+    {
+      "ticker": "EXE",
+      "name": "EXPAND ENERGY Corp",
+      "failed": "lost money in 5 years (2016, 2017, 2019, 2020, 2024)"
+    },
+    {
+      "ticker": "EXP",
+      "name": "EAGLE MATERIALS INC",
+      "failed": "long-term debt is 4.12x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group, Inc.",
+      "failed": "long-term debt is 4.74x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EXR",
+      "name": "Extra Space Storage Inc.",
+      "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "FBIZ",
+      "name": "FIRST BUSINESS FINANCIAL SERVICES, INC.",
+      "failed": "average return on equity 14.2% is not above 15%"
+    },
+    {
+      "ticker": "FBK",
+      "name": "FB Financial Corp",
+      "failed": "average return on equity 8.9% is not above 15%"
+    },
+    {
+      "ticker": "FBRT",
+      "name": "Franklin BSP Realty Trust, Inc.",
+      "failed": "average return on equity 4.7% is not above 15%"
+    },
+    {
+      "ticker": "FC",
+      "name": "FRANKLIN COVEY CO",
+      "failed": "lost money in 4 years (2017, 2018, 2019, 2020)"
+    },
+    {
+      "ticker": "FCF",
+      "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/",
+      "failed": "average return on equity 11.3% is not above 15%"
+    },
+    {
+      "ticker": "FCN",
+      "name": "FTI CONSULTING, INC",
+      "failed": "average return on equity 14.1% is not above 15%"
+    },
+    {
+      "ticker": "FCNCA",
+      "name": "FIRST CITIZENS BANCSHARES INC /DE/",
+      "failed": "long-term debt is 16.22x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FDBC",
+      "name": "FIDELITY D & D BANCORP INC",
+      "failed": "average return on equity 12.3% is not above 15%"
+    },
+    {
+      "ticker": "FFIN",
+      "name": "FIRST FINANCIAL BANKSHARES INC",
+      "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "FHB",
+      "name": "FIRST HAWAIIAN, INC.",
+      "failed": "average return on equity 10.0% is not above 15%"
+    },
+    {
+      "ticker": "FHN",
+      "name": "FIRST HORIZON CORP",
+      "failed": "average return on equity 10.6% is not above 15%"
+    },
+    {
+      "ticker": "FIBK",
+      "name": "FIRST INTERSTATE BANCSYSTEM INC",
+      "failed": "average return on equity 8.0% is not above 15%"
+    },
+    {
+      "ticker": "FLNG",
+      "name": "Flex LNG Ltd.",
+      "failed": "long-term debt is 24.87x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FMAO",
+      "name": "FARMERS & MERCHANTS BANCORP INC",
+      "failed": "average return on equity 8.6% is not above 15%"
+    },
+    {
+      "ticker": "FMBH",
+      "name": "FIRST MID BANCSHARES, INC.",
+      "failed": "average return on equity 9.4% is not above 15%"
+    },
+    {
+      "ticker": "FMCC",
+      "name": "FEDERAL HOME LOAN MORTGAGE CORP",
+      "failed": "long-term debt is 15.78x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FMFG",
+      "name": "Farmers & Merchants Bancshares, Inc.",
+      "failed": "average return on equity 12.0% is not above 15%"
+    },
+    {
+      "ticker": "FMNB",
+      "name": "FARMERS NATIONAL BANC CORP /OH/",
+      "failed": "average return on equity 13.3% is not above 15%"
+    },
+    {
+      "ticker": "FNB",
+      "name": "FNB CORP/PA/",
+      "failed": "average return on equity 7.9% is not above 15%"
+    },
+    {
+      "ticker": "FND",
+      "name": "Floor & Decor Holdings, Inc.",
+      "failed": "average return on equity 14.1% is not above 15%"
+    },
+    {
+      "ticker": "FNF",
+      "name": "Fidelity National Financial, Inc.",
+      "failed": "long-term debt is 7.31x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FNLC",
+      "name": "First Bancorp, Inc /ME/",
+      "failed": "average return on equity 13.4% is not above 15%"
+    },
+    {
+      "ticker": "FNWD",
+      "name": "Finward Bancorp",
+      "failed": "average return on equity 7.9% is not above 15%"
+    },
+    {
+      "ticker": "FORM",
+      "name": "FORMFACTOR INC",
+      "failed": "average return on equity 7.6% is not above 15%"
+    },
+    {
+      "ticker": "FOXA",
+      "name": "Fox Corp",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "FR",
+      "name": "FIRST INDUSTRIAL REALTY TRUST INC",
+      "failed": "average return on equity 11.5% is not above 15%"
+    },
+    {
+      "ticker": "FRAF",
+      "name": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
+      "failed": "average return on equity 11.1% is not above 15%"
+    },
+    {
+      "ticker": "FRHC",
+      "name": "Freedom Holding Corp.",
+      "failed": "free cash flow negative in 6 years"
+    },
+    {
+      "ticker": "FRME",
+      "name": "FIRST MERCHANTS CORP",
+      "failed": "average return on equity 9.9% is not above 15%"
+    },
+    {
+      "ticker": "FSV",
+      "name": "FirstService Corp",
+      "failed": "long-term debt is 5.6x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FTDR",
+      "name": "Frontdoor, Inc.",
+      "failed": "long-term debt is 4.6x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FTLF",
+      "name": "FITLIFE BRANDS, INC.",
+      "failed": "latest revenue $15,936,000 is below the minimum"
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "FULO",
+      "name": "FULLNET COMMUNICATIONS INC",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "FULT",
+      "name": "FULTON FINANCIAL CORP",
+      "failed": "average return on equity 10.4% is not above 15%"
+    },
+    {
+      "ticker": "FVTI",
+      "name": "Fortune Valley Treasures, Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "GABC",
+      "name": "GERMAN AMERICAN BANCORP, INC.",
+      "failed": "average return on equity 12.3% is not above 15%"
+    },
+    {
+      "ticker": "GBCI",
+      "name": "GLACIER BANCORP, INC.",
+      "failed": "average return on equity 7.7% is not above 15%"
+    },
+    {
+      "ticker": "GDRZF",
+      "name": "GOLD RESERVE LTD",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "GENC",
+      "name": "GENCOR INDUSTRIES INC",
+      "failed": "average return on equity 5.1% is not above 15%"
+    },
+    {
+      "ticker": "GFF",
+      "name": "GRIFFON CORP",
+      "failed": "long-term debt is 26.34x net income (max 4.0x)"
+    },
+    {
+      "ticker": "GGBY",
+      "name": "Alpha Investment Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "GHC",
+      "name": "Graham Holdings Co",
+      "failed": "average return on equity 7.6% is not above 15%"
+    },
+    {
+      "ticker": "GIC",
+      "name": "GLOBAL INDUSTRIAL Co",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "GILD",
+      "name": "GILEAD SCIENCES, INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "GM",
+      "name": "General Motors Co",
+      "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "GMBL",
+      "name": "ESPORTS ENTERTAINMENT GROUP, INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "GMED",
+      "name": "GLOBUS MEDICAL INC",
+      "failed": "average return on equity 7.2% is not above 15%"
+    },
+    {
+      "ticker": "GNE",
+      "name": "Genie Energy Ltd.",
+      "failed": "lost money in 2 years (2016, 2017)"
+    },
+    {
+      "ticker": "GOLF",
+      "name": "Acushnet Holdings Corp.",
+      "failed": "long-term debt is 4.95x net income (max 4.0x)"
+    },
+    {
+      "ticker": "GPC",
+      "name": "GENUINE PARTS CO",
+      "failed": "long-term debt is 72.72x net income (max 4.0x)"
+    },
+    {
+      "ticker": "GPI",
+      "name": "GROUP 1 AUTOMOTIVE INC",
+      "failed": "long-term debt is 10.58x net income (max 4.0x)"
+    },
+    {
+      "ticker": "GPOR",
+      "name": "GULFPORT ENERGY CORP",
+      "failed": "lost money in 5 years (2016, 2019, 2020, 2021, 2024)"
+    },
+    {
+      "ticker": "GRBK",
+      "name": "Green Brick Partners, Inc.",
+      "failed": "free cash flow negative in 5 years"
+    },
+    {
+      "ticker": "GSBC",
+      "name": "GREAT SOUTHERN BANCORP, INC.",
+      "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "GSL",
+      "name": "Global Ship Lease, Inc.",
+      "failed": "lost money in 3 years (2016, 2017, 2018)"
+    },
+    {
+      "ticker": "GXXM",
+      "name": "GEX MANAGEMENT, INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "HAFC",
+      "name": "HANMI FINANCIAL CORP",
+      "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "HASI",
+      "name": "HA Sustainable Infrastructure Capital, Inc.",
+      "failed": "average return on equity 6.6% is not above 15%"
+    },
+    {
+      "ticker": "HBB",
+      "name": "Hamilton Beach Brands Holding Co",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "HBCP",
+      "name": "HOME BANCORP, INC.",
+      "failed": "average return on equity 11.0% is not above 15%"
+    },
+    {
+      "ticker": "HBIA",
+      "name": "HILLS BANCORPORATION",
+      "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "HBT",
+      "name": "HBT Financial, Inc.",
+      "failed": "average return on equity 13.6% is not above 15%"
+    },
+    {
+      "ticker": "HCKT",
+      "name": "HACKETT GROUP, INC.",
+      "failed": "long-term debt is 5.86x net income (max 4.0x)"
+    },
+    {
+      "ticker": "HD",
+      "name": "HOME DEPOT, INC.",
+      "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "HDB",
+      "name": "HDFC BANK LTD",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "HDSN",
+      "name": "HUDSON TECHNOLOGIES INC /NY",
+      "failed": "lost money in 3 years (2018, 2019, 2020)"
+    },
+    {
+      "ticker": "HEI",
+      "name": "HEICO CORP",
+      "failed": "average return on equity 13.5% is not above 15%"
+    },
+    {
+      "ticker": "HFWA",
+      "name": "HERITAGE FINANCIAL CORP /WA/",
+      "failed": "average return on equity 8.3% is not above 15%"
+    },
+    {
+      "ticker": "HGBL",
+      "name": "Heritage Global Inc.",
+      "failed": "latest revenue $50,978,000 is below the minimum"
+    },
+    {
+      "ticker": "HMN",
+      "name": "HORACE MANN EDUCATORS CORP /DE/",
+      "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "HOMB",
+      "name": "HOME BANCSHARES INC",
+      "failed": "average return on equity 10.4% is not above 15%"
+    },
+    {
+      "ticker": "HON",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "failed": "long-term debt is 6.06x net income (max 4.0x)"
+    },
+    {
+      "ticker": "HRI",
+      "name": "HERC HOLDINGS INC",
+      "failed": "long-term debt is 8021.0x net income (max 4.0x)"
+    },
+    {
+      "ticker": "HSTC",
+      "name": "HST Global, Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "HSTM",
+      "name": "HEALTHSTREAM INC",
+      "failed": "average return on equity 4.1% is not above 15%"
+    },
+    {
+      "ticker": "HSY",
+      "name": "HERSHEY CO",
+      "failed": "long-term debt is 5.87x net income (max 4.0x)"
+    },
+    {
+      "ticker": "HUBG",
+      "name": "Hub Group, Inc.",
+      "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "HWBK",
+      "name": "HAWTHORN BANCSHARES, INC.",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "HWC",
+      "name": "HANCOCK WHITNEY CORP",
+      "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "IA",
+      "name": "INNOVATIVE SOLUTIONS & SUPPORT INC",
+      "failed": "latest revenue $84,296,889 is below the minimum"
+    },
+    {
+      "ticker": "IBCP",
+      "name": "INDEPENDENT BANK CORP /MI/",
+      "failed": "latest revenue $32,075,000 is below the minimum"
+    },
+    {
+      "ticker": "IBOC",
+      "name": "INTERNATIONAL BANCSHARES CORP",
+      "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "IIIN",
+      "name": "INSTEEL INDUSTRIES INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "IIPR",
+      "name": "INNOVATIVE INDUSTRIAL PROPERTIES INC",
+      "failed": "average return on equity 7.6% is not above 15%"
+    },
+    {
+      "ticker": "INDB",
+      "name": "INDEPENDENT BANK CORP",
+      "failed": "average return on equity 6.7% is not above 15%"
+    },
+    {
+      "ticker": "INGN",
+      "name": "Inogen Inc",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "INGR",
+      "name": "Ingredion Inc",
+      "failed": "average return on equity 14.3% is not above 15%"
+    },
+    {
+      "ticker": "INVA",
+      "name": "Innoviva, Inc.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "IOR",
+      "name": "INCOME OPPORTUNITY REALTY INVESTORS INC /TX/",
+      "failed": "average return on equity 4.0% is not above 15%"
+    },
+    {
+      "ticker": "IOSP",
+      "name": "INNOSPEC INC.",
+      "failed": "average return on equity 9.1% is not above 15%"
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA HOLDINGS INC.",
+      "failed": "long-term debt is 10.21x net income (max 4.0x)"
+    },
+    {
+      "ticker": "IRMD",
+      "name": "IRADIMED CORP",
+      "failed": "latest revenue $83,814,000 is below the minimum"
+    },
+    {
+      "ticker": "ISRG",
+      "name": "INTUITIVE SURGICAL INC",
+      "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "ISTR",
+      "name": "Investar Holding Corp",
+      "failed": "average return on equity 8.6% is not above 15%"
+    },
+    {
+      "ticker": "IT",
+      "name": "GARTNER INC",
+      "failed": "long-term debt is 4.08x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ITIC",
+      "name": "INVESTORS TITLE CO",
+      "failed": "average return on equity 14.6% is not above 15%"
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls International plc",
+      "failed": "average return on equity 13.2% is not above 15%"
+    },
+    {
+      "ticker": "JHX",
+      "name": "James Hardie Industries plc",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "JLL",
+      "name": "JONES LANG LASALLE INC",
+      "failed": "average return on equity 9.7% is not above 15%"
+    },
+    {
+      "ticker": "JOE",
+      "name": "ST JOE Co",
+      "failed": "average return on equity 12.0% is not above 15%"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "JRSS",
+      "name": "JRSIS HEALTH CARE Corp",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "JUVF",
+      "name": "JUNIATA VALLEY FINANCIAL CORP",
+      "failed": "average return on equity 14.5% is not above 15%"
+    },
+    {
+      "ticker": "KAI",
+      "name": "KADANT INC",
+      "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "KFY",
+      "name": "KORN FERRY",
+      "failed": "average return on equity 14.6% is not above 15%"
+    },
+    {
+      "ticker": "KTB",
+      "name": "Kontoor Brands, Inc.",
+      "failed": "long-term debt is 5.03x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LAMR",
+      "name": "LAMAR ADVERTISING CO/NEW",
+      "failed": "long-term debt is 5.4x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LII",
+      "name": "LENNOX INTERNATIONAL INC",
+      "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "LIN",
+      "name": "LINDE PLC",
+      "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "LMAT",
+      "name": "LEMAITRE VASCULAR INC",
+      "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "LMT",
+      "name": "LOCKHEED MARTIN CORP",
+      "failed": "long-term debt is 4.33x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LNN",
+      "name": "LINDSAY CORP",
+      "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "LNTH",
+      "name": "Lantheus Holdings, Inc.",
+      "failed": "lost money in 2 years (2020, 2021)"
+    },
+    {
+      "ticker": "LOCO",
+      "name": "El Pollo Loco Holdings, Inc.",
+      "failed": "average return on equity 9.2% is not above 15%"
+    },
+    {
+      "ticker": "LPG",
+      "name": "DORIAN LPG LTD.",
+      "failed": "lost money in 3 years (2016, 2017, 2018)"
+    },
+    {
+      "ticker": "LPLA",
+      "name": "LPL Financial Holdings Inc.",
+      "failed": "long-term debt is 8.41x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LPX",
+      "name": "LOUISIANA-PACIFIC CORP",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "LRN",
+      "name": "Stride, Inc.",
+      "failed": "average return on equity 13.8% is not above 15%"
+    },
+    {
+      "ticker": "LSCC",
+      "name": "LATTICE SEMICONDUCTOR CORP",
+      "failed": "lost money in 3 years (2016, 2017, 2018)"
+    },
+    {
+      "ticker": "LW",
+      "name": "Lamb Weston Holdings, Inc.",
+      "failed": "long-term debt is 12.58x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LZB",
+      "name": "LA-Z-BOY INC",
+      "failed": "average return on equity 13.6% is not above 15%"
+    },
+    {
+      "ticker": "M",
+      "name": "Macy's, Inc.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "MAA",
+      "name": "MID AMERICA APARTMENT COMMUNITIES INC.",
+      "failed": "average return on equity 9.1% is not above 15%"
+    },
+    {
+      "ticker": "MBWM",
+      "name": "MERCANTILE BANK CORP",
+      "failed": "average return on equity 13.7% is not above 15%"
+    },
+    {
+      "ticker": "MC",
+      "name": "Moelis & Co",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "MCHP",
+      "name": "MICROCHIP TECHNOLOGY INC",
+      "failed": "long-term debt is 23.33x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MCRI",
+      "name": "MONARCH CASINO & RESORT INC",
+      "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "MHO",
+      "name": "M/I HOMES, INC.",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M CO",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "MMS",
+      "name": "MAXIMUS, INC.",
+      "failed": "long-term debt is 4.73x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MOH",
+      "name": "MOLINA HEALTHCARE, INC.",
+      "failed": "long-term debt is 7.98x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MPB",
+      "name": "MID PENN BANCORP INC",
+      "failed": "average return on equity 7.6% is not above 15%"
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corp",
+      "failed": "long-term debt is 7.54x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MRSH",
+      "name": "MARSH & MCLENNAN COMPANIES, INC.",
+      "failed": "long-term debt is 4.71x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MSA",
+      "name": "MSA Safety Inc",
+      "failed": "average return on equity 14.7% is not above 15%"
+    },
+    {
+      "ticker": "MSB",
+      "name": "MESABI TRUST",
+      "failed": "latest revenue $98,595,651 is below the minimum"
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions, Inc.",
+      "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "MTB",
+      "name": "M&T BANK CORP",
+      "failed": "average return on equity 9.4% is not above 15%"
+    },
+    {
+      "ticker": "MTG",
+      "name": "MGIC INVESTMENT CORP",
+      "failed": "average return on equity 15.0% is not above 15%"
+    },
+    {
+      "ticker": "MTH",
+      "name": "Meritage Homes CORP",
+      "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "MTN",
+      "name": "VAIL RESORTS INC",
+      "failed": "long-term debt is 9.82x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MUSA",
+      "name": "Murphy USA Inc.",
+      "failed": "long-term debt is 4.6x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MVCO",
+      "name": "Metavesco, Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "MWA",
+      "name": "Mueller Water Products, Inc.",
+      "failed": "average return on equity 13.2% is not above 15%"
+    },
+    {
+      "ticker": "MYRG",
+      "name": "MYR GROUP INC.",
+      "failed": "average return on equity 13.6% is not above 15%"
+    },
+    {
+      "ticker": "MZTI",
+      "name": "MARZETTI CO",
+      "failed": "average return on equity 14.3% is not above 15%"
+    },
+    {
+      "ticker": "NASC",
+      "name": "Can B Corp",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "NBTB",
+      "name": "NBT BANCORP INC",
+      "failed": "average return on equity 10.4% is not above 15%"
+    },
+    {
+      "ticker": "NDSN",
+      "name": "NORDSON CORP",
+      "failed": "long-term debt is 4.1x net income (max 4.0x)"
+    },
+    {
+      "ticker": "NEON",
+      "name": "Neonode Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "NETFLIX INC",
+      "failed": "free cash flow negative in 5 years"
+    },
+    {
+      "ticker": "NHC",
+      "name": "NATIONAL HEALTHCARE CORP",
+      "failed": "average return on equity 9.4% is not above 15%"
+    },
+    {
+      "ticker": "NIC",
+      "name": "NICOLET BANKSHARES INC",
+      "failed": "average return on equity 9.0% is not above 15%"
+    },
+    {
+      "ticker": "NICE",
+      "name": "NICE Ltd.",
+      "failed": "average return on equity 10.8% is not above 15%"
+    },
+    {
+      "ticker": "NNN",
+      "name": "NNN REIT, INC.",
+      "failed": "average return on equity 8.6% is not above 15%"
+    },
+    {
+      "ticker": "NOVT",
+      "name": "NOVANTA INC",
+      "failed": "average return on equity 9.2% is not above 15%"
+    },
+    {
+      "ticker": "NTRS",
+      "name": "NORTHERN TRUST CORP",
+      "failed": "average return on equity 12.7% is not above 15%"
+    },
+    {
+      "ticker": "NVEC",
+      "name": "NVE CORP /NEW/",
+      "failed": "latest revenue $26,331,218 is below the minimum"
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent Electric plc",
+      "failed": "average return on equity 14.6% is not above 15%"
+    },
+    {
+      "ticker": "NWBI",
+      "name": "Northwest Bancshares, Inc.",
+      "failed": "average return on equity 8.1% is not above 15%"
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors N.V.",
+      "failed": "long-term debt is 5.46x net income (max 4.0x)"
+    },
+    {
+      "ticker": "NXST",
+      "name": "NEXSTAR MEDIA GROUP, INC.",
+      "failed": "long-term debt is 76.3x net income (max 4.0x)"
+    },
+    {
+      "ticker": "NYT",
+      "name": "NEW YORK TIMES CO",
+      "failed": "average return on equity 14.1% is not above 15%"
+    },
+    {
+      "ticker": "O",
+      "name": "REALTY INCOME CORP",
+      "failed": "average return on equity 2.4% is not above 15%"
+    },
+    {
+      "ticker": "OAK-PA",
+      "name": "Brookfield Oaktree Holdings, LLC",
+      "failed": "free cash flow negative in 9 years"
+    },
+    {
+      "ticker": "OBK",
+      "name": "Origin Bancorp, Inc.",
+      "failed": "average return on equity 8.9% is not above 15%"
+    },
+    {
+      "ticker": "OCFC",
+      "name": "OCEANFIRST FINANCIAL CORP",
+      "failed": "average return on equity 6.3% is not above 15%"
+    },
+    {
+      "ticker": "OFG",
+      "name": "OFG BANCORP",
+      "failed": "latest revenue $0 is below the minimum"
+    },
+    {
+      "ticker": "OFLX",
+      "name": "Omega Flex, Inc.",
+      "failed": "latest revenue $98,296,000 is below the minimum"
+    },
+    {
+      "ticker": "OKE",
+      "name": "ONEOK INC /NEW/",
+      "failed": "long-term debt is 9.43x net income (max 4.0x)"
+    },
+    {
+      "ticker": "OLED",
+      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
+      "failed": "average return on equity 14.9% is not above 15%"
+    },
+    {
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet Holdings, Inc.",
+      "failed": "average return on equity 11.3% is not above 15%"
+    },
+    {
+      "ticker": "OMF",
+      "name": "OneMain Holdings, Inc.",
+      "failed": "long-term debt is 28.98x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ON",
+      "name": "ON SEMICONDUCTOR CORP",
+      "failed": "long-term debt is 24.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ONB",
+      "name": "OLD NATIONAL BANCORP /IN/",
+      "failed": "average return on equity 8.9% is not above 15%"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "ORACLE CORP",
+      "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "ORI",
+      "name": "OLD REPUBLIC INTERNATIONAL CORP",
+      "failed": "average return on equity 14.7% is not above 15%"
+    },
+    {
+      "ticker": "OSBC",
+      "name": "OLD SECOND BANCORP INC",
+      "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "OSK",
+      "name": "OSHKOSH CORP",
+      "failed": "average return on equity 13.6% is not above 15%"
+    },
+    {
+      "ticker": "OVBC",
+      "name": "OHIO VALLEY BANC CORP",
+      "failed": "average return on equity 8.7% is not above 15%"
+    },
+    {
+      "ticker": "OVLY",
+      "name": "Oak Valley Bancorp",
+      "failed": "average return on equity 14.5% is not above 15%"
+    },
+    {
+      "ticker": "OVV",
+      "name": "Ovintiv Inc.",
+      "failed": "long-term debt is 4.19x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PATK",
+      "name": "PATRICK INDUSTRIES INC",
+      "failed": "long-term debt is 9.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PB",
+      "name": "PROSPERITY BANCSHARES INC",
+      "failed": "average return on equity 7.1% is not above 15%"
+    },
+    {
+      "ticker": "PDD",
+      "name": "PDD Holdings Inc.",
+      "failed": "lost money in 3 years (2018, 2019, 2020)"
+    },
+    {
+      "ticker": "PEBK",
+      "name": "PEOPLES BANCORP OF NORTH CAROLINA INC",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "PEP",
+      "name": "PEPSICO INC",
+      "failed": "long-term debt is 5.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PFBX",
+      "name": "PEOPLES FINANCIAL CORP /MS/",
+      "failed": "average return on equity 13.4% is not above 15%"
+    },
+    {
+      "ticker": "PFG",
+      "name": "PRINCIPAL FINANCIAL GROUP INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "PFIS",
+      "name": "PEOPLES FINANCIAL SERVICES CORP.",
+      "failed": "average return on equity 9.2% is not above 15%"
+    },
+    {
+      "ticker": "PGC",
+      "name": "PEAPACK GLADSTONE FINANCIAL CORP",
+      "failed": "average return on equity 8.8% is not above 15%"
+    },
+    {
+      "ticker": "PIPR",
+      "name": "PIPER SANDLER COMPANIES",
+      "failed": "lost money in 2 years (2016, 2017)"
+    },
+    {
+      "ticker": "PJT",
+      "name": "PJT Partners Inc.",
+      "failed": "lost money in 2 years (2016, 2017)"
+    },
+    {
+      "ticker": "PKBK",
+      "name": "PARKE BANCORP, INC.",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "PKG",
+      "name": "PACKAGING CORP OF AMERICA",
+      "failed": "long-term debt is 5.16x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PLAB",
+      "name": "PHOTRONICS INC",
+      "failed": "average return on equity 10.9% is not above 15%"
+    },
+    {
+      "ticker": "PLBC",
+      "name": "PLUMAS BANCORP",
+      "failed": "latest revenue $2,323,000 is below the minimum"
+    },
+    {
+      "ticker": "PLOW",
+      "name": "DOUGLAS DYNAMICS, INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "PLPC",
+      "name": "PREFORMED LINE PRODUCTS CO",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "PLSH",
+      "name": "PANACEA LIFE SCIENCES HOLDINGS, INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "PLXS",
+      "name": "PLEXUS CORP",
+      "failed": "average return on equity 11.3% is not above 15%"
+    },
+    {
+      "ticker": "PPG",
+      "name": "PPG INDUSTRIES INC",
+      "failed": "long-term debt is 4.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PRDO",
+      "name": "PERDOCEO EDUCATION Corp",
+      "failed": "lost money in 2 years (2016, 2017)"
+    },
+    {
+      "ticker": "PREJF",
+      "name": "PARTNERRE LTD",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "PRG",
+      "name": "PROG Holdings, Inc.",
+      "failed": "long-term debt is 4.05x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PRGS",
+      "name": "PROGRESS SOFTWARE CORP /MA",
+      "failed": "long-term debt is 19.15x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PRIM",
+      "name": "Primoris Services Corp",
+      "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "PRK",
+      "name": "PARK NATIONAL CORP /OH/",
+      "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "PROV",
+      "name": "PROVIDENT FINANCIAL HOLDINGS INC",
+      "failed": "average return on equity 6.0% is not above 15%"
+    },
+    {
+      "ticker": "PSA",
+      "name": "Public Storage",
+      "failed": "long-term debt is 5.75x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PSMT",
+      "name": "PRICESMART INC",
+      "failed": "average return on equity 10.8% is not above 15%"
+    },
+    {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "failed": "long-term debt is 4.24x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PTC",
+      "name": "PTC INC.",
+      "failed": "lost money in 2 years (2016, 2019)"
+    },
+    {
+      "ticker": "QCRH",
+      "name": "QCR HOLDINGS INC",
+      "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "QGEN",
+      "name": "QIAGEN N.V.",
+      "failed": "average return on equity 10.3% is not above 15%"
+    },
+    {
+      "ticker": "QNBC",
+      "name": "QNB CORP.",
+      "failed": "average return on equity 13.4% is not above 15%"
+    },
+    {
+      "ticker": "QSP",
+      "name": "Restaurant Brands International Limited Partnership",
+      "failed": "long-term debt is 12.36x net income (max 4.0x)"
+    },
+    {
+      "ticker": "QSR",
+      "name": "Restaurant Brands International Inc.",
+      "failed": "long-term debt is 12.36x net income (max 4.0x)"
+    },
+    {
+      "ticker": "RBC",
+      "name": "RBC Bearings INC",
+      "failed": "average return on equity 6.8% is not above 15%"
+    },
+    {
+      "ticker": "RBCAA",
+      "name": "REPUBLIC BANCORP INC /KY/",
+      "failed": "average return on equity 10.6% is not above 15%"
+    },
+    {
+      "ticker": "RDCT",
+      "name": "VNUE, Inc.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "RDN",
+      "name": "RADIAN GROUP INC",
+      "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "REPX",
+      "name": "Riley Exploration Permian, Inc.",
+      "failed": "lost money in 5 years (2016, 2017, 2019, 2020, 2021)"
+    },
+    {
+      "ticker": "REX",
+      "name": "REX AMERICAN RESOURCES Corp",
+      "failed": "average return on equity 10.8% is not above 15%"
+    },
+    {
+      "ticker": "REYN",
+      "name": "Reynolds Consumer Products Inc.",
+      "failed": "long-term debt is 5.25x net income (max 4.0x)"
+    },
+    {
+      "ticker": "RF",
+      "name": "REGIONS FINANCIAL CORP",
+      "failed": "average return on equity 12.3% is not above 15%"
+    },
+    {
+      "ticker": "RHI",
+      "name": "ROBERT HALF INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "RJF",
+      "name": "RAYMOND JAMES FINANCIAL INC",
+      "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "RL",
+      "name": "RALPH LAUREN CORP",
+      "failed": "lost money in 2 years (2016, 2020)"
+    },
+    {
+      "ticker": "RLGT",
+      "name": "RADIANT LOGISTICS, INC",
+      "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "RM",
+      "name": "Regional Management Corp.",
+      "failed": "long-term debt is 36.98x net income (max 4.0x)"
+    },
+    {
+      "ticker": "RMBI",
+      "name": "Richmond Mutual Bancorporation, Inc.",
+      "failed": "average return on equity 7.6% is not above 15%"
+    },
+    {
+      "ticker": "RMR",
+      "name": "RMR GROUP INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "RNST",
+      "name": "RENASANT CORP",
+      "failed": "average return on equity 6.8% is not above 15%"
+    },
+    {
+      "ticker": "RRBI",
+      "name": "RED RIVER BANCSHARES INC",
+      "failed": "average return on equity 11.8% is not above 15%"
+    },
+    {
+      "ticker": "RRC",
+      "name": "RANGE RESOURCES CORP",
+      "failed": "lost money in 4 years (2016, 2018, 2019, 2020)"
+    },
+    {
+      "ticker": "RSCF",
+      "name": "REFLECT SCIENTIFIC, INC.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "RSG",
+      "name": "REPUBLIC SERVICES, INC.",
+      "failed": "long-term debt is 6.41x net income (max 4.0x)"
+    },
+    {
+      "ticker": "RUSHA",
+      "name": "RUSH ENTERPRISES INC TX",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "RYN",
+      "name": "RAYONIER INC",
+      "failed": "average return on equity 13.1% is not above 15%"
+    },
+    {
+      "ticker": "SAIA",
+      "name": "SAIA INC",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "SAIC",
+      "name": "Science Applications International Corp",
+      "failed": "long-term debt is 6.95x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SBCF",
+      "name": "SEACOAST BANKING CORP OF FLORIDA",
+      "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "SBFG",
+      "name": "SB FINANCIAL GROUP, INC.",
+      "failed": "average return on equity 10.4% is not above 15%"
+    },
+    {
+      "ticker": "SCI",
+      "name": "SERVICE CORP INTERNATIONAL",
+      "failed": "long-term debt is 9.47x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SCIA",
+      "name": "SCI Engineered Materials, Inc.",
+      "failed": "latest revenue $19,606,123 is below the minimum"
+    },
+    {
+      "ticker": "SCYYF",
+      "name": "SCANDIUM INTERNATIONAL MINING CORP.",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "SD",
+      "name": "SANDRIDGE ENERGY INC",
+      "failed": "lost money in 3 years (2018, 2019, 2020)"
+    },
+    {
+      "ticker": "SEB",
+      "name": "SEABOARD CORP /DE/",
+      "failed": "average return on equity 8.2% is not above 15%"
+    },
+    {
+      "ticker": "SF",
+      "name": "STIFEL FINANCIAL CORP",
+      "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "SFBC",
+      "name": "Sound Financial Bancorp, Inc.",
+      "failed": "average return on equity 7.4% is not above 15%"
+    },
+    {
+      "ticker": "SFDL",
+      "name": "SECURITY FEDERAL CORP",
+      "failed": "average return on equity 7.1% is not above 15%"
+    },
+    {
+      "ticker": "SFES",
+      "name": "SAFEGUARD SCIENTIFICS INC",
+      "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "SGU",
+      "name": "STAR GROUP, L.P.",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "SHOO",
+      "name": "STEVEN MADDEN, LTD.",
+      "failed": "long-term debt is 5.24x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SIG",
+      "name": "SIGNET JEWELERS LTD",
+      "failed": "lost money in 2 years (2018, 2020)"
+    },
+    {
+      "ticker": "SIGI",
+      "name": "SELECTIVE INSURANCE GROUP INC",
+      "failed": "average return on equity 10.9% is not above 15%"
+    },
+    {
+      "ticker": "SIMO",
+      "name": "Silicon Motion Technology CORP",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "SITE",
+      "name": "SiteOne Landscape Supply, Inc.",
+      "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "SLB",
+      "name": "SLB LIMITED/NV",
+      "failed": "lost money in 4 years (2016, 2017, 2019, 2020)"
+    },
+    {
+      "ticker": "SLBK",
+      "name": "Skyline Bankshares, Inc.",
+      "failed": "average return on equity 12.0% is not above 15%"
+    },
+    {
+      "ticker": "SLGN",
+      "name": "SILGAN HOLDINGS INC",
+      "failed": "long-term debt is 12.88x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SM",
+      "name": "SM Energy Co",
+      "failed": "lost money in 4 years (2016, 2017, 2019, 2020)"
+    },
+    {
+      "ticker": "SMBC",
+      "name": "SOUTHERN MISSOURI BANCORP, INC.",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "SMBK",
+      "name": "SMARTFINANCIAL INC.",
+      "failed": "average return on equity 8.2% is not above 15%"
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro Computer, Inc.",
+      "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "SMPL",
+      "name": "Simply Good Foods Co",
+      "failed": "average return on equity 6.6% is not above 15%"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "SYNOPSYS INC",
+      "failed": "long-term debt is 7.54x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SON",
+      "name": "SONOCO PRODUCTS CO",
+      "failed": "average return on equity 14.5% is not above 15%"
+    },
+    {
+      "ticker": "SPFI",
+      "name": "SOUTH PLAINS FINANCIAL, INC.",
+      "failed": "average return on equity 13.9% is not above 15%"
+    },
+    {
+      "ticker": "SPG",
+      "name": "SIMON PROPERTY GROUP INC.",
+      "failed": "long-term debt is 5.3x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SPSC",
+      "name": "SPS COMMERCE INC",
+      "failed": "average return on equity 9.6% is not above 15%"
+    },
+    {
+      "ticker": "SPXC",
+      "name": "SPX Technologies, Inc.",
+      "failed": "average return on equity 14.3% is not above 15%"
+    },
+    {
+      "ticker": "SRCE",
+      "name": "1ST SOURCE CORP",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "SSB",
+      "name": "SouthState Bank Corp",
+      "failed": "average return on equity 9.3% is not above 15%"
+    },
+    {
+      "ticker": "SSTK",
+      "name": "Shutterstock, Inc.",
+      "failed": "average return on equity 14.5% is not above 15%"
+    },
+    {
+      "ticker": "STBA",
+      "name": "S&T BANCORP INC",
+      "failed": "average return on equity 10.1% is not above 15%"
+    },
+    {
+      "ticker": "STC",
+      "name": "STEWART INFORMATION SERVICES CORP",
+      "failed": "average return on equity 10.3% is not above 15%"
+    },
+    {
+      "ticker": "STE",
+      "name": "STERIS plc",
+      "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "STM",
+      "name": "STMicroelectronics N.V.",
+      "failed": "long-term debt is 12.85x net income (max 4.0x)"
+    },
+    {
+      "ticker": "STRA",
+      "name": "Strategic Education, Inc.",
+      "failed": "average return on equity 5.0% is not above 15%"
+    },
+    {
+      "ticker": "SWBI",
+      "name": "SMITH & WESSON BRANDS, INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "SWKS",
+      "name": "SKYWORKS SOLUTIONS, INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "SYF",
+      "name": "Synchrony Financial",
+      "failed": "long-term debt is 4.27x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SYY",
+      "name": "SYSCO CORP",
+      "failed": "long-term debt is 7.08x net income (max 4.0x)"
+    },
+    {
+      "ticker": "TBBK",
+      "name": "Bancorp, Inc.",
+      "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "TDC",
+      "name": "TERADATA CORP /DE/",
+      "failed": "lost money in 2 years (2017, 2019)"
+    },
+    {
+      "ticker": "TDY",
+      "name": "TELEDYNE TECHNOLOGIES INC",
+      "failed": "average return on equity 8.4% is not above 15%"
+    },
+    {
+      "ticker": "TECH",
+      "name": "BIO-TECHNE Corp",
+      "failed": "average return on equity 9.9% is not above 15%"
+    },
+    {
+      "ticker": "THC",
+      "name": "TENET HEALTHCARE CORP",
+      "failed": "long-term debt is 5.53x net income (max 4.0x)"
+    },
+    {
+      "ticker": "THFF",
+      "name": "FIRST FINANCIAL CORP /IN/",
+      "failed": "average return on equity 11.3% is not above 15%"
+    },
+    {
+      "ticker": "THG",
+      "name": "HANOVER INSURANCE GROUP, INC.",
+      "failed": "average return on equity 10.7% is not above 15%"
+    },
+    {
+      "ticker": "TILE",
+      "name": "INTERFACE INC",
+      "failed": "average return on equity 13.4% is not above 15%"
+    },
+    {
+      "ticker": "TNET",
+      "name": "TRINET GROUP, INC.",
+      "failed": "long-term debt is 5.77x net income (max 4.0x)"
+    },
+    {
+      "ticker": "TPB",
+      "name": "Turning Point Brands, Inc.",
+      "failed": "long-term debt is 5.05x net income (max 4.0x)"
+    },
+    {
+      "ticker": "TR",
+      "name": "TOOTSIE ROLL INDUSTRIES INC",
+      "failed": "average return on equity 10.0% is not above 15%"
+    },
+    {
+      "ticker": "TRMB",
+      "name": "TRIMBLE INC.",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "TRMK",
+      "name": "TRUSTMARK CORP",
+      "failed": "average return on equity 9.0% is not above 15%"
+    },
+    {
+      "ticker": "TRN",
+      "name": "TRINITY INDUSTRIES INC",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "TRNO",
+      "name": "Terreno Realty Corp",
+      "failed": "average return on equity 6.6% is not above 15%"
+    },
+    {
+      "ticker": "TRST",
+      "name": "TRUSTCO BANK CORP N Y",
+      "failed": "average return on equity 9.6% is not above 15%"
+    },
+    {
+      "ticker": "TRV",
+      "name": "TRAVELERS COMPANIES, INC.",
+      "failed": "average return on equity 15.0% is not above 15%"
+    },
+    {
+      "ticker": "TSBK",
+      "name": "TIMBERLAND BANCORP INC",
+      "failed": "average return on equity 11.1% is not above 15%"
+    },
+    {
+      "ticker": "TSEM",
+      "name": "TOWER SEMICONDUCTOR LTD",
+      "failed": "average return on equity 12.0% is not above 15%"
+    },
+    {
+      "ticker": "TTD",
+      "name": "Trade Desk, Inc.",
+      "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "TW",
+      "name": "Tradeweb Markets Inc.",
+      "failed": "average return on equity 7.8% is not above 15%"
+    },
+    {
+      "ticker": "TXT",
+      "name": "TEXTRON INC",
+      "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "TYL",
+      "name": "TYLER TECHNOLOGIES INC",
+      "failed": "average return on equity 7.0% is not above 15%"
+    },
+    {
+      "ticker": "UBCP",
+      "name": "UNITED BANCORP INC /OH/",
+      "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "UBSI",
+      "name": "UNITED BANKSHARES INC/WV",
+      "failed": "average return on equity 8.0% is not above 15%"
+    },
+    {
+      "ticker": "UCB",
+      "name": "UNITED COMMUNITY BANKS INC",
+      "failed": "average return on equity 8.9% is not above 15%"
+    },
+    {
+      "ticker": "UE",
+      "name": "Urban Edge Properties",
+      "failed": "average return on equity 9.3% is not above 15%"
+    },
+    {
+      "ticker": "UFPT",
+      "name": "UFP TECHNOLOGIES INC",
+      "failed": "average return on equity 15.0% is not above 15%"
+    },
+    {
+      "ticker": "UMBF",
+      "name": "UMB FINANCIAL CORP",
+      "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "UNF",
+      "name": "UNIFIRST CORP",
+      "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "UNH",
+      "name": "UNITEDHEALTH GROUP INC",
+      "failed": "long-term debt is 6.0x net income (max 4.0x)"
+    },
+    {
+      "ticker": "UPS",
+      "name": "UNITED PARCEL SERVICE INC",
+      "failed": "long-term debt is 4.23x net income (max 4.0x)"
+    },
+    {
+      "ticker": "URBN",
+      "name": "URBAN OUTFITTERS INC",
+      "failed": "average return on equity 14.6% is not above 15%"
+    },
+    {
+      "ticker": "URI",
+      "name": "UNITED RENTALS, INC.",
+      "failed": "long-term debt is 5.73x net income (max 4.0x)"
+    },
+    {
+      "ticker": "USB",
+      "name": "US BANCORP DE",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "USPH",
+      "name": "U S PHYSICAL THERAPY INC /NV",
+      "failed": "average return on equity 8.9% is not above 15%"
+    },
+    {
+      "ticker": "UVSP",
+      "name": "UNIVEST FINANCIAL Corp",
+      "failed": "average return on equity 9.7% is not above 15%"
+    },
+    {
+      "ticker": "VALU",
+      "name": "VALUE LINE INC",
+      "failed": "latest revenue $33,447,000 is below the minimum"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "VEEVA SYSTEMS INC",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "VEL",
+      "name": "Velocity Financial, Inc.",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "VLGEA",
+      "name": "VILLAGE SUPER MARKET INC",
+      "failed": "average return on equity 9.1% is not above 15%"
+    },
+    {
+      "ticker": "VLY",
+      "name": "VALLEY NATIONAL BANCORP",
+      "failed": "average return on equity 7.7% is not above 15%"
+    },
+    {
+      "ticker": "VOYA",
+      "name": "Voya Financial, Inc.",
+      "failed": "lost money in 4 years (2016, 2017, 2019, 2020)"
+    },
+    {
+      "ticker": "VRSK",
+      "name": "Verisk Analytics, Inc.",
+      "failed": "long-term debt is 5.26x net income (max 4.0x)"
+    },
+    {
+      "ticker": "VRTS",
+      "name": "VIRTUS INVESTMENT PARTNERS, INC.",
+      "failed": "free cash flow negative in 6 years"
+    },
+    {
+      "ticker": "VRTX",
+      "name": "VERTEX PHARMACEUTICALS INC / MA",
+      "failed": "lost money in 2 years (2016, 2024)"
+    },
+    {
+      "ticker": "VVV",
+      "name": "VALVOLINE INC",
+      "failed": "long-term debt is 7.74x net income (max 4.0x)"
+    },
+    {
+      "ticker": "WBHC",
+      "name": "WILSON BANK HOLDING CO",
+      "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "WEX",
+      "name": "WEX Inc.",
+      "failed": "long-term debt is 11.61x net income (max 4.0x)"
+    },
+    {
+      "ticker": "WEYS",
+      "name": "WEYCO GROUP INC",
+      "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "WFCF",
+      "name": "Where Food Comes From, Inc.",
+      "failed": "latest revenue $24,892,000 is below the minimum"
+    },
+    {
+      "ticker": "WH",
+      "name": "WYNDHAM HOTELS & RESORTS, INC.",
+      "failed": "long-term debt is 13.03x net income (max 4.0x)"
+    },
+    {
+      "ticker": "WLKP",
+      "name": "Westlake Chemical Partners LP",
+      "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "WM",
+      "name": "WASTE MANAGEMENT INC",
+      "failed": "long-term debt is 8.2x net income (max 4.0x)"
+    },
+    {
+      "ticker": "WMG",
+      "name": "Warner Music Group Corp.",
+      "failed": "long-term debt is 11.98x net income (max 4.0x)"
+    },
+    {
+      "ticker": "WMK",
+      "name": "WEIS MARKETS INC",
+      "failed": "average return on equity 8.1% is not above 15%"
+    },
+    {
+      "ticker": "WOR",
+      "name": "WORTHINGTON ENTERPRISES, INC.",
+      "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "WSBC",
+      "name": "WESBANCO INC",
+      "failed": "average return on equity 6.8% is not above 15%"
+    },
+    {
+      "ticker": "WSFS",
+      "name": "WSFS FINANCIAL CORP",
+      "failed": "average return on equity 11.1% is not above 15%"
+    },
+    {
+      "ticker": "WT",
+      "name": "WisdomTree, Inc.",
+      "failed": "lost money in 2 years (2019, 2020)"
+    },
+    {
+      "ticker": "WTBA",
+      "name": "WEST BANCORPORATION INC",
+      "failed": "average return on equity 14.9% is not above 15%"
+    },
+    {
+      "ticker": "WTFC",
+      "name": "WINTRUST FINANCIAL CORP",
+      "failed": "average return on equity 11.0% is not above 15%"
+    },
+    {
+      "ticker": "WU",
+      "name": "Western Union CO",
+      "failed": "long-term debt is 5.77x net income (max 4.0x)"
+    },
+    {
+      "ticker": "WWD",
+      "name": "Woodward, Inc.",
+      "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "XPO",
+      "name": "XPO, Inc.",
+      "failed": "long-term debt is 10.29x net income (max 4.0x)"
+    },
+    {
+      "ticker": "XYL",
+      "name": "Xylem Inc.",
+      "failed": "average return on equity 9.2% is not above 15%"
+    },
+    {
+      "ticker": "YUMC",
+      "name": "Yum China Holdings, Inc.",
+      "failed": "average return on equity 13.4% is not above 15%"
+    },
+    {
+      "ticker": "ZBRA",
+      "name": "ZEBRA TECHNOLOGIES CORP",
+      "failed": "long-term debt is 5.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ZION",
+      "name": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",
+      "failed": "average return on equity 14.2% is not above 15%"
+    },
+    {
+      "ticker": "ZM",
+      "name": "Zoom Communications, Inc.",
+      "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "ZTO",
+      "name": "ZTO Express (Cayman) Inc.",
+      "failed": "average return on equity 13.0% is not above 15%"
+    }
+  ]
+}
