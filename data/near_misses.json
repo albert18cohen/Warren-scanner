@@ -1,12 +1,27 @@
 {
-  "generated_at": "2026-12-07 15:18 EST",
+  "generated_at": "2026-12-07 15:49 EST",
   "note": "Companies that failed exactly one quality test.",
-  "count": 528,
+  "count": 1371,
   "stocks": [
+    {
+      "ticker": "AACG",
+      "name": "ATA Creativity Global",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
+      "ticker": "AAQL",
+      "name": "Antiaging Quantum Living Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
+    },
     {
       "ticker": "AB",
       "name": "ALLIANCEBERNSTEIN HOLDING L.P.",
       "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "ABAT",
+      "name": "AMERICAN BATTERY TECHNOLOGY Co",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
     },
     {
       "ticker": "ABBNY",
@@ -14,9 +29,39 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "ABEO",
+      "name": "ABEONA THERAPEUTICS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
       "ticker": "ABG",
       "name": "ASBURY AUTOMOTIVE GROUP INC",
       "failed": "long-term debt is 6.29x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ABTC",
+      "name": "American Bitcoin Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "ABUS",
+      "name": "Arbutus Biopharma Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ABVC",
+      "name": "ABVC BIOPHARMA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ACAD",
+      "name": "ACADIA PHARMACEUTICALS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
+      "ticker": "ACGP",
+      "name": "Associated Capital Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "ACI",
@@ -24,9 +69,29 @@
       "failed": "long-term debt is 38.72x net income (max 4.0x)"
     },
     {
+      "ticker": "ACIC",
+      "name": "AMERICAN COASTAL INSURANCE Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
       "ticker": "ACIW",
       "name": "ACI WORLDWIDE, INC.",
       "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "ACR",
+      "name": "ACRES Commercial Realty Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "ACRS",
+      "name": "Aclaris Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ACTG",
+      "name": "ACACIA RESEARCH CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
     },
     {
       "ticker": "ACU",
@@ -34,9 +99,24 @@
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
+      "ticker": "ADAG",
+      "name": "Adagene Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "ADAPY",
+      "name": "Adaptimmune Therapeutics PLC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "ADI",
       "name": "ANALOG DEVICES INC",
       "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "ADMA",
+      "name": "ADMA BIOLOGICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
     },
     {
       "ticker": "ADSK",
@@ -49,6 +129,71 @@
       "failed": "average return on equity 8.1% is not above 15%"
     },
     {
+      "ticker": "AEMD",
+      "name": "AETHLON MEDICAL INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "AERA",
+      "name": "AI Era Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2021, 2023"
+    },
+    {
+      "ticker": "AERG",
+      "name": "APPLIED ENERGETICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AETN",
+      "name": "AETERNUM RESOURCES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "AETR",
+      "name": "AETHERION TECHNOLOGIES INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "AEYE",
+      "name": "AUDIOEYE INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
+      "ticker": "AGEN",
+      "name": "AGENUS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2022, 2024"
+    },
+    {
+      "ticker": "AGIG",
+      "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AGIO",
+      "name": "AGIOS PHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AGLY",
+      "name": "Atlantis Glory Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "AGMH",
+      "name": "AGM GROUP HOLDINGS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "AGPU",
+      "name": "AXE COMPUTE INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AGTX",
+      "name": "Agentix Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2021"
+    },
+    {
       "ticker": "AGX",
       "name": "ARGAN INC",
       "failed": "free cash flow negative in 3 years"
@@ -57,6 +202,66 @@
       "ticker": "AGYS",
       "name": "AGILYSYS INC",
       "failed": "lost money in 5 years (2016, 2017, 2018, 2019, 2020)"
+    },
+    {
+      "ticker": "AHG",
+      "name": "Akso Health Group",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2023, 2024"
+    },
+    {
+      "ticker": "AHRO",
+      "name": "Authentic Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2020, 2021, 2024"
+    },
+    {
+      "ticker": "AIBT",
+      "name": "AIBOTICS THERAPIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "AIFA",
+      "name": "All In FutureTech Alliance, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2024, 2025"
+    },
+    {
+      "ticker": "AIFC",
+      "name": "AI Financial Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "AIFF",
+      "name": "FIREFLY NEUROSCIENCE, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AIFU",
+      "name": "AIFU Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "AIM",
+      "name": "AIM ImmunoTech Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AIMD",
+      "name": "Ainos, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AIOS",
+      "name": "AIOS Tech Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "AITX",
+      "name": "Artificial Intelligence Technology Solutions Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "AIV",
+      "name": "APARTMENT INVESTMENT & MANAGEMENT CO",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
     },
     {
       "ticker": "AIZ",
@@ -69,6 +274,31 @@
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
+      "ticker": "AKBA",
+      "name": "Akebia Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "AKOM",
+      "name": "Aerkomm Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2021, 2023, 2024"
+    },
+    {
+      "ticker": "AKTX",
+      "name": "Akari Therapeutics Plc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
+    },
+    {
+      "ticker": "ALCO",
+      "name": "ALICO, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "ALEC",
+      "name": "Alector, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2025"
+    },
+    {
       "ticker": "ALG",
       "name": "ALAMO GROUP INC",
       "failed": "average return on equity 11.9% is not above 15%"
@@ -77,6 +307,21 @@
       "ticker": "ALGN",
       "name": "ALIGN TECHNOLOGY INC",
       "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "ALLO",
+      "name": "Allogene Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
+      "ticker": "ALNY",
+      "name": "ALNYLAM PHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "ALOY",
+      "name": "REALLOYS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019"
     },
     {
       "ticker": "ALRM",
@@ -89,14 +334,39 @@
       "failed": "long-term debt is 4.67x net income (max 4.0x)"
     },
     {
+      "ticker": "ALT",
+      "name": "Altimmune, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ALTX",
+      "name": "ALTEX INDUSTRIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "ALX",
       "name": "ALEXANDERS INC",
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "ALXO",
+      "name": "ALX ONCOLOGY HOLDINGS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020"
+    },
+    {
       "ticker": "AMAL",
       "name": "Amalgamated Financial Corp.",
       "failed": "average return on equity 13.7% is not above 15%"
+    },
+    {
+      "ticker": "AMBR",
+      "name": "Amber International Holding Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "AMC",
+      "name": "AMC ENTERTAINMENT HOLDINGS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
     },
     {
       "ticker": "AME",
@@ -119,6 +389,16 @@
       "failed": "long-term debt is 6.32x net income (max 4.0x)"
     },
     {
+      "ticker": "AMPY",
+      "name": "Amplify Energy Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "AMSC",
+      "name": "AMERICAN SUPERCONDUCTOR CORP /DE/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "AMSF",
       "name": "AMERISAFE INC",
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
@@ -129,9 +409,24 @@
       "failed": "long-term debt is 12.87x net income (max 4.0x)"
     },
     {
+      "ticker": "AMTX",
+      "name": "AEMETIS, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "AMWL",
+      "name": "American Well Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
       "ticker": "AN",
       "name": "AUTONATION, INC.",
       "failed": "long-term debt is 5.71x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ANAB",
+      "name": "ANAPTYSBIO, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2022, 2023"
     },
     {
       "ticker": "ANG-PD",
@@ -139,14 +434,74 @@
       "failed": "long-term debt is 5.54x net income (max 4.0x)"
     },
     {
+      "ticker": "ANIX",
+      "name": "Anixa Biosciences Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2023, 2024"
+    },
+    {
+      "ticker": "AOXY",
+      "name": "ADVANCED OXYGEN TECHNOLOGIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "APCX",
+      "name": "AppTech Payments Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "APOG",
       "name": "APOGEE ENTERPRISES, INC.",
       "failed": "long-term debt is 4.71x net income (max 4.0x)"
     },
     {
+      "ticker": "APVO",
+      "name": "Aptevo Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "APYX",
+      "name": "Apyx Medical Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
+      "ticker": "AQB",
+      "name": "AQUABOUNTY TECHNOLOGIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "AQMS",
+      "name": "Aqua Metals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "ARCT",
+      "name": "Arcturus Therapeutics Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
+      "ticker": "ARDX",
+      "name": "ARDELYX, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "AREB",
+      "name": "AMERICAN REBEL HOLDINGS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2025"
+    },
+    {
+      "ticker": "AREC",
+      "name": "American Resources Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2020, 2021, 2023, 2024"
+    },
+    {
       "ticker": "ARES",
       "name": "Ares Management Corp",
       "failed": "free cash flow negative in 8 years"
+    },
+    {
+      "ticker": "ARL",
+      "name": "AMERICAN REALTY INVESTORS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
     },
     {
       "ticker": "ARLP",
@@ -159,9 +514,34 @@
       "failed": "average return on equity 10.5% is not above 15%"
     },
     {
+      "ticker": "ARQT",
+      "name": "Arcutis Biotherapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
+    },
+    {
+      "ticker": "ARRT",
+      "name": "Artisan Consumer Goods, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "ARVN",
+      "name": "ARVINAS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "ARWR",
+      "name": "ARROWHEAD PHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2024"
+    },
+    {
       "ticker": "ASB",
       "name": "ASSOCIATED BANC-CORP",
       "failed": "average return on equity 6.9% is not above 15%"
+    },
+    {
+      "ticker": "ASFT",
+      "name": "Appsoft Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
     },
     {
       "ticker": "ASII",
@@ -169,14 +549,69 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "ASMB",
+      "name": "ASSEMBLY BIOSCIENCES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2021, 2023"
+    },
+    {
+      "ticker": "ASTC",
+      "name": "ASTROTECH Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ASTI",
+      "name": "Ascent Solar Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ATCX",
+      "name": "ATLAS CRITICAL MINERALS Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2024, 2025"
+    },
+    {
+      "ticker": "ATDS",
+      "name": "Data443 Risk Mitigation, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2022"
+    },
+    {
+      "ticker": "ATEX",
+      "name": "Anterix Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "ATH-PA",
       "name": "Athene Holding Ltd.",
       "failed": "average return on equity 9.3% is not above 15%"
     },
     {
+      "ticker": "ATHM",
+      "name": "Autohome Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
       "ticker": "ATLC",
       "name": "Atlanticus Holdings Corp",
-      "failed": "lost money in 2 years (2016, 2017)"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "ATLX",
+      "name": "Atlas Lithium Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "ATNM",
+      "name": "Actinium Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "ATOM",
+      "name": "Atomera Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ATPC",
+      "name": "Agape ATP Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
     },
     {
       "ticker": "ATR",
@@ -184,9 +619,64 @@
       "failed": "average return on equity 13.2% is not above 15%"
     },
     {
+      "ticker": "ATRA",
+      "name": "Atara Biotherapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
+    },
+    {
+      "ticker": "ATXI",
+      "name": "AVENUE THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "ATYR",
+      "name": "aTYR PHARMA INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "AUB",
       "name": "Atlantic Union Bankshares Corp",
       "failed": "average return on equity 7.9% is not above 15%"
+    },
+    {
+      "ticker": "AUBN",
+      "name": "AUBURN NATIONAL BANCORPORATION, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AUC",
+      "name": "ATIF Holdings Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2024"
+    },
+    {
+      "ticker": "AUID",
+      "name": "authID Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AUPH",
+      "name": "Aurinia Pharmaceuticals Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "AURX",
+      "name": "Nuo Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2022, 2023"
+    },
+    {
+      "ticker": "AUSI",
+      "name": "AURA SYSTEMS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AUTL",
+      "name": "Autolus Therapeutics plc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AVTX",
+      "name": "Avalo Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "AVY",
@@ -194,9 +684,14 @@
       "failed": "long-term debt is 4.65x net income (max 4.0x)"
     },
     {
+      "ticker": "AWHL",
+      "name": "Aspira Women's Health Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024"
+    },
+    {
       "ticker": "AX",
       "name": "Axos Financial, Inc.",
-      "failed": "latest revenue $65,789,000 is below the minimum"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "AXIM",
@@ -212,6 +707,21 @@
       "ticker": "AXTA",
       "name": "Axalta Coating Systems Ltd.",
       "failed": "long-term debt is 8.39x net income (max 4.0x)"
+    },
+    {
+      "ticker": "AYTU",
+      "name": "AYTU BIOPHARMA, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "AZIO",
+      "name": "AZIO AI HOLDINGS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "AZTA",
+      "name": "Azenta, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
     },
     {
       "ticker": "AZZ",
@@ -234,14 +744,39 @@
       "failed": "long-term debt is 4.63x net income (max 4.0x)"
     },
     {
+      "ticker": "BANC",
+      "name": "BANC OF CALIFORNIA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
+    },
+    {
       "ticker": "BANF",
       "name": "BANCFIRST CORP /OK/",
       "failed": "average return on equity 14.2% is not above 15%"
     },
     {
+      "ticker": "BAOS",
+      "name": "Baosheng Media Group Holdings Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BASA",
+      "name": "BASANITE, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
+      "ticker": "BBIO",
+      "name": "BridgeBio Pharma, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "BBSI",
       "name": "BARRETT BUSINESS SERVICES INC",
       "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "BBT",
+      "name": "Beacon Financial Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
     },
     {
       "ticker": "BBW",
@@ -252,6 +787,11 @@
       "ticker": "BBY",
       "name": "BEST BUY CO INC",
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "BCDA",
+      "name": "BioCardia, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "BCLI",
@@ -274,14 +814,44 @@
       "failed": "average return on equity 11.2% is not above 15%"
     },
     {
+      "ticker": "BCRX",
+      "name": "BIOCRYST PHARMACEUTICALS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "BCYC",
+      "name": "BICYCLE THERAPEUTICS PLC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "BDL",
       "name": "FLANIGANS ENTERPRISES INC",
       "failed": "average return on equity 11.7% is not above 15%"
     },
     {
+      "ticker": "BDPT",
+      "name": "BIOADAPTIVES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BDTX",
+      "name": "Black Diamond Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "BEEM",
+      "name": "Beam Global",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
       "ticker": "BELFA",
       "name": "BEL FUSE INC /NJ",
       "failed": "lost money in 3 years (2016, 2017, 2019)"
+    },
+    {
+      "ticker": "BESS",
+      "name": "Bimergen Energy Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2022, 2023"
     },
     {
       "ticker": "BFC",
@@ -294,14 +864,154 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "BFNH",
+      "name": "BIOFORCE NANOSCIENCES HOLDINGS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
+    },
+    {
+      "ticker": "BFST",
+      "name": "Business First Bancshares, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BGDE",
+      "name": "Big Digital Energy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019"
+    },
+    {
+      "ticker": "BGFR",
+      "name": "BestGofer Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "BGMS",
+      "name": "Bio Green Med Solution, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2023, 2024"
+    },
+    {
+      "ticker": "BHATF",
+      "name": "Blue Hat Interactive Entertainment Technology",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022"
+    },
+    {
+      "ticker": "BICX",
+      "name": "BioCorRx Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BINI",
+      "name": "BOLLINGER INNOVATIONS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
+      "ticker": "BIOF",
+      "name": "BLUE BIOFUELS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019"
+    },
+    {
+      "ticker": "BIXT",
+      "name": "BIOXYTRAN, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "BKSY",
+      "name": "BlackSky Technology Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "BKU",
+      "name": "BankUnited, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BKYI",
+      "name": "BIO KEY INTERNATIONAL INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
       "ticker": "BLDR",
       "name": "Builders FirstSource, Inc.",
       "failed": "long-term debt is 10.17x net income (max 4.0x)"
     },
     {
+      "ticker": "BLGO",
+      "name": "BIOLARGO, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "BLNC",
+      "name": "Balance Labs, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2022, 2025"
+    },
+    {
+      "ticker": "BLNE",
+      "name": "Beeline Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2024, 2025"
+    },
+    {
+      "ticker": "BLNK",
+      "name": "Blink Charging Co.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "BLTH",
+      "name": "AMERICAN BATTERY MATERIALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019"
+    },
+    {
+      "ticker": "BMTM",
+      "name": "Bright Mountain Media, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2022, 2023"
+    },
+    {
+      "ticker": "BNBX",
+      "name": "BNB PLUS CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2024, 2025"
+    },
+    {
+      "ticker": "BNC",
+      "name": "BNB Standard Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "BNET",
+      "name": "BION ENVIRONMENTAL TECHNOLOGIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "BNGO",
+      "name": "Bionano Genomics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "BOH",
+      "name": "BANK OF HAWAII CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
       "ticker": "BOOT",
       "name": "Boot Barn Holdings, Inc.",
       "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "BORR",
+      "name": "Borr Drilling Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "BOTJ",
+      "name": "BANK OF THE JAMES FINANCIAL GROUP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "BOTY",
+      "name": "LINGERIE FIGHTING CHAMPIONSHIPS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BRFH",
+      "name": "BARFRESH FOOD GROUP INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
     },
     {
       "ticker": "BRK-B",
@@ -312,6 +1022,26 @@
       "ticker": "BRKR",
       "name": "BRUKER CORP",
       "failed": "latest year's net income is not positive"
+    },
+    {
+      "ticker": "BRTX",
+      "name": "BioRestorative Therapies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BRVO",
+      "name": "Bravo Multinational Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "BSFC",
+      "name": "Blue Star Foods Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "BSIN",
+      "name": "BIG SKY INDUSTRIAL INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
     },
     {
       "ticker": "BSM",
@@ -334,6 +1064,26 @@
       "failed": "long-term debt is 4.49x net income (max 4.0x)"
     },
     {
+      "ticker": "BTAIQ",
+      "name": "BioXcel Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BTBT",
+      "name": "Bit Digital, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2022"
+    },
+    {
+      "ticker": "BTCS",
+      "name": "BTCS Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "BTCY",
+      "name": "BIOTRICITY INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021"
+    },
+    {
       "ticker": "BUKS",
       "name": "BUTLER NATIONAL CORP",
       "failed": "latest revenue $97,967,000 is below the minimum"
@@ -347,6 +1097,11 @@
       "ticker": "BWB",
       "name": "Bridgewater Bancshares Inc",
       "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "BWFG",
+      "name": "Bankwell Financial Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "BWXT",
@@ -364,9 +1119,39 @@
       "failed": "average return on equity 11.0% is not above 15%"
     },
     {
+      "ticker": "BYFC",
+      "name": "BROADWAY FINANCIAL CORP DE",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "BYRN",
+      "name": "Byrna Technologies Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "BYSI",
+      "name": "BeyondSpring Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
+    },
+    {
+      "ticker": "CAC",
+      "name": "CAMDEN NATIONAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021"
+    },
+    {
+      "ticker": "CAHO",
+      "name": "Caro Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2023, 2024, 2025"
+    },
+    {
       "ticker": "CALM",
       "name": "CAL-MAINE FOODS INC",
       "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "CANF",
+      "name": "Can-Fite BioPharma Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "CANN",
@@ -374,9 +1159,24 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "CAPC",
+      "name": "CAPSTONE COMPANIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "CAPR",
+      "name": "CAPRICOR THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "CARR",
       "name": "CARRIER GLOBAL Corp",
       "failed": "long-term debt is 7.66x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CARV",
+      "name": "CARVER BANCORP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
     },
     {
       "ticker": "CASS",
@@ -384,9 +1184,34 @@
       "failed": "average return on equity 12.9% is not above 15%"
     },
     {
+      "ticker": "CATX",
+      "name": "Perspective Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "CATY",
+      "name": "CATHAY GENERAL BANCORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "CB",
       "name": "Chubb Ltd",
       "failed": "average return on equity 13.7% is not above 15%"
+    },
+    {
+      "ticker": "CBDY",
+      "name": "Target Group Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020"
+    },
+    {
+      "ticker": "CBIO",
+      "name": "CRESCENT BIOPHARMA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "CBKM",
+      "name": "CONSUMERS BANCORP INC /OH/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
     },
     {
       "ticker": "CBRE",
@@ -399,6 +1224,11 @@
       "failed": "lost money in 2 years (2018, 2020)"
     },
     {
+      "ticker": "CBUS",
+      "name": "Cibus, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "CCB",
       "name": "COASTAL FINANCIAL CORP",
       "failed": "average return on equity 13.0% is not above 15%"
@@ -407,6 +1237,11 @@
       "ticker": "CCBG",
       "name": "CAPITAL CITY BANK GROUP INC",
       "failed": "average return on equity 10.2% is not above 15%"
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corp Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
     },
     {
       "ticker": "CCNE",
@@ -419,9 +1254,34 @@
       "failed": "free cash flow negative in 6 years"
     },
     {
+      "ticker": "CD",
+      "name": "Chaince Digital Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CDIX",
+      "name": "Cardiff Lexington Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
+    },
+    {
       "ticker": "CDW",
       "name": "CDW Corp",
       "failed": "long-term debt is 4.33x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CDZI",
+      "name": "CADIZ INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CELZ",
+      "name": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CETY",
+      "name": "Clean Energy Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2025"
     },
     {
       "ticker": "CFFI",
@@ -429,14 +1289,39 @@
       "failed": "average return on equity 11.7% is not above 15%"
     },
     {
+      "ticker": "CFFN",
+      "name": "Capitol Federal Financial, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CFOO",
+      "name": "China Foods Holdings Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "CFOR",
+      "name": "CapForce Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "CFR",
       "name": "CULLEN/FROST BANKERS, INC.",
       "failed": "average return on equity 14.7% is not above 15%"
     },
     {
+      "ticker": "CFTR-PA",
+      "name": "Cantor Fitzgerald Income Trust, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
       "ticker": "CG",
       "name": "Carlyle Group Inc.",
       "failed": "free cash flow negative in 7 years"
+    },
+    {
+      "ticker": "CGEN",
+      "name": "COMPUGEN LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022"
     },
     {
       "ticker": "CHCO",
@@ -449,6 +1334,11 @@
       "failed": "long-term debt is 13.23x net income (max 4.0x)"
     },
     {
+      "ticker": "CHGA",
+      "name": "Change Agents Corporation.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "CHMG",
       "name": "CHEMUNG FINANCIAL CORP",
       "failed": "average return on equity 11.9% is not above 15%"
@@ -457,6 +1347,21 @@
       "ticker": "CHR",
       "name": "Cheer Holding, Inc.",
       "failed": "average return on equity 12.8% is not above 15%"
+    },
+    {
+      "ticker": "CHRD",
+      "name": "Chord Energy Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "CHRN",
+      "name": "ChronoScale Holdings Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
+    },
+    {
+      "ticker": "CHRS",
+      "name": "Coherus Oncology, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2023, 2025"
     },
     {
       "ticker": "CHRW",
@@ -469,9 +1374,34 @@
       "failed": "average return on equity 11.3% is not above 15%"
     },
     {
+      "ticker": "CHUC",
+      "name": "Charlie's Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
+      "ticker": "CIMG",
+      "name": "CIMG Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "CINF",
       "name": "CINCINNATI FINANCIAL CORP",
       "failed": "average return on equity 13.1% is not above 15%"
+    },
+    {
+      "ticker": "CIRX",
+      "name": "CIRTRAN CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2023, 2024"
+    },
+    {
+      "ticker": "CISO",
+      "name": "CISO Global, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2023"
+    },
+    {
+      "ticker": "CIVB",
+      "name": "CIVISTA BANCSHARES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2025"
     },
     {
       "ticker": "CIX",
@@ -484,9 +1414,44 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "CKX",
+      "name": "CKX LANDS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "CLDX",
+      "name": "Celldex Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CLEV",
+      "name": "Concrete Leveling Systems Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "CLH",
       "name": "CLEAN HARBORS INC",
       "failed": "long-term debt is 7.07x net income (max 4.0x)"
+    },
+    {
+      "ticker": "CLIR",
+      "name": "ClearSign Technologies Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "CLOQ",
+      "name": "CYBERLOQ TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "CLRI",
+      "name": "Cleartronic, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "CLSK",
+      "name": "CLEANSPARK, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
     },
     {
       "ticker": "CMCSA",
@@ -494,9 +1459,19 @@
       "failed": "long-term debt is 4.65x net income (max 4.0x)"
     },
     {
+      "ticker": "CMCT",
+      "name": "Creative Media & Community Trust Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
       "ticker": "CME",
       "name": "CME GROUP INC.",
       "failed": "average return on equity 11.8% is not above 15%"
+    },
+    {
+      "ticker": "CMPX",
+      "name": "Compass Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
     },
     {
       "ticker": "CMRE",
@@ -509,6 +1484,16 @@
       "failed": "average return on equity 10.2% is not above 15%"
     },
     {
+      "ticker": "CNBX",
+      "name": "CNBX Pharmaceuticals Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "CNFN",
+      "name": "CFN Enterprises Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "CNH",
       "name": "CNH Industrial N.V.",
       "failed": "lost money in 2 years (2016, 2020)"
@@ -519,9 +1504,34 @@
       "failed": "average return on equity 8.1% is not above 15%"
     },
     {
+      "ticker": "CNSY",
+      "name": "CERENOME, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CNVS",
+      "name": "Cineverse Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
       "ticker": "CNXN",
       "name": "PC CONNECTION INC",
       "failed": "average return on equity 10.1% is not above 15%"
+    },
+    {
+      "ticker": "COCP",
+      "name": "Cocrystal Pharma, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "CODX",
+      "name": "Co-Diagnostics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "COE",
+      "name": "51Talk Online Education Group",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022"
     },
     {
       "ticker": "COFS",
@@ -529,14 +1539,19 @@
       "failed": "average return on equity 10.4% is not above 15%"
     },
     {
+      "ticker": "COGT",
+      "name": "Cogent Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020"
+    },
+    {
       "ticker": "COLB",
       "name": "COLUMBIA BANKING SYSTEM, INC.",
-      "failed": "average return on equity 10.8% is not above 15%"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "COLL",
       "name": "COLLEGIUM PHARMACEUTICAL, INC",
-      "failed": "lost money in 5 years (2016, 2017, 2018, 2019, 2022)"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
     },
     {
       "ticker": "COLM",
@@ -549,6 +1564,16 @@
       "failed": "lost money in 3 years (2016, 2017, 2020)"
     },
     {
+      "ticker": "COPR",
+      "name": "Idaho Copper Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
+      "ticker": "COSG",
+      "name": "Cosmos Group Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "CPAY",
       "name": "CORPAY, INC.",
       "failed": "long-term debt is 9.35x net income (max 4.0x)"
@@ -559,9 +1584,34 @@
       "failed": "long-term debt is 11.04x net income (max 4.0x)"
     },
     {
+      "ticker": "CPF",
+      "name": "CENTRAL PACIFIC FINANCIAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "CPMD",
+      "name": "CANNAPHARMARX, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
       "ticker": "CPSS",
       "name": "CONSUMER PORTFOLIO SERVICES, INC.",
       "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "CPT",
+      "name": "CAMDEN PROPERTY TRUST",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CPWR",
+      "name": "Ocean Thermal Energy Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "CRBP",
+      "name": "Corbus Pharmaceuticals Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021"
     },
     {
       "ticker": "CRC",
@@ -569,9 +1619,49 @@
       "failed": "lost money in 2 years (2017, 2019)"
     },
     {
+      "ticker": "CRCW",
+      "name": "Crypto Co",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CRDF",
+      "name": "Cardiff Oncology, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "CREG",
+      "name": "Smart Powerr Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2025"
+    },
+    {
+      "ticker": "CRIS",
+      "name": "CURIS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
       "failed": "average return on equity 6.5% is not above 15%"
+    },
+    {
+      "ticker": "CRMD",
+      "name": "CorMedix Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "CRON",
+      "name": "Cronos Group Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021"
+    },
+    {
+      "ticker": "CRSP",
+      "name": "CRISPR Therapeutics AG",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2020, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "CRTD",
+      "name": "Creatd, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2025"
     },
     {
       "ticker": "CRTO",
@@ -579,9 +1669,29 @@
       "failed": "average return on equity 8.4% is not above 15%"
     },
     {
+      "ticker": "CRVO",
+      "name": "CervoMed Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "CRVW",
+      "name": "CareView Communications Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "CRWE",
+      "name": "Crown Equity Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "CSBB",
       "name": "CSB Bancorp, Inc.",
       "failed": "average return on equity 11.6% is not above 15%"
+    },
+    {
+      "ticker": "CSUI",
+      "name": "CANNABIS SUISSE CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "CSV",
@@ -594,6 +1704,16 @@
       "failed": "average return on equity 11.8% is not above 15%"
     },
     {
+      "ticker": "CTMX",
+      "name": "CytomX Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2021"
+    },
+    {
+      "ticker": "CTO",
+      "name": "CTO Realty Growth, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
       "ticker": "CTRE",
       "name": "CareTrust REIT, Inc.",
       "failed": "average return on equity 4.6% is not above 15%"
@@ -604,9 +1724,34 @@
       "failed": "average return on equity 7.3% is not above 15%"
     },
     {
+      "ticker": "CTXR",
+      "name": "Citius Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "CUBE",
       "name": "CubeSmart",
       "failed": "average return on equity 11.8% is not above 15%"
+    },
+    {
+      "ticker": "CUBI",
+      "name": "Customers Bancorp, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "CUE",
+      "name": "Cue Biopharma, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "CUEN",
+      "name": "Cuentas Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2024"
+    },
+    {
+      "ticker": "CVAT",
+      "name": "Cavitation Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
     },
     {
       "ticker": "CVBF",
@@ -634,6 +1779,26 @@
       "failed": "average return on equity 8.4% is not above 15%"
     },
     {
+      "ticker": "CYDY",
+      "name": "CytoDyn Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "CYPH",
+      "name": "CYPHERPUNK TECHNOLOGIES INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
+      "ticker": "CYTK",
+      "name": "CYTOKINETICS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "CZFS",
+      "name": "CITIZENS FINANCIAL SERVICES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2024, 2025"
+    },
+    {
       "ticker": "CZNC",
       "name": "CITIZENS & NORTHERN CORP",
       "failed": "average return on equity 9.3% is not above 15%"
@@ -647,6 +1812,36 @@
       "ticker": "DAC",
       "name": "Danaos Corp",
       "failed": "lost money in 2 years (2016, 2018)"
+    },
+    {
+      "ticker": "DARE",
+      "name": "Dare Bioscience, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "DBMM",
+      "name": "Digital Brand Media & Marketing Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "DBRIP",
+      "name": "DigitalBridge Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021"
+    },
+    {
+      "ticker": "DCOM",
+      "name": "Dime Commercial Bancshares, Inc. /NY/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "DCOY",
+      "name": "Decoy Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2021"
+    },
+    {
+      "ticker": "DCTH",
+      "name": "DELCATH SYSTEMS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
     },
     {
       "ticker": "DFIN",
@@ -669,14 +1864,34 @@
       "failed": "long-term debt is 5.72x net income (max 4.0x)"
     },
     {
+      "ticker": "DHTI",
+      "name": "Dalrada Technology Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
       "ticker": "DIOD",
       "name": "DIODES INC /DEL/",
       "failed": "average return on equity 11.9% is not above 15%"
     },
     {
+      "ticker": "DJCO",
+      "name": "DAILY JOURNAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
       "ticker": "DLB",
       "name": "Dolby Laboratories, Inc.",
       "failed": "average return on equity 9.7% is not above 15%"
+    },
+    {
+      "ticker": "DLNG",
+      "name": "Dynagas LNG Partners LP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "DLPN",
+      "name": "Dolphin Entertainment, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
     },
     {
       "ticker": "DLR",
@@ -689,9 +1904,39 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "DMAC",
+      "name": "DiaMedica Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
       "ticker": "DMLP",
       "name": "DORCHESTER MINERALS, L.P.",
       "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "DNLI",
+      "name": "Denali Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021, 2022"
+    },
+    {
+      "ticker": "DNTH",
+      "name": "Dianthus Therapeutics, Inc. /DE/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "DOGP",
+      "name": "Dogecoin Cash, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2024, 2025"
+    },
+    {
+      "ticker": "DOGZ",
+      "name": "Dogness (International) Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
+      "ticker": "DOMH",
+      "name": "Dominari Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
     },
     {
       "ticker": "DORM",
@@ -704,9 +1949,44 @@
       "failed": "only 0 recent years with equity data (need 3)"
     },
     {
+      "ticker": "DPLS",
+      "name": "DarkPulse, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "DQWS",
+      "name": "DSwiss Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "DRIO",
+      "name": "DarioHealth Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "DRK",
+      "name": "DarkHorse Technologies Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2021, 2022"
+    },
+    {
+      "ticker": "DROR",
+      "name": "Dror Ortho-Design, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
       "ticker": "DSGX",
       "name": "DESCARTES SYSTEMS GROUP INC",
       "failed": "average return on equity 9.6% is not above 15%"
+    },
+    {
+      "ticker": "DSS",
+      "name": "DSS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
+      "ticker": "DSX",
+      "name": "DIANA SHIPPING INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
     },
     {
       "ticker": "DTGI",
@@ -714,14 +1994,44 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "DTIL",
+      "name": "PRECISION BIOSCIENCES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2022"
+    },
+    {
+      "ticker": "DTST",
+      "name": "Data Storage Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "DUKR",
+      "name": "DUKE Robotics Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "DVLT",
+      "name": "Datavault AI Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "DVN",
       "name": "DEVON ENERGY CORP/DE",
       "failed": "lost money in 3 years (2016, 2019, 2020)"
     },
     {
+      "ticker": "DWAY",
+      "name": "Driveitaway Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "DXCM",
       "name": "DEXCOM INC",
       "failed": "lost money in 3 years (2016, 2017, 2018)"
+    },
+    {
+      "ticker": "DYAI",
+      "name": "DYADIC INTERNATIONAL INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025"
     },
     {
       "ticker": "EACO",
@@ -731,7 +2041,7 @@
     {
       "ticker": "EBC",
       "name": "Eastern Bankshares, Inc.",
-      "failed": "average return on equity 5.1% is not above 15%"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
     },
     {
       "ticker": "EBF",
@@ -739,14 +2049,54 @@
       "failed": "average return on equity 12.8% is not above 15%"
     },
     {
+      "ticker": "EBON",
+      "name": "Ebang International Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ECOR",
+      "name": "electroCore, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "EDGM",
+      "name": "Edgemode, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "EDIT",
+      "name": "Editas Medicine, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "EDSA",
+      "name": "Edesa Biotech, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2020"
+    },
+    {
+      "ticker": "EDTK",
+      "name": "Skillful Craftsman Education Technology Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "EDU",
       "name": "New Oriental Education & Technology Group Inc.",
       "failed": "only 0 recent years with equity data (need 3)"
     },
     {
+      "ticker": "EDVA",
+      "name": "Endovia Health Sciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2024, 2025"
+    },
+    {
       "ticker": "EFSC",
       "name": "ENTERPRISE FINANCIAL SERVICES CORP",
       "failed": "average return on equity 10.7% is not above 15%"
+    },
+    {
+      "ticker": "EFSI",
+      "name": "EAGLE FINANCIAL SERVICES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022"
     },
     {
       "ticker": "EFX",
@@ -764,9 +2114,19 @@
       "failed": "long-term debt is 4.32x net income (max 4.0x)"
     },
     {
+      "ticker": "EHVVF",
+      "name": "Ehave, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2025"
+    },
+    {
       "ticker": "ELA",
       "name": "Envela Corp",
       "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "ELRE",
+      "name": "Yinfu Gold Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
     },
     {
       "ticker": "ELS",
@@ -777,6 +2137,16 @@
       "ticker": "ELV",
       "name": "Elevance Health, Inc.",
       "failed": "long-term debt is 5.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ELVG",
+      "name": "Elvictor Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021"
+    },
+    {
+      "ticker": "EMMA",
+      "name": "Emmaus Life Sciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
     },
     {
       "ticker": "EMYB",
@@ -794,9 +2164,19 @@
       "failed": "average return on equity 14.4% is not above 15%"
     },
     {
+      "ticker": "ENSC",
+      "name": "Ensysce Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2025"
+    },
+    {
       "ticker": "ENVA",
       "name": "Enova International, Inc.",
       "failed": "long-term debt is 14.59x net income (max 4.0x)"
+    },
+    {
+      "ticker": "EOCN",
+      "name": "EoCene Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
     },
     {
       "ticker": "EOG",
@@ -804,14 +2184,34 @@
       "failed": "lost money in 2 years (2016, 2020)"
     },
     {
+      "ticker": "EOLS",
+      "name": "Evolus, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "EP",
+      "name": "EMPIRE PETROLEUM CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2025"
+    },
+    {
       "ticker": "EPAM",
       "name": "EPAM Systems, Inc.",
       "failed": "average return on equity 13.6% is not above 15%"
     },
     {
+      "ticker": "EQ",
+      "name": "Equillium, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
       "ticker": "ERII",
       "name": "Energy Recovery, Inc.",
       "failed": "average return on equity 10.6% is not above 15%"
+    },
+    {
+      "ticker": "ERNA",
+      "name": "Ernexa Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
     },
     {
       "ticker": "ESE",
@@ -829,6 +2229,31 @@
       "failed": "average return on equity 10.3% is not above 15%"
     },
     {
+      "ticker": "ESSI",
+      "name": "ECO SCIENCE SOLUTIONS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "ETON",
+      "name": "Eton Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "ETST",
+      "name": "Earth Science Tech, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "EVFM",
+      "name": "Evofem Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "EVOH",
+      "name": "EvoAir Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "EVTC",
       "name": "EVERTEC, Inc.",
       "failed": "long-term debt is 7.26x net income (max 4.0x)"
@@ -836,7 +2261,7 @@
     {
       "ticker": "EWBC",
       "name": "EAST WEST BANCORP INC",
-      "failed": "latest revenue $55,316,000 is below the minimum"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
     },
     {
       "ticker": "EXE",
@@ -859,6 +2284,26 @@
       "failed": "average return on equity 14.4% is not above 15%"
     },
     {
+      "ticker": "EYPT",
+      "name": "EyePoint, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "FABC",
+      "name": "Fabric.AI, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "FATE",
+      "name": "FATE THERAPEUTICS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "FBIO",
+      "name": "Fortress Biotech, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
       "ticker": "FBIZ",
       "name": "FIRST BUSINESS FINANCIAL SERVICES, INC.",
       "failed": "average return on equity 14.2% is not above 15%"
@@ -869,6 +2314,11 @@
       "failed": "average return on equity 8.9% is not above 15%"
     },
     {
+      "ticker": "FBNC",
+      "name": "FIRST BANCORP /NC/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
+    },
+    {
       "ticker": "FBRT",
       "name": "Franklin BSP Realty Trust, Inc.",
       "failed": "average return on equity 4.7% is not above 15%"
@@ -877,6 +2327,21 @@
       "ticker": "FC",
       "name": "FRANKLIN COVEY CO",
       "failed": "lost money in 4 years (2017, 2018, 2019, 2020)"
+    },
+    {
+      "ticker": "FCAP",
+      "name": "FIRST CAPITAL INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "FCCN",
+      "name": "SPECTRAL CAPITAL Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2022"
+    },
+    {
+      "ticker": "FCCO",
+      "name": "FIRST COMMUNITY CORP /SC/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "FCF",
@@ -894,14 +2359,49 @@
       "failed": "long-term debt is 16.22x net income (max 4.0x)"
     },
     {
+      "ticker": "FCUV",
+      "name": "FOCUS UNIVERSAL INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "FDBC",
       "name": "FIDELITY D & D BANCORP INC",
       "failed": "average return on equity 12.3% is not above 15%"
     },
     {
+      "ticker": "FDCT",
+      "name": "FDCTECH, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
+      "ticker": "FEED",
+      "name": "ENvue Medical, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2025"
+    },
+    {
+      "ticker": "FENC",
+      "name": "FENNEC PHARMACEUTICALS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "FFIN",
       "name": "FIRST FINANCIAL BANKSHARES INC",
       "failed": "average return on equity 14.4% is not above 15%"
+    },
+    {
+      "ticker": "FFLO",
+      "name": "Free Flow USA, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "FFR",
+      "name": "FF EAI Robotics Ecosystem Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
+    },
+    {
+      "ticker": "FGC",
+      "name": "FG Communities Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
     },
     {
       "ticker": "FHB",
@@ -919,9 +2419,29 @@
       "failed": "average return on equity 8.0% is not above 15%"
     },
     {
+      "ticker": "FIEE",
+      "name": "FiEE, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "FITB",
+      "name": "FIFTH THIRD BANCORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "FLG",
+      "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "FLNG",
       "name": "Flex LNG Ltd.",
       "failed": "long-term debt is 24.87x net income (max 4.0x)"
+    },
+    {
+      "ticker": "FLUX",
+      "name": "Flux Power Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
     },
     {
       "ticker": "FMAO",
@@ -969,6 +2489,11 @@
       "failed": "average return on equity 13.4% is not above 15%"
     },
     {
+      "ticker": "FNWB",
+      "name": "First Northwest Bancorp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
       "ticker": "FNWD",
       "name": "Finward Bancorp",
       "failed": "average return on equity 7.9% is not above 15%"
@@ -994,6 +2519,11 @@
       "failed": "average return on equity 11.1% is not above 15%"
     },
     {
+      "ticker": "FRGT",
+      "name": "Freight Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
       "ticker": "FRHC",
       "name": "Freedom Holding Corp.",
       "failed": "free cash flow negative in 6 years"
@@ -1002,6 +2532,26 @@
       "ticker": "FRME",
       "name": "FIRST MERCHANTS CORP",
       "failed": "average return on equity 9.9% is not above 15%"
+    },
+    {
+      "ticker": "FRMM",
+      "name": "FORUM MARKETS Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "FRPH",
+      "name": "FRP HOLDINGS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
+    },
+    {
+      "ticker": "FRSX",
+      "name": "Foresight Autonomous Holdings Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "FSBW",
+      "name": "FS Bancorp, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023"
     },
     {
       "ticker": "FSV",
@@ -1014,6 +2564,16 @@
       "failed": "long-term debt is 4.6x net income (max 4.0x)"
     },
     {
+      "ticker": "FTFT",
+      "name": "Future FinTech Group Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2024"
+    },
+    {
+      "ticker": "FTK",
+      "name": "FLOTEK INDUSTRIES INC/CN/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
       "ticker": "FTLF",
       "name": "FITLIFE BRANDS, INC.",
       "failed": "latest revenue $15,936,000 is below the minimum"
@@ -1022,6 +2582,16 @@
       "ticker": "FTNT",
       "name": "Fortinet, Inc.",
       "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
+    },
+    {
+      "ticker": "FUBO",
+      "name": "FuboTV Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020"
+    },
+    {
+      "ticker": "FULC",
+      "name": "Fulcrum Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
     },
     {
       "ticker": "FULO",
@@ -1034,9 +2604,54 @@
       "failed": "average return on equity 10.4% is not above 15%"
     },
     {
+      "ticker": "FUNI",
+      "name": "Hypha Labs, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "FUSB",
+      "name": "FIRST US BANCSHARES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "FUST",
+      "name": "FUSE GROUP HOLDING INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2025"
+    },
+    {
+      "ticker": "FVCB",
+      "name": "FVCBankcorp, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "FVTI",
       "name": "Fortune Valley Treasures, Inc.",
       "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "FWDI",
+      "name": "Forward Industries, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "FXA",
+      "name": "Invesco CurrencyShares Australian Dollar Trust",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "FXB",
+      "name": "Invesco CurrencyShares British Pound Sterling Trust",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020"
+    },
+    {
+      "ticker": "FXC",
+      "name": "Invesco CurrencyShares Canadian Dollar Trust",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "FXE",
+      "name": "Invesco CurrencyShares Euro Trust",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
     },
     {
       "ticker": "GABC",
@@ -1044,9 +2659,39 @@
       "failed": "average return on equity 12.3% is not above 15%"
     },
     {
+      "ticker": "GAIA",
+      "name": "GAIA, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2022, 2023"
+    },
+    {
+      "ticker": "GAMG",
+      "name": "Global Asset Management Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
       "ticker": "GBCI",
       "name": "GLACIER BANCORP, INC.",
-      "failed": "average return on equity 7.7% is not above 15%"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "GBR",
+      "name": "New Concept Energy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "GCBC",
+      "name": "GREENE BANCORP, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "GCTK",
+      "name": "Glucotrack, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019"
+    },
+    {
+      "ticker": "GDC",
+      "name": "GD Culture Group Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
     },
     {
       "ticker": "GDRZF",
@@ -1054,14 +2699,34 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "GEDC",
+      "name": "TerraVolt Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
       "ticker": "GENC",
       "name": "GENCOR INDUSTRIES INC",
       "failed": "average return on equity 5.1% is not above 15%"
     },
     {
+      "ticker": "GERN",
+      "name": "GERON CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "GEVO",
+      "name": "Gevo, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "GFF",
       "name": "GRIFFON CORP",
       "failed": "long-term debt is 26.34x net income (max 4.0x)"
+    },
+    {
+      "ticker": "GFMH",
+      "name": "Goliath Film & Media Holdings",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
     },
     {
       "ticker": "GGBY",
@@ -1084,6 +2749,16 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "GLAI",
+      "name": "Global AI, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "GLNG",
+      "name": "GOLAR LNG LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2022"
+    },
+    {
       "ticker": "GM",
       "name": "General Motors Co",
       "failed": "average return on equity 12.1% is not above 15%"
@@ -1099,14 +2774,34 @@
       "failed": "average return on equity 7.2% is not above 15%"
     },
     {
+      "ticker": "GMER",
+      "name": "GOOD GAMING, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024"
+    },
+    {
       "ticker": "GNE",
       "name": "Genie Energy Ltd.",
       "failed": "lost money in 2 years (2016, 2017)"
     },
     {
+      "ticker": "GNLN",
+      "name": "Greenlane Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
       "ticker": "GOLF",
       "name": "Acushnet Holdings Corp.",
       "failed": "long-term debt is 4.95x net income (max 4.0x)"
+    },
+    {
+      "ticker": "GOSS",
+      "name": "Gossamer Bio, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "GOVX",
+      "name": "GeoVax Labs, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2024, 2025"
     },
     {
       "ticker": "GPC",
@@ -1121,7 +2816,12 @@
     {
       "ticker": "GPOR",
       "name": "GULFPORT ENERGY CORP",
-      "failed": "lost money in 5 years (2016, 2019, 2020, 2021, 2024)"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "GPOX",
+      "name": "GPO Plus, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022"
     },
     {
       "ticker": "GRBK",
@@ -1129,9 +2829,29 @@
       "failed": "free cash flow negative in 5 years"
     },
     {
+      "ticker": "GRCE",
+      "name": "Grace Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "GRDX",
+      "name": "GridAI Power Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "GRNQ",
+      "name": "Greenpro Capital Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2021"
+    },
+    {
       "ticker": "GSBC",
       "name": "GREAT SOUTHERN BANCORP, INC.",
       "failed": "average return on equity 11.9% is not above 15%"
+    },
+    {
+      "ticker": "GSG",
+      "name": "iShares S&P GSCI Commodity-Indexed Trust",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
     },
     {
       "ticker": "GSL",
@@ -1139,9 +2859,44 @@
       "failed": "lost money in 3 years (2016, 2017, 2018)"
     },
     {
+      "ticker": "GTCH",
+      "name": "GBT Technologies Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2021, 2022"
+    },
+    {
+      "ticker": "GTE",
+      "name": "GRAN TIERRA ENERGY INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "GTHP",
+      "name": "GUIDED THERAPEUTICS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "GTIC",
+      "name": "Greentech Innovations, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "GURE",
+      "name": "GULF RESOURCES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2023, 2024"
+    },
+    {
+      "ticker": "GWAV",
+      "name": "Greenwave Technology Solutions, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2024"
+    },
+    {
       "ticker": "GXXM",
       "name": "GEX MANAGEMENT, INC.",
       "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "GYRE",
+      "name": "GYRE THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2021"
     },
     {
       "ticker": "HAFC",
@@ -1179,6 +2934,11 @@
       "failed": "long-term debt is 5.86x net income (max 4.0x)"
     },
     {
+      "ticker": "HCMC",
+      "name": "Healthier Choices Management Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
       "ticker": "HD",
       "name": "HOME DEPOT, INC.",
       "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
@@ -1199,6 +2959,16 @@
       "failed": "average return on equity 13.5% is not above 15%"
     },
     {
+      "ticker": "HFBL",
+      "name": "Home Federal Bancorp, Inc. of Louisiana",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "HFUS",
+      "name": "Hartford Creative Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "HFWA",
       "name": "HERITAGE FINANCIAL CORP /WA/",
       "failed": "average return on equity 8.3% is not above 15%"
@@ -1207,6 +2977,26 @@
       "ticker": "HGBL",
       "name": "Heritage Global Inc.",
       "failed": "latest revenue $50,978,000 is below the minimum"
+    },
+    {
+      "ticker": "HIND",
+      "name": "Vyome Holdings, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "HKHC",
+      "name": "Horizon Kinetics Holding Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "HLYK",
+      "name": "HealthLynked Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2024"
+    },
+    {
+      "ticker": "HMMR",
+      "name": "HAMMER TECHNOLOGY HOLDINGS CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2024"
     },
     {
       "ticker": "HMN",
@@ -1224,9 +3014,29 @@
       "failed": "long-term debt is 6.06x net income (max 4.0x)"
     },
     {
+      "ticker": "HRGN",
+      "name": "Harvard Apparatus Regenerative Technology, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2023, 2024, 2025"
+    },
+    {
       "ticker": "HRI",
       "name": "HERC HOLDINGS INC",
       "failed": "long-term debt is 8021.0x net income (max 4.0x)"
+    },
+    {
+      "ticker": "HRTX",
+      "name": "HERON THERAPEUTICS, INC. /DE/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021"
+    },
+    {
+      "ticker": "HSDT",
+      "name": "Solana Co",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "HSTA",
+      "name": "Hestia Insight Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2025"
     },
     {
       "ticker": "HSTC",
@@ -1244,9 +3054,29 @@
       "failed": "long-term debt is 5.87x net income (max 4.0x)"
     },
     {
+      "ticker": "HTB",
+      "name": "HomeTrust Bancshares, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "HTT",
+      "name": "High Templar Tech Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
       "ticker": "HUBG",
       "name": "Hub Group, Inc.",
       "failed": "average return on equity 12.9% is not above 15%"
+    },
+    {
+      "ticker": "HUCK",
+      "name": "Huckleberry.ai, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "HUDI",
+      "name": "Huadi International Group Co., Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023"
     },
     {
       "ticker": "HWBK",
@@ -1259,6 +3089,26 @@
       "failed": "average return on equity 12.1% is not above 15%"
     },
     {
+      "ticker": "HWKE",
+      "name": "Hawkeye Digital, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "HYEX",
+      "name": "HEALTHY EXTRACTS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
+      "ticker": "HYMC",
+      "name": "HYCROFT MINING HOLDING CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "HYPD",
+      "name": "HYPERION DEFI, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023, 2024, 2025"
+    },
+    {
       "ticker": "IA",
       "name": "INNOVATIVE SOLUTIONS & SUPPORT INC",
       "failed": "latest revenue $84,296,889 is below the minimum"
@@ -1266,12 +3116,47 @@
     {
       "ticker": "IBCP",
       "name": "INDEPENDENT BANK CORP /MI/",
-      "failed": "latest revenue $32,075,000 is below the minimum"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "IBIO",
+      "name": "iBio, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025"
     },
     {
       "ticker": "IBOC",
       "name": "INTERNATIONAL BANCSHARES CORP",
       "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "IBRX",
+      "name": "ImmunityBio, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "IDR",
+      "name": "Idaho Strategic Resources, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "IDXG",
+      "name": "INTERPACE BIOSCIENCES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "IDYA",
+      "name": "IDEAYA Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
+      "ticker": "IFBD",
+      "name": "Infobird Co., Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2025"
+    },
+    {
+      "ticker": "IGC",
+      "name": "IGC Pharma, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "IIIN",
@@ -1284,9 +3169,34 @@
       "failed": "average return on equity 7.6% is not above 15%"
     },
     {
+      "ticker": "ILAL",
+      "name": "International Land Alliance Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2025"
+    },
+    {
+      "ticker": "IMDX",
+      "name": "Insight Molecular Diagnostics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
+    },
+    {
+      "ticker": "IMNN",
+      "name": "Imunon, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "INBK",
+      "name": "First Internet Bancorp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
       "ticker": "INDB",
       "name": "INDEPENDENT BANK CORP",
       "failed": "average return on equity 6.7% is not above 15%"
+    },
+    {
+      "ticker": "INDO",
+      "name": "Indonesia Energy Corp Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2024, 2025"
     },
     {
       "ticker": "INGN",
@@ -1299,9 +3209,44 @@
       "failed": "average return on equity 14.3% is not above 15%"
     },
     {
+      "ticker": "INMB",
+      "name": "Inmune Bio Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "INO",
+      "name": "INOVIO PHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "INSM",
+      "name": "INSMED Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "INTZ",
+      "name": "INTRUSION INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
+    },
+    {
       "ticker": "INVA",
       "name": "Innoviva, Inc.",
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "INVE",
+      "name": "INVE Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2024"
+    },
+    {
+      "ticker": "INVZ",
+      "name": "Innoviz Technologies Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "IONI",
+      "name": "I-ON Digital Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
     },
     {
       "ticker": "IOR",
@@ -1314,14 +3259,49 @@
       "failed": "average return on equity 9.1% is not above 15%"
     },
     {
+      "ticker": "IOVA",
+      "name": "IOVANCE BIOTHERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
+      "ticker": "IPM",
+      "name": "INTELLIGENT PROTECTION MANAGEMENT CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "IPSI",
+      "name": "Innovative Payment Solutions, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
+    },
+    {
+      "ticker": "IPWR",
+      "name": "Ideal Power Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "IQV",
       "name": "IQVIA HOLDINGS INC.",
       "failed": "long-term debt is 10.21x net income (max 4.0x)"
     },
     {
+      "ticker": "IRD",
+      "name": "Opus Genetics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021, 2024, 2025"
+    },
+    {
       "ticker": "IRMD",
       "name": "IRADIMED CORP",
       "failed": "latest revenue $83,814,000 is below the minimum"
+    },
+    {
+      "ticker": "IRWD",
+      "name": "IRONWOOD PHARMACEUTICALS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "ISBA",
+      "name": "ISABELLA BANK CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
     },
     {
       "ticker": "ISRG",
@@ -1344,9 +3324,44 @@
       "failed": "average return on equity 14.6% is not above 15%"
     },
     {
+      "ticker": "ITOX",
+      "name": "IIOT-OXYS, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "IVDN",
+      "name": "INNOVATIVE DESIGNS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "IVF",
+      "name": "INVO Fertility, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "JAGX",
+      "name": "Jaguar Health, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "JAKK",
+      "name": "JAKKS PACIFIC INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
       "ticker": "JCI",
       "name": "Johnson Controls International plc",
       "failed": "average return on equity 13.2% is not above 15%"
+    },
+    {
+      "ticker": "JF",
+      "name": "J & Friends Holdings Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "JFIL",
+      "name": "Jubilant Flame International, Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
     },
     {
       "ticker": "JHX",
@@ -1384,9 +3399,104 @@
       "failed": "average return on equity 14.4% is not above 15%"
     },
     {
+      "ticker": "KALA",
+      "name": "KALA BIO, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "KANP",
+      "name": "KAANAPALI LAND LLC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "KARX",
+      "name": "Karbon-X Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
+      "ticker": "KAVL",
+      "name": "Kaival Brands Innovations Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "KBLB",
+      "name": "Kraig Biocraft Laboratories, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
+      "ticker": "KCRD",
+      "name": "Kindcard, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "KDOZF",
+      "name": "KIDOZ INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "KFFB",
+      "name": "Kentucky First Federal Bancorp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
+    },
+    {
       "ticker": "KFY",
       "name": "KORN FERRY",
       "failed": "average return on equity 14.6% is not above 15%"
+    },
+    {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International, plc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "KNTK",
+      "name": "Kinetik Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "KOAN",
+      "name": "Resonate Blends, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "KOPN",
+      "name": "KOPIN CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "KPEA",
+      "name": "Kun Peng International Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2021, 2022"
+    },
+    {
+      "ticker": "KPRX",
+      "name": "KIORA PHARMACEUTICALS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "KPTIQ",
+      "name": "Karyopharm Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "KRNY",
+      "name": "Kearny Financial Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
+    },
+    {
+      "ticker": "KRP",
+      "name": "Kimbell Royalty Partners, LP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "KRRO",
+      "name": "Korro Bio, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2024, 2025"
+    },
+    {
+      "ticker": "KRSA",
+      "name": "Korsana Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
     },
     {
       "ticker": "KTB",
@@ -1394,9 +3504,69 @@
       "failed": "long-term debt is 5.03x net income (max 4.0x)"
     },
     {
+      "ticker": "KULR",
+      "name": "KULR Technology Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "KURA",
+      "name": "Kura Oncology, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "KXIN",
+      "name": "Kaixin Holdings",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "KYNB",
+      "name": "KYNTRA BIO, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2025"
+    },
+    {
       "ticker": "LAMR",
       "name": "LAMAR ADVERTISING CO/NEW",
       "failed": "long-term debt is 5.4x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LBRA",
+      "name": "1847 Holdings LLC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
+      "ticker": "LCTX",
+      "name": "Lineage Cell Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2025"
+    },
+    {
+      "ticker": "LEDS",
+      "name": "SemiLEDs Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "LEEN",
+      "name": "Leopard Energy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "LEXX",
+      "name": "Lexaria Bioscience Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "LFWD",
+      "name": "Lifeward Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "LGL",
+      "name": "LGL GROUP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "LGND",
+      "name": "LIGAND PHARMACEUTICALS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
     },
     {
       "ticker": "LII",
@@ -1409,9 +3579,29 @@
       "failed": "average return on equity 14.0% is not above 15%"
     },
     {
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "LITS",
+      "name": "Lite Strategy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "LKFN",
+      "name": "LAKELAND FINANCIAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
       "ticker": "LMAT",
       "name": "LEMAITRE VASCULAR INC",
       "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "LMND",
+      "name": "Lemonade, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
     },
     {
       "ticker": "LMT",
@@ -1434,6 +3624,26 @@
       "failed": "average return on equity 9.2% is not above 15%"
     },
     {
+      "ticker": "LODE",
+      "name": "Comstock Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "LOOP",
+      "name": "Loop Industries, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2025"
+    },
+    {
+      "ticker": "LOTT",
+      "name": "Techlott Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2024, 2025"
+    },
+    {
+      "ticker": "LPCN",
+      "name": "Lipocine Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2022, 2025"
+    },
+    {
       "ticker": "LPG",
       "name": "DORIAN LPG LTD.",
       "failed": "lost money in 3 years (2016, 2017, 2018)"
@@ -1449,6 +3659,16 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "LQMT",
+      "name": "LIQUIDMETAL TECHNOLOGIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "LRDC",
+      "name": "Laredo Oil, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
       "ticker": "LRN",
       "name": "Stride, Inc.",
       "failed": "average return on equity 13.8% is not above 15%"
@@ -1459,9 +3679,34 @@
       "failed": "lost money in 3 years (2016, 2017, 2018)"
     },
     {
+      "ticker": "LSTA",
+      "name": "LISATA THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "LTBR",
+      "name": "LIGHTBRIDGE Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
+      "ticker": "LVO",
+      "name": "LiveOne, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
       "ticker": "LW",
       "name": "Lamb Weston Holdings, Inc.",
       "failed": "long-term debt is 12.58x net income (max 4.0x)"
+    },
+    {
+      "ticker": "LWLG",
+      "name": "Lightwave Logic, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "LXRX",
+      "name": "LEXICON PHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "LZB",
@@ -1479,6 +3724,21 @@
       "failed": "average return on equity 9.1% is not above 15%"
     },
     {
+      "ticker": "MAGE",
+      "name": "MAGELLAN COPPER & GOLD Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "MARA",
+      "name": "MARA Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2022"
+    },
+    {
+      "ticker": "MBI",
+      "name": "MBIA INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2020, 2021, 2023, 2024, 2025"
+    },
+    {
       "ticker": "MBWM",
       "name": "MERCANTILE BANK CORP",
       "failed": "average return on equity 13.7% is not above 15%"
@@ -1489,9 +3749,24 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "MCB",
+      "name": "Metropolitan Bank Holding Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "MCHB",
+      "name": "Mechanics Bancorp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
       "ticker": "MCHP",
       "name": "MICROCHIP TECHNOLOGY INC",
       "failed": "long-term debt is 23.33x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MCRB",
+      "name": "Seres Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2025"
     },
     {
       "ticker": "MCRI",
@@ -1499,9 +3774,49 @@
       "failed": "free cash flow negative in 4 years"
     },
     {
+      "ticker": "MDEX",
+      "name": "Madison Technologies Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "MDGL",
+      "name": "MADRIGAL PHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "MGNX",
+      "name": "MACROGENICS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021"
+    },
+    {
+      "ticker": "MGTI",
+      "name": "MGT CAPITAL INVESTMENTS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "MGTX",
+      "name": "MeiraGTx Holdings plc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "MGY",
+      "name": "Magnolia Oil & Gas Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "MHLA",
+      "name": "Maiden Holdings, Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
       "ticker": "MHO",
       "name": "M/I HOMES, INC.",
       "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "MITI",
+      "name": "Mitesco, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021, 2024, 2025"
     },
     {
       "ticker": "MMM",
@@ -1512,6 +3827,36 @@
       "ticker": "MMS",
       "name": "MAXIMUS, INC.",
       "failed": "long-term debt is 4.73x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MNKD",
+      "name": "MANNKIND CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
+    },
+    {
+      "ticker": "MNOV",
+      "name": "MEDICINOVA INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2023, 2025"
+    },
+    {
+      "ticker": "MNSB",
+      "name": "MainStreet Bancshares, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "MNTR",
+      "name": "Mentor Capital, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2025"
+    },
+    {
+      "ticker": "MOBQ",
+      "name": "Mobiquity Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "MOGU",
+      "name": "MOGU Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
     },
     {
       "ticker": "MOH",
@@ -1529,6 +3874,31 @@
       "failed": "long-term debt is 7.54x net income (max 4.0x)"
     },
     {
+      "ticker": "MPT",
+      "name": "MEDICAL PROPERTIES TRUST INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "MRBK",
+      "name": "Meridian Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "MRDN",
+      "name": "Meridian Holdings Inc./NV",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019"
+    },
+    {
+      "ticker": "MRKR",
+      "name": "Marker Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
       "ticker": "MRSH",
       "name": "MARSH & MCLENNAN COMPANIES, INC.",
       "failed": "long-term debt is 4.71x net income (max 4.0x)"
@@ -1544,14 +3914,29 @@
       "failed": "latest revenue $98,595,651 is below the minimum"
     },
     {
+      "ticker": "MSC",
+      "name": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
+    },
+    {
       "ticker": "MSI",
       "name": "Motorola Solutions, Inc.",
       "failed": "shareholders' equity is zero or negative (return on equity can't be judged)"
     },
     {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024, 2025"
+    },
+    {
       "ticker": "MTB",
       "name": "M&T BANK CORP",
       "failed": "average return on equity 9.4% is not above 15%"
+    },
+    {
+      "ticker": "MTC",
+      "name": "MMTEC, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "MTG",
@@ -1569,9 +3954,19 @@
       "failed": "long-term debt is 9.82x net income (max 4.0x)"
     },
     {
+      "ticker": "MTNB",
+      "name": "Matinas BioPharma Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
       "ticker": "MUSA",
       "name": "Murphy USA Inc.",
       "failed": "long-term debt is 4.6x net income (max 4.0x)"
+    },
+    {
+      "ticker": "MVBF",
+      "name": "MVB FINANCIAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
     },
     {
       "ticker": "MVCO",
@@ -1579,9 +3974,24 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "MVIS",
+      "name": "MICROVISION, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "MWA",
       "name": "Mueller Water Products, Inc.",
       "failed": "average return on equity 13.2% is not above 15%"
+    },
+    {
+      "ticker": "MWAI",
+      "name": "MedWellAI, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2023, 2025"
+    },
+    {
+      "ticker": "MYO",
+      "name": "MYOMO, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
     },
     {
       "ticker": "MYRG",
@@ -1589,9 +3999,19 @@
       "failed": "average return on equity 13.6% is not above 15%"
     },
     {
+      "ticker": "MYSZ",
+      "name": "My Size, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021"
+    },
+    {
       "ticker": "MZTI",
       "name": "MARZETTI CO",
       "failed": "average return on equity 14.3% is not above 15%"
+    },
+    {
+      "ticker": "NAPD",
+      "name": "NAPC Defense, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2022, 2025"
     },
     {
       "ticker": "NASC",
@@ -1599,14 +4019,69 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "NBHC",
+      "name": "National Bank Holdings Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
+      "ticker": "NBIX",
+      "name": "NEUROCRINE BIOSCIENCES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "NBND",
+      "name": "NetBrands Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023, 2025"
+    },
+    {
       "ticker": "NBTB",
       "name": "NBT BANCORP INC",
       "failed": "average return on equity 10.4% is not above 15%"
     },
     {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
+      "ticker": "NCMI",
+      "name": "National CineMedia, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "NCPL",
+      "name": "Netcapital Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2024"
+    },
+    {
+      "ticker": "NCRA",
+      "name": "NOCERA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021"
+    },
+    {
+      "ticker": "NCTY",
+      "name": "The9 LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2025"
+    },
+    {
+      "ticker": "NDRA",
+      "name": "ENDRA Life Sciences Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
       "ticker": "NDSN",
       "name": "NORDSON CORP",
       "failed": "long-term debt is 4.1x net income (max 4.0x)"
+    },
+    {
+      "ticker": "NEGG",
+      "name": "Newegg Commerce, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
     },
     {
       "ticker": "NEON",
@@ -1617,6 +4092,16 @@
       "ticker": "NFLX",
       "name": "NETFLIX INC",
       "failed": "free cash flow negative in 5 years"
+    },
+    {
+      "ticker": "NGNE",
+      "name": "Neurogene Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "NGTF",
+      "name": "NightFood Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "NHC",
@@ -1634,9 +4119,69 @@
       "failed": "average return on equity 10.8% is not above 15%"
     },
     {
+      "ticker": "NIHK",
+      "name": "Video River Networks, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
+      "ticker": "NIKI",
+      "name": "Niki BioSolutions, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
+    },
+    {
+      "ticker": "NIMU",
+      "name": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
+      "ticker": "NIXX",
+      "name": "Nixxy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023, 2024"
+    },
+    {
+      "ticker": "NKSH",
+      "name": "NATIONAL BANKSHARES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "NKTR",
+      "name": "NEKTAR THERAPEUTICS",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "NMEX",
+      "name": "NORTHERN MINERALS & EXPLORATION LTD.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020, 2025"
+    },
+    {
+      "ticker": "NMTC",
+      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "NNDM",
+      "name": "Nano Dimension Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2025"
+    },
+    {
       "ticker": "NNN",
       "name": "NNN REIT, INC.",
       "failed": "average return on equity 8.6% is not above 15%"
+    },
+    {
+      "ticker": "NNOX",
+      "name": "Nano-X Imaging Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NOG",
+      "name": "NORTHERN OIL & GAS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "NORD",
+      "name": "Nordicus Partners Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2023, 2024"
     },
     {
       "ticker": "NOVT",
@@ -1644,14 +4189,84 @@
       "failed": "average return on equity 9.2% is not above 15%"
     },
     {
+      "ticker": "NPHC",
+      "name": "NUTRA PHARMA CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NRIM",
+      "name": "NORTHRIM BANCORP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
+      "ticker": "NRIS",
+      "name": "Norris Industries, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020, 2025"
+    },
+    {
+      "ticker": "NRXP",
+      "name": "NRX Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "NSPR",
+      "name": "InspireMD, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NTIP",
+      "name": "NETWORK-1 TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "NTLA",
+      "name": "Intellia Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NTPIF",
+      "name": "NAM TAI PROPERTY INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "NTRB",
+      "name": "NutriBand Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NTRP",
+      "name": "NextTrip, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "NTRS",
       "name": "NORTHERN TRUST CORP",
       "failed": "average return on equity 12.7% is not above 15%"
     },
     {
+      "ticker": "NUTX",
+      "name": "Nutex Health Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019"
+    },
+    {
+      "ticker": "NUWE",
+      "name": "Nuwellis, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2025"
+    },
+    {
+      "ticker": "NVAX",
+      "name": "NOVAVAX INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
       "ticker": "NVEC",
       "name": "NVE CORP /NEW/",
       "failed": "latest revenue $26,331,218 is below the minimum"
+    },
+    {
+      "ticker": "NVNO",
+      "name": "enVVeno Medical Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
     },
     {
       "ticker": "NVT",
@@ -1664,6 +4279,26 @@
       "failed": "average return on equity 8.1% is not above 15%"
     },
     {
+      "ticker": "NWBO",
+      "name": "NORTHWEST BIOTHERAPEUTICS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "NWFL",
+      "name": "NORWOOD FINANCIAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "NWPP",
+      "name": "NEW PEOPLES BANKSHARES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024, 2025"
+    },
+    {
+      "ticker": "NXGL",
+      "name": "NEXGEL, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "NXPI",
       "name": "NXP Semiconductors N.V.",
       "failed": "long-term debt is 5.46x net income (max 4.0x)"
@@ -1672,6 +4307,21 @@
       "ticker": "NXST",
       "name": "NEXSTAR MEDIA GROUP, INC.",
       "failed": "long-term debt is 76.3x net income (max 4.0x)"
+    },
+    {
+      "ticker": "NXTC",
+      "name": "NextCure, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
+      "ticker": "NXTS",
+      "name": "Nexentis Technologies Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "NYC",
+      "name": "American Strategic Investment Co.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
     },
     {
       "ticker": "NYT",
@@ -1699,6 +4349,26 @@
       "failed": "average return on equity 6.3% is not above 15%"
     },
     {
+      "ticker": "OCGN",
+      "name": "Ocugen, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "OCUL",
+      "name": "OCULAR THERAPEUTIX, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2024, 2025"
+    },
+    {
+      "ticker": "ODYS",
+      "name": "Odysight.ai Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "ODYY",
+      "name": "Odyssey Health, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
       "ticker": "OFG",
       "name": "OFG BANCORP",
       "failed": "latest revenue $0 is below the minimum"
@@ -1709,9 +4379,19 @@
       "failed": "latest revenue $98,296,000 is below the minimum"
     },
     {
+      "ticker": "OGEN",
+      "name": "ORAGENICS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023"
+    },
+    {
       "ticker": "OKE",
       "name": "ONEOK INC /NEW/",
       "failed": "long-term debt is 9.43x net income (max 4.0x)"
+    },
+    {
+      "ticker": "OLB",
+      "name": "OLB GROUP, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
     },
     {
       "ticker": "OLED",
@@ -1724,6 +4404,21 @@
       "failed": "average return on equity 11.3% is not above 15%"
     },
     {
+      "ticker": "OLOX",
+      "name": "OLENOX INDUSTRIES INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2024, 2025"
+    },
+    {
+      "ticker": "OM",
+      "name": "Outset Medical, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020"
+    },
+    {
+      "ticker": "OMEX",
+      "name": "ODYSSEY MARINE EXPLORATION INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "OMF",
       "name": "OneMain Holdings, Inc.",
       "failed": "long-term debt is 28.98x net income (max 4.0x)"
@@ -1734,9 +4429,49 @@
       "failed": "long-term debt is 24.63x net income (max 4.0x)"
     },
     {
+      "ticker": "ONAR",
+      "name": "Onar Holding Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
       "ticker": "ONB",
       "name": "OLD NATIONAL BANCORP /IN/",
-      "failed": "average return on equity 8.9% is not above 15%"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "ONC",
+      "name": "BeOne Medicines Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "ONDS",
+      "name": "Ondas Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "OPBK",
+      "name": "OP Bancorp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "OPHI",
+      "name": "OptiPhi Computing Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "OPK",
+      "name": "OPKO HEALTH, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "OPNW",
+      "name": "OpenWorld, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "OPTT",
+      "name": "Ocean Power Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "ORCL",
@@ -1749,9 +4484,24 @@
       "failed": "average return on equity 14.7% is not above 15%"
     },
     {
+      "ticker": "ORMP",
+      "name": "ORAMED PHARMACEUTICALS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "ORRF",
+      "name": "ORRSTOWN FINANCIAL SERVICES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
       "ticker": "OSBC",
       "name": "OLD SECOND BANCORP INC",
       "failed": "average return on equity 11.2% is not above 15%"
+    },
+    {
+      "ticker": "OSG",
+      "name": "OCTAVE SPECIALTY GROUP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2024"
     },
     {
       "ticker": "OSK",
@@ -1759,9 +4509,29 @@
       "failed": "average return on equity 13.6% is not above 15%"
     },
     {
+      "ticker": "OSW",
+      "name": "ONESPAWORLD HOLDINGS Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "OTLC",
+      "name": "Oncotelic Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023"
+    },
+    {
+      "ticker": "OTLK",
+      "name": "Outlook Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2025"
+    },
+    {
       "ticker": "OVBC",
       "name": "OHIO VALLEY BANC CORP",
       "failed": "average return on equity 8.7% is not above 15%"
+    },
+    {
+      "ticker": "OVID",
+      "name": "Ovid Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "OVLY",
@@ -1774,14 +4544,79 @@
       "failed": "long-term debt is 4.19x net income (max 4.0x)"
     },
     {
+      "ticker": "OXBR",
+      "name": "OXBRIDGE RE HOLDINGS Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024"
+    },
+    {
+      "ticker": "OZSC",
+      "name": "OZOP ENERGY SOLUTIONS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2021"
+    },
+    {
+      "ticker": "OZVN",
+      "name": "OZ VISION INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "PAAI",
+      "name": "Paradium.AI, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2022, 2024"
+    },
+    {
+      "ticker": "PACB",
+      "name": "PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024, 2025"
+    },
+    {
+      "ticker": "PALI",
+      "name": "PALISADE BIO, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2023"
+    },
+    {
       "ticker": "PATK",
       "name": "PATRICK INDUSTRIES INC",
       "failed": "long-term debt is 9.63x net income (max 4.0x)"
     },
     {
+      "ticker": "PAVM",
+      "name": "PAVmed Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "PAVS",
+      "name": "Paranovus Entertainment Technology Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2024"
+    },
+    {
+      "ticker": "PAXH",
+      "name": "PREAXIA HEALTH CARE PAYMENT SYSTEMS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
       "ticker": "PB",
       "name": "PROSPERITY BANCSHARES INC",
       "failed": "average return on equity 7.1% is not above 15%"
+    },
+    {
+      "ticker": "PBYI",
+      "name": "PUMA BIOTECHNOLOGY, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "PCB",
+      "name": "PCB BANCORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "PCSA",
+      "name": "Processa Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "PCYO",
+      "name": "PURE CYCLE CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
     },
     {
       "ticker": "PDD",
@@ -1794,9 +4629,34 @@
       "failed": "average return on equity 12.8% is not above 15%"
     },
     {
+      "ticker": "PEBO",
+      "name": "PEOPLES BANCORP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "PED",
+      "name": "PEDEVCO CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020"
+    },
+    {
       "ticker": "PEP",
       "name": "PEPSICO INC",
       "failed": "long-term debt is 5.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "PESI",
+      "name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2025"
+    },
+    {
+      "ticker": "PETV",
+      "name": "PetVivo Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "PETZ",
+      "name": "TDH Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "PFBX",
@@ -1814,9 +4674,39 @@
       "failed": "average return on equity 9.2% is not above 15%"
     },
     {
+      "ticker": "PFS",
+      "name": "PROVIDENT FINANCIAL SERVICES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "PFSI",
+      "name": "PennyMac Financial Services, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "PGC",
       "name": "PEAPACK GLADSTONE FINANCIAL CORP",
       "failed": "average return on equity 8.8% is not above 15%"
+    },
+    {
+      "ticker": "PGEN",
+      "name": "PRECIGEN, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "PGOL",
+      "name": "PATRIOT GOLD CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2024"
+    },
+    {
+      "ticker": "PHIO",
+      "name": "Phio Pharmaceuticals Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "PHUN",
+      "name": "Phunware, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "PIPR",
@@ -1834,6 +4724,11 @@
       "failed": "average return on equity 12.8% is not above 15%"
     },
     {
+      "ticker": "PKE",
+      "name": "PARK AEROSPACE CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
       "ticker": "PKG",
       "name": "PACKAGING CORP OF AMERICA",
       "failed": "long-term debt is 5.16x net income (max 4.0x)"
@@ -1844,9 +4739,14 @@
       "failed": "average return on equity 10.9% is not above 15%"
     },
     {
+      "ticker": "PLAG",
+      "name": "Planet Green Holdings Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2025"
+    },
+    {
       "ticker": "PLBC",
       "name": "PLUMAS BANCORP",
-      "failed": "latest revenue $2,323,000 is below the minimum"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020"
     },
     {
       "ticker": "PLOW",
@@ -1859,14 +4759,39 @@
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
+      "ticker": "PLSE",
+      "name": "PULSE BIOSCIENCES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2025"
+    },
+    {
       "ticker": "PLSH",
       "name": "PANACEA LIFE SCIENCES HOLDINGS, INC.",
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "PLUG",
+      "name": "PLUG POWER INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "PLUR",
+      "name": "Pluri Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "PLX",
+      "name": "Protalix BioTherapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
       "ticker": "PLXS",
       "name": "PLEXUS CORP",
       "failed": "average return on equity 11.3% is not above 15%"
+    },
+    {
+      "ticker": "POWW",
+      "name": "Outdoor Holding Co",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2024"
     },
     {
       "ticker": "PPG",
@@ -1882,6 +4807,11 @@
       "ticker": "PREJF",
       "name": "PARTNERRE LTD",
       "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "PRFX",
+      "name": "PRF Technologies Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
     },
     {
       "ticker": "PRG",
@@ -1904,9 +4834,39 @@
       "failed": "average return on equity 12.9% is not above 15%"
     },
     {
+      "ticker": "PRKR",
+      "name": "PARKERVISION INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2021, 2022"
+    },
+    {
+      "ticker": "PROP",
+      "name": "Prairie Operating Co.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "PROV",
       "name": "PROVIDENT FINANCIAL HOLDINGS INC",
       "failed": "average return on equity 6.0% is not above 15%"
+    },
+    {
+      "ticker": "PRPH",
+      "name": "ProPhase Labs, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2024, 2025"
+    },
+    {
+      "ticker": "PRPO",
+      "name": "Precipio, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
+    },
+    {
+      "ticker": "PRSO",
+      "name": "Peraso Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2022"
+    },
+    {
+      "ticker": "PRTA",
+      "name": "PROTHENA CORP PUBLIC LTD CO",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2025"
     },
     {
       "ticker": "PSA",
@@ -1914,9 +4874,19 @@
       "failed": "long-term debt is 5.75x net income (max 4.0x)"
     },
     {
+      "ticker": "PSHG",
+      "name": "Performance Shipping Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019"
+    },
+    {
       "ticker": "PSMT",
       "name": "PRICESMART INC",
       "failed": "average return on equity 10.8% is not above 15%"
+    },
+    {
+      "ticker": "PSNL",
+      "name": "Personalis, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
     },
     {
       "ticker": "PSX",
@@ -1929,9 +4899,74 @@
       "failed": "lost money in 2 years (2016, 2019)"
     },
     {
+      "ticker": "PTGX",
+      "name": "Protagonist Therapeutics, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2025"
+    },
+    {
+      "ticker": "PTN",
+      "name": "PALATIN TECHNOLOGIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "PULM",
+      "name": "Pulmatrix, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022"
+    },
+    {
+      "ticker": "PURE",
+      "name": "PURE BIOSCIENCE, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2023"
+    },
+    {
+      "ticker": "PVCT",
+      "name": "PROVECTUS BIOPHARMACEUTICALS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "PVLA",
+      "name": "PALVELLA THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "PW",
+      "name": "Power REIT",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
+      "ticker": "PWCM",
+      "name": "POWERCOMPUTE, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2025"
+    },
+    {
+      "ticker": "PWDY",
+      "name": "POWERDYNE INTERNATIONAL, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019"
+    },
+    {
+      "ticker": "PXLW",
+      "name": "PIXELWORKS, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "PZG",
+      "name": "Paramount Gold Nevada Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "QCLS",
+      "name": "Q/C TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
+    },
+    {
       "ticker": "QCRH",
       "name": "QCR HOLDINGS INC",
       "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "QDMI",
+      "name": "QDM International Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021"
     },
     {
       "ticker": "QGEN",
@@ -1944,6 +4979,21 @@
       "failed": "average return on equity 13.4% is not above 15%"
     },
     {
+      "ticker": "QNST",
+      "name": "QUINSTREET, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "QPRC",
+      "name": "QUEST PATENT RESEARCH CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "QSEP",
+      "name": "QS Energy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
       "ticker": "QSP",
       "name": "Restaurant Brands International Limited Partnership",
       "failed": "long-term debt is 12.36x net income (max 4.0x)"
@@ -1952,6 +5002,46 @@
       "ticker": "QSR",
       "name": "Restaurant Brands International Inc.",
       "failed": "long-term debt is 12.36x net income (max 4.0x)"
+    },
+    {
+      "ticker": "QTTB",
+      "name": "Q32 Bio Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "QUBT",
+      "name": "Quantum Computing Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "QURE",
+      "name": "uniQure N.V.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "QURT",
+      "name": "Quarta-Rad, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "QUTX",
+      "name": "Quantum X Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "QXL",
+      "name": "QUANTUM X LABS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
+    },
+    {
+      "ticker": "RARE",
+      "name": "Ultragenyx Pharmaceutical Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "RBB",
+      "name": "RBB Bancorp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "RBC",
@@ -1964,9 +5054,44 @@
       "failed": "average return on equity 10.6% is not above 15%"
     },
     {
+      "ticker": "RBKB",
+      "name": "Rhinebeck Bancorp, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "RCAT",
+      "name": "Red Cat Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022"
+    },
+    {
+      "ticker": "RCEL",
+      "name": "AVITA Medical, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020"
+    },
+    {
+      "ticker": "RCL",
+      "name": "ROYAL CARIBBEAN CRUISES LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021"
+    },
+    {
+      "ticker": "RCMT",
+      "name": "RCM TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "RCUS",
+      "name": "Arcus Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2022, 2023"
+    },
+    {
       "ticker": "RDCT",
       "name": "VNUE, Inc.",
       "failed": "no net income reported since 2023"
+    },
+    {
+      "ticker": "RDGL",
+      "name": "VIVOS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "RDN",
@@ -1974,9 +5099,39 @@
       "failed": "average return on equity 14.4% is not above 15%"
     },
     {
+      "ticker": "RDVT",
+      "name": "Red Violet, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "REAL",
+      "name": "TheRealReal, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "REFR",
+      "name": "RESEARCH FRONTIERS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2020, 2022, 2023"
+    },
+    {
+      "ticker": "REI",
+      "name": "RING ENERGY, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "REKR",
+      "name": "Rekor Systems, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021, 2022"
+    },
+    {
       "ticker": "REPX",
       "name": "Riley Exploration Permian, Inc.",
       "failed": "lost money in 5 years (2016, 2017, 2019, 2020, 2021)"
+    },
+    {
+      "ticker": "RETO",
+      "name": "ReTo Eco-Solutions, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "REX",
@@ -1991,7 +5146,22 @@
     {
       "ticker": "RF",
       "name": "REGIONS FINANCIAL CORP",
-      "failed": "average return on equity 12.3% is not above 15%"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "RFL",
+      "name": "Rafael Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "RGBP",
+      "name": "Regen BioPharma Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "RGNX",
+      "name": "REGENXBIO Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2022, 2023, 2024"
     },
     {
       "ticker": "RHI",
@@ -1999,9 +5169,29 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "RIGL",
+      "name": "RIGEL PHARMACEUTICALS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
+      "ticker": "RIME",
+      "name": "Algorhythm Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "RIOT",
+      "name": "Riot Platforms, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
+    },
+    {
       "ticker": "RJF",
       "name": "RAYMOND JAMES FINANCIAL INC",
       "failed": "free cash flow negative in 4 years"
+    },
+    {
+      "ticker": "RKDA",
+      "name": "Arcadia Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023"
     },
     {
       "ticker": "RL",
@@ -2029,9 +5219,39 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "RMSL",
+      "name": "RemSleep Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "RMTG",
+      "name": "Regenerative Medical Technology Group Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "RNAC",
+      "name": "Cartesian Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2023, 2025"
+    },
+    {
+      "ticker": "RNGE",
+      "name": "RANGE IMPACT, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2025"
+    },
+    {
       "ticker": "RNST",
       "name": "RENASANT CORP",
       "failed": "average return on equity 6.8% is not above 15%"
+    },
+    {
+      "ticker": "ROYL",
+      "name": "Royale Energy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2021"
+    },
+    {
+      "ticker": "RPMT",
+      "name": "REGO PAYMENT ARCHITECTURES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2021, 2022, 2025"
     },
     {
       "ticker": "RRBI",
@@ -2054,9 +5274,19 @@
       "failed": "long-term debt is 6.41x net income (max 4.0x)"
     },
     {
+      "ticker": "RTB",
+      "name": "RTB Digital, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
       "ticker": "RUSHA",
       "name": "RUSH ENTERPRISES INC TX",
       "failed": "free cash flow negative in 3 years"
+    },
+    {
+      "ticker": "RVMD",
+      "name": "Revolution Medicines, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020, 2021, 2022, 2023"
     },
     {
       "ticker": "RYN",
@@ -2074,6 +5304,11 @@
       "failed": "long-term debt is 6.95x net income (max 4.0x)"
     },
     {
+      "ticker": "SATT",
+      "name": "SATIVUS TECH CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
       "ticker": "SBCF",
       "name": "SEACOAST BANKING CORP OF FLORIDA",
       "failed": "average return on equity 6.4% is not above 15%"
@@ -2082,6 +5317,11 @@
       "ticker": "SBFG",
       "name": "SB FINANCIAL GROUP, INC.",
       "failed": "average return on equity 10.4% is not above 15%"
+    },
+    {
+      "ticker": "SBFM",
+      "name": "Sunshine Biopharma Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
     },
     {
       "ticker": "SCI",
@@ -2094,6 +5334,26 @@
       "failed": "latest revenue $19,606,123 is below the minimum"
     },
     {
+      "ticker": "SCNX",
+      "name": "Scienture Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SCTH",
+      "name": "Securetech Innovations, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "SCWO",
+      "name": "374Water Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SCYX",
+      "name": "SCYNEXIS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2024"
+    },
+    {
       "ticker": "SCYYF",
       "name": "SCANDIUM INTERNATIONAL MINING CORP.",
       "failed": "no net income reported since 2023"
@@ -2101,12 +5361,57 @@
     {
       "ticker": "SD",
       "name": "SANDRIDGE ENERGY INC",
-      "failed": "lost money in 3 years (2018, 2019, 2020)"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "SDCH",
+      "name": "SideChannel, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022"
+    },
+    {
+      "ticker": "SDOT",
+      "name": "Sadot Group Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "SDRL",
+      "name": "SEADRILL Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
     },
     {
       "ticker": "SEB",
       "name": "SEABOARD CORP /DE/",
       "failed": "average return on equity 8.2% is not above 15%"
+    },
+    {
+      "ticker": "SEDG",
+      "name": "SOLAREDGE TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "SEED",
+      "name": "Origin Agritech LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
+      "ticker": "SEGG",
+      "name": "Sports Entertainment Gaming Global Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SEII",
+      "name": "SHARING ECONOMY INTERNATIONAL INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "SENS",
+      "name": "Senseonics Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "SER",
+      "name": "Serina Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025"
     },
     {
       "ticker": "SF",
@@ -2119,6 +5424,11 @@
       "failed": "average return on equity 7.4% is not above 15%"
     },
     {
+      "ticker": "SFCX",
+      "name": "SUPA Consolidated Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
       "ticker": "SFDL",
       "name": "SECURITY FEDERAL CORP",
       "failed": "average return on equity 7.1% is not above 15%"
@@ -2129,9 +5439,49 @@
       "failed": "no net income reported since 2023"
     },
     {
+      "ticker": "SFRX",
+      "name": "SEAFARER EXPLORATION CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "SFST",
+      "name": "SOUTHERN FIRST BANCSHARES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SGLY",
+      "name": "Singularity Future Technology Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "SGMOQ",
+      "name": "SANGAMO THERAPEUTICS, INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2025"
+    },
+    {
+      "ticker": "SGRX",
+      "name": "SANGRIX INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
       "ticker": "SGU",
       "name": "STAR GROUP, L.P.",
       "failed": "only 0 recent years with equity data (need 3)"
+    },
+    {
+      "ticker": "SHBI",
+      "name": "SHORE BANCSHARES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "SHEN",
+      "name": "SHENANDOAH TELECOMMUNICATIONS CO/VA/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "SHMP",
+      "name": "NaturalShrimp Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "SHOO",
@@ -2144,9 +5494,24 @@
       "failed": "lost money in 2 years (2018, 2020)"
     },
     {
+      "ticker": "SIGA",
+      "name": "SIGA TECHNOLOGIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
       "ticker": "SIGI",
       "name": "SELECTIVE INSURANCE GROUP INC",
       "failed": "average return on equity 10.9% is not above 15%"
+    },
+    {
+      "ticker": "SIGY",
+      "name": "Sigyn Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019"
+    },
+    {
+      "ticker": "SILO",
+      "name": "Silo Pharma, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "SIMO",
@@ -2154,9 +5519,29 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "SINT",
+      "name": "Sintx Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "SITE",
       "name": "SiteOne Landscape Supply, Inc.",
       "failed": "average return on equity 14.0% is not above 15%"
+    },
+    {
+      "ticker": "SKVI",
+      "name": "SKINVISIBLE, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SLAB",
+      "name": "SILICON LABORATORIES INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "SLAIY",
+      "name": "SOLAI Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2022"
     },
     {
       "ticker": "SLB",
@@ -2169,9 +5554,29 @@
       "failed": "average return on equity 12.0% is not above 15%"
     },
     {
+      "ticker": "SLDB",
+      "name": "Solid Biosciences Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022"
+    },
+    {
+      "ticker": "SLGL",
+      "name": "Sol-Gel Technologies Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2022, 2023"
+    },
+    {
       "ticker": "SLGN",
       "name": "SILGAN HOLDINGS INC",
       "failed": "long-term debt is 12.88x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SLNH",
+      "name": "Soluna Holdings, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
+    },
+    {
+      "ticker": "SLS",
+      "name": "SELLAS Life Sciences Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
     },
     {
       "ticker": "SM",
@@ -2194,9 +5599,44 @@
       "failed": "free cash flow negative in 4 years"
     },
     {
+      "ticker": "SMMT",
+      "name": "Summit Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "SMPL",
       "name": "Simply Good Foods Co",
       "failed": "average return on equity 6.6% is not above 15%"
+    },
+    {
+      "ticker": "SNAP",
+      "name": "Snap Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
+    },
+    {
+      "ticker": "SNBH",
+      "name": "SENTIENT BRANDS HOLDINGS INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
+    },
+    {
+      "ticker": "SNDX",
+      "name": "Syndax Pharmaceuticals Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2024"
+    },
+    {
+      "ticker": "SNES",
+      "name": "SenesTech, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SNFCA",
+      "name": "SECURITY NATIONAL FINANCIAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SNGX",
+      "name": "SOLIGENIX, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "SNPS",
@@ -2204,9 +5644,39 @@
       "failed": "long-term debt is 7.54x net income (max 4.0x)"
     },
     {
+      "ticker": "SNRG",
+      "name": "SusGlobal Energy Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SNTW",
+      "name": "Summit Networks Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "SNWV",
+      "name": "SANUWAVE Health, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021"
+    },
+    {
+      "ticker": "SOBR",
+      "name": "SOBR Safe, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "SON",
       "name": "SONOCO PRODUCTS CO",
       "failed": "average return on equity 14.5% is not above 15%"
+    },
+    {
+      "ticker": "SOWG",
+      "name": "Sow Good Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2021, 2022"
+    },
+    {
+      "ticker": "SPCE",
+      "name": "Virgin Galactic Holdings, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020"
     },
     {
       "ticker": "SPFI",
@@ -2217,6 +5687,16 @@
       "ticker": "SPG",
       "name": "SIMON PROPERTY GROUP INC.",
       "failed": "long-term debt is 5.3x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SPOWF",
+      "name": "Strata Power Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "SPRO",
+      "name": "Spero Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021"
     },
     {
       "ticker": "SPSC",
@@ -2234,9 +5714,49 @@
       "failed": "average return on equity 12.8% is not above 15%"
     },
     {
+      "ticker": "SRCO",
+      "name": "SPARTA COMMERCIAL SERVICES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SRG",
+      "name": "Seritage Growth Properties",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SRPT",
+      "name": "Sarepta Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "SRRE",
+      "name": "SUNRISE REAL ESTATE GROUP INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
+      "ticker": "SRRK",
+      "name": "Scholar Rock Holding Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "SRXH",
+      "name": "SRX Global Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2025"
+    },
+    {
       "ticker": "SSB",
       "name": "SouthState Bank Corp",
       "failed": "average return on equity 9.3% is not above 15%"
+    },
+    {
+      "ticker": "SSGC",
+      "name": "SafeSpace Global Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2024"
+    },
+    {
+      "ticker": "SSII",
+      "name": "SS Innovations International, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
     },
     {
       "ticker": "SSTK",
@@ -2254,9 +5774,19 @@
       "failed": "average return on equity 10.3% is not above 15%"
     },
     {
+      "ticker": "STCB",
+      "name": "Starco Brands, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2021"
+    },
+    {
       "ticker": "STE",
       "name": "STERIS plc",
       "failed": "average return on equity 6.4% is not above 15%"
+    },
+    {
+      "ticker": "STEX",
+      "name": "Streamex Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "STM",
@@ -2264,9 +5794,54 @@
       "failed": "long-term debt is 12.85x net income (max 4.0x)"
     },
     {
+      "ticker": "STME",
+      "name": "Stimcell Energetics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2022"
+    },
+    {
+      "ticker": "STOK",
+      "name": "Stoke Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
+      "ticker": "STQN",
+      "name": "STRATEGIC ACQUISITIONS INC /NV/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
+    },
+    {
       "ticker": "STRA",
       "name": "Strategic Education, Inc.",
       "failed": "average return on equity 5.0% is not above 15%"
+    },
+    {
+      "ticker": "STRO",
+      "name": "SUTRO BIOPHARMA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2024"
+    },
+    {
+      "ticker": "STRS",
+      "name": "STRATUS PROPERTIES INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022"
+    },
+    {
+      "ticker": "SUNE",
+      "name": "SUNation Energy, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "SUPA",
+      "name": "Superplanet, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2022"
+    },
+    {
+      "ticker": "SVMB",
+      "name": "Jingbo Technology, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "SVRA",
+      "name": "Savara Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020"
     },
     {
       "ticker": "SWBI",
@@ -2279,9 +5854,29 @@
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
     },
     {
+      "ticker": "SXTC",
+      "name": "China SXT Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2025"
+    },
+    {
+      "ticker": "SYBT",
+      "name": "Stock Yards Bancorp, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020"
+    },
+    {
+      "ticker": "SYBX",
+      "name": "SYNLOGIC, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "SYF",
       "name": "Synchrony Financial",
       "failed": "long-term debt is 4.27x net income (max 4.0x)"
+    },
+    {
+      "ticker": "SYRE",
+      "name": "Spyre Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2021, 2022, 2023"
     },
     {
       "ticker": "SYY",
@@ -2289,14 +5884,49 @@
       "failed": "long-term debt is 7.08x net income (max 4.0x)"
     },
     {
+      "ticker": "TAOP",
+      "name": "Taoping Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TARS",
+      "name": "Tarsus Pharmaceuticals, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023"
+    },
+    {
       "ticker": "TBBK",
       "name": "Bancorp, Inc.",
-      "failed": "free cash flow negative in 3 years"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021"
+    },
+    {
+      "ticker": "TC",
+      "name": "Token Cat Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "TCBK",
+      "name": "TRICO BANCSHARES /",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TCI",
+      "name": "TRANSCONTINENTAL REALTY INVESTORS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "TCRT",
+      "name": "Alaunos Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "TDC",
       "name": "TERADATA CORP /DE/",
       "failed": "lost money in 2 years (2017, 2019)"
+    },
+    {
+      "ticker": "TDOC",
+      "name": "Teladoc Health, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
     },
     {
       "ticker": "TDY",
@@ -2307,6 +5937,16 @@
       "ticker": "TECH",
       "name": "BIO-TECHNE Corp",
       "failed": "average return on equity 9.9% is not above 15%"
+    },
+    {
+      "ticker": "TELA",
+      "name": "TELA Bio, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
+    },
+    {
+      "ticker": "TGTX",
+      "name": "TG THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
     },
     {
       "ticker": "THC",
@@ -2324,9 +5964,44 @@
       "failed": "average return on equity 10.7% is not above 15%"
     },
     {
+      "ticker": "THMG",
+      "name": "THUNDER MOUNTAIN GOLD INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
+    },
+    {
       "ticker": "TILE",
       "name": "INTERFACE INC",
       "failed": "average return on equity 13.4% is not above 15%"
+    },
+    {
+      "ticker": "TIPT",
+      "name": "TIPTREE INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TKLS",
+      "name": "Trutankless, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TLPH",
+      "name": "TALPHERA, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2025"
+    },
+    {
+      "ticker": "TLRY",
+      "name": "Tilray Brands, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024"
+    },
+    {
+      "ticker": "TMGI",
+      "name": "Transglobal Management Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2024, 2025"
+    },
+    {
+      "ticker": "TMP",
+      "name": "TOMPKINS FINANCIAL CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
     },
     {
       "ticker": "TNET",
@@ -2334,14 +6009,54 @@
       "failed": "long-term debt is 5.77x net income (max 4.0x)"
     },
     {
+      "ticker": "TNXP",
+      "name": "Tonix Pharmaceuticals Holding Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TONX",
+      "name": "TON Strategy Co",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TOON",
+      "name": "Kartoon Studios, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2020, 2021"
+    },
+    {
+      "ticker": "TOUR",
+      "name": "Tuniu Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
       "ticker": "TPB",
       "name": "Turning Point Brands, Inc.",
       "failed": "long-term debt is 5.05x net income (max 4.0x)"
     },
     {
+      "ticker": "TPHS",
+      "name": "Trinity Place Holdings Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2020"
+    },
+    {
+      "ticker": "TPST",
+      "name": "Tempest Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
+    },
+    {
       "ticker": "TR",
       "name": "TOOTSIE ROLL INDUSTRIES INC",
       "failed": "average return on equity 10.0% is not above 15%"
+    },
+    {
+      "ticker": "TRAW",
+      "name": "Traws Pharma, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "TRFA",
+      "name": "TRAFALGAR INTERNATIONAL, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021"
     },
     {
       "ticker": "TRMB",
@@ -2364,14 +6079,29 @@
       "failed": "average return on equity 6.6% is not above 15%"
     },
     {
+      "ticker": "TROO",
+      "name": "Troops, Inc. /Cayman Islands/",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021"
+    },
+    {
       "ticker": "TRST",
       "name": "TRUSTCO BANK CORP N Y",
       "failed": "average return on equity 9.6% is not above 15%"
     },
     {
+      "ticker": "TRTN-PA",
+      "name": "Triton International Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "TRV",
       "name": "TRAVELERS COMPANIES, INC.",
       "failed": "average return on equity 15.0% is not above 15%"
+    },
+    {
+      "ticker": "TRXA",
+      "name": "T-REX Acquisition Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "TSBK",
@@ -2389,9 +6119,39 @@
       "failed": "average return on equity 10.2% is not above 15%"
     },
     {
+      "ticker": "TUSK",
+      "name": "MAMMOTH ENERGY SERVICES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "TVRD",
+      "name": "Tvardi Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2024"
+    },
+    {
+      "ticker": "TVTX",
+      "name": "Travere Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
       "ticker": "TW",
       "name": "Tradeweb Markets Inc.",
       "failed": "average return on equity 7.8% is not above 15%"
+    },
+    {
+      "ticker": "TWAV",
+      "name": "TaoWeave, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2025"
+    },
+    {
+      "ticker": "TWST",
+      "name": "Twist Bioscience Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
+    },
+    {
+      "ticker": "TXMD",
+      "name": "TherapeuticsMD, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2023"
     },
     {
       "ticker": "TXT",
@@ -2402,6 +6162,11 @@
       "ticker": "TYL",
       "name": "TYLER TECHNOLOGIES INC",
       "failed": "average return on equity 7.0% is not above 15%"
+    },
+    {
+      "ticker": "UAVS",
+      "name": "AgEagle Aerial Systems Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "UBCP",
@@ -2424,14 +6189,34 @@
       "failed": "average return on equity 9.3% is not above 15%"
     },
     {
+      "ticker": "UEC",
+      "name": "URANIUM ENERGY CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "UEEC",
+      "name": "United Health Products, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "UFPT",
       "name": "UFP TECHNOLOGIES INC",
       "failed": "average return on equity 15.0% is not above 15%"
     },
     {
+      "ticker": "UG",
+      "name": "UNITED GUARDIAN INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
       "ticker": "UMBF",
       "name": "UMB FINANCIAL CORP",
       "failed": "average return on equity 12.1% is not above 15%"
+    },
+    {
+      "ticker": "UMEW",
+      "name": "UMeWorld Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "UNF",
@@ -2444,6 +6229,11 @@
       "failed": "long-term debt is 6.0x net income (max 4.0x)"
     },
     {
+      "ticker": "UOKAF",
+      "name": "MDJM LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
       "ticker": "UPS",
       "name": "UNITED PARCEL SERVICE INC",
       "failed": "long-term debt is 4.23x net income (max 4.0x)"
@@ -2454,9 +6244,24 @@
       "failed": "average return on equity 14.6% is not above 15%"
     },
     {
+      "ticker": "URG",
+      "name": "UR-ENERGY INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2025"
+    },
+    {
+      "ticker": "URGN",
+      "name": "UroGen Pharma Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021"
+    },
+    {
       "ticker": "URI",
       "name": "UNITED RENTALS, INC.",
       "failed": "long-term debt is 5.73x net income (max 4.0x)"
+    },
+    {
+      "ticker": "USAQ",
+      "name": "QHSLab, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
     },
     {
       "ticker": "USB",
@@ -2464,9 +6269,19 @@
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
+      "ticker": "USBC",
+      "name": "USBC, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2022"
+    },
+    {
       "ticker": "USPH",
       "name": "U S PHYSICAL THERAPY INC /NV",
       "failed": "average return on equity 8.9% is not above 15%"
+    },
+    {
+      "ticker": "UUUU",
+      "name": "ENERGY FUELS INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
     },
     {
       "ticker": "UVSP",
@@ -2474,9 +6289,29 @@
       "failed": "average return on equity 9.7% is not above 15%"
     },
     {
+      "ticker": "VAI",
+      "name": "Valor Energy Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2025"
+    },
+    {
+      "ticker": "VAL",
+      "name": "Valaris Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
+    },
+    {
       "ticker": "VALU",
       "name": "VALUE LINE INC",
       "failed": "latest revenue $33,447,000 is below the minimum"
+    },
+    {
+      "ticker": "VANI",
+      "name": "Vivani Medical, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
+    },
+    {
+      "ticker": "VCNX",
+      "name": "VACCINEX, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
     },
     {
       "ticker": "VEEV",
@@ -2489,6 +6324,61 @@
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
+      "ticker": "VERI",
+      "name": "Veritone, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018"
+    },
+    {
+      "ticker": "VERU",
+      "name": "VERU INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024"
+    },
+    {
+      "ticker": "VGTK",
+      "name": "Viking Global Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2021, 2024"
+    },
+    {
+      "ticker": "VHC",
+      "name": "VirnetX Holding Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "VIR",
+      "name": "Vir Biotechnology, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "VISK",
+      "name": "Viskase Holdings, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2022, 2024"
+    },
+    {
+      "ticker": "VISL",
+      "name": "Vislink Technologies, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
+    },
+    {
+      "ticker": "VISM",
+      "name": "VISIUM TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "VIVC",
+      "name": "VIVIC CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2025"
+    },
+    {
+      "ticker": "VIVS",
+      "name": "VivoSim Labs, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "VJET",
+      "name": "Flyte Aviation, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "VLGEA",
       "name": "VILLAGE SUPER MARKET INC",
       "failed": "average return on equity 9.1% is not above 15%"
@@ -2499,9 +6389,39 @@
       "failed": "average return on equity 7.7% is not above 15%"
     },
     {
+      "ticker": "VNCE",
+      "name": "VINCE HOLDING CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "VNJA",
+      "name": "VANJIA CORP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2020"
+    },
+    {
+      "ticker": "VNRX",
+      "name": "VOLITIONRX LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "VOYA",
       "name": "Voya Financial, Inc.",
       "failed": "lost money in 4 years (2016, 2017, 2019, 2020)"
+    },
+    {
+      "ticker": "VRCA",
+      "name": "Verrica Pharmaceuticals Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "VRDN",
+      "name": "Viridian Therapeutics, Inc.\\DE",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "VRDR",
+      "name": "VERDE RESOURCES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "VRSK",
@@ -2519,14 +6439,84 @@
       "failed": "lost money in 2 years (2016, 2024)"
     },
     {
+      "ticker": "VSTM",
+      "name": "Verastem, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2024, 2025"
+    },
+    {
+      "ticker": "VTGN",
+      "name": "Vistagen Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "VTSI",
+      "name": "VirTra, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
+      "ticker": "VTVT",
+      "name": "vTv Therapeutics Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2021, 2022, 2024"
+    },
+    {
+      "ticker": "VUZI",
+      "name": "Vuzix Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "VVV",
       "name": "VALVOLINE INC",
       "failed": "long-term debt is 7.74x net income (max 4.0x)"
     },
     {
+      "ticker": "VXRT",
+      "name": "Vaxart, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "VYGR",
+      "name": "Voyager Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2025"
+    },
+    {
+      "ticker": "VYND",
+      "name": "Vynleads, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
+    },
+    {
+      "ticker": "VYST",
+      "name": "Vystar Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WAFD",
+      "name": "WAFD INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WAL",
+      "name": "WESTERN ALLIANCE BANCORPORATION",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WAST",
+      "name": "WASTE ENERGY CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2025"
+    },
+    {
+      "ticker": "WATT",
+      "name": "Energous Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024"
+    },
+    {
       "ticker": "WBHC",
       "name": "WILSON BANK HOLDING CO",
       "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "WEWA",
+      "name": "WEWARDS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
     },
     {
       "ticker": "WEX",
@@ -2549,6 +6539,21 @@
       "failed": "long-term debt is 13.03x net income (max 4.0x)"
     },
     {
+      "ticker": "WHWK",
+      "name": "Whitehawk Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WKHS",
+      "name": "Workhorse Group Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WKSP",
+      "name": "Worksport Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021, 2022"
+    },
+    {
       "ticker": "WLKP",
       "name": "Westlake Chemical Partners LP",
       "failed": "only 0 recent years with equity data (need 3)"
@@ -2569,9 +6574,39 @@
       "failed": "average return on equity 8.1% is not above 15%"
     },
     {
+      "ticker": "WNEB",
+      "name": "Western New England Bancorp, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020"
+    },
+    {
+      "ticker": "WNHK",
+      "name": "Winning Catering Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024, 2025"
+    },
+    {
+      "ticker": "WNW",
+      "name": "Meiwu Technology Co Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
+    },
+    {
+      "ticker": "WOLF",
+      "name": "WOLFSPEED, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
       "ticker": "WOR",
       "name": "WORTHINGTON ENTERPRISES, INC.",
       "failed": "earnings are not growing (latest 3-year average not above earliest)"
+    },
+    {
+      "ticker": "WORX",
+      "name": "SCWorx Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019"
+    },
+    {
+      "ticker": "WRAP",
+      "name": "WRAP TECHNOLOGIES, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022, 2023, 2025"
     },
     {
       "ticker": "WSBC",
@@ -2582,6 +6617,11 @@
       "ticker": "WSFS",
       "name": "WSFS FINANCIAL CORP",
       "failed": "average return on equity 11.1% is not above 15%"
+    },
+    {
+      "ticker": "WSTRF",
+      "name": "Western Uranium & Vanadium Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025"
     },
     {
       "ticker": "WT",
@@ -2596,7 +6636,12 @@
     {
       "ticker": "WTFC",
       "name": "WINTRUST FINANCIAL CORP",
-      "failed": "average return on equity 11.0% is not above 15%"
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WTM",
+      "name": "WHITE MOUNTAINS INSURANCE GROUP LTD",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016"
     },
     {
       "ticker": "WU",
@@ -2604,9 +6649,99 @@
       "failed": "long-term debt is 5.77x net income (max 4.0x)"
     },
     {
+      "ticker": "WULF",
+      "name": "TERAWULF INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2025"
+    },
+    {
+      "ticker": "WVE",
+      "name": "Wave Life Sciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2025"
+    },
+    {
       "ticker": "WWD",
       "name": "Woodward, Inc.",
       "failed": "average return on equity 12.6% is not above 15%"
+    },
+    {
+      "ticker": "WYGC",
+      "name": "Wenyuan Group Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "WYTC",
+      "name": "WYTEC INTERNATIONAL INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024"
+    },
+    {
+      "ticker": "XAEIU",
+      "name": "AEI INCOME & GROWTH FUND XXII LTD PARTNERSHIP",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
+      "ticker": "XAIR",
+      "name": "Beyond Air, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
+    },
+    {
+      "ticker": "XBIO",
+      "name": "Xenetic Biosciences, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2019, 2020, 2021, 2022"
+    },
+    {
+      "ticker": "XBIT",
+      "name": "XBiotech Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "XCUR",
+      "name": "EXICURE, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2024"
+    },
+    {
+      "ticker": "XELB",
+      "name": "XCel Brands, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
+    },
+    {
+      "ticker": "XENE",
+      "name": "Xenon Pharmaceuticals Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2021, 2022, 2025"
+    },
+    {
+      "ticker": "XERI",
+      "name": "XERIANT, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
+      "ticker": "XESP",
+      "name": "Electronic Servitor Publication Network, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023, 2024"
+    },
+    {
+      "ticker": "XFOR",
+      "name": "X4 Pharmaceuticals, Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2024, 2025"
+    },
+    {
+      "ticker": "XMAX",
+      "name": "XMax Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020"
+    },
+    {
+      "ticker": "XNCR",
+      "name": "Xencor Inc",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2024"
+    },
+    {
+      "ticker": "XNET",
+      "name": "Xunlei Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
+    },
+    {
+      "ticker": "XPL",
+      "name": "SOLITARIO RESOURCES CORP.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019"
     },
     {
       "ticker": "XPO",
@@ -2614,9 +6749,54 @@
       "failed": "long-term debt is 10.29x net income (max 4.0x)"
     },
     {
+      "ticker": "XRX",
+      "name": "Xerox Holdings Corp",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018"
+    },
+    {
+      "ticker": "XTIA",
+      "name": "XTI Aerospace, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "XTKGF",
+      "name": "X3 Holdings Co., Ltd.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "XWEL",
+      "name": "XWELL, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020"
+    },
+    {
+      "ticker": "XXII",
+      "name": "22nd Century Group, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2023"
+    },
+    {
       "ticker": "XYL",
       "name": "Xylem Inc.",
       "failed": "average return on equity 9.2% is not above 15%"
+    },
+    {
+      "ticker": "YARW",
+      "name": "Yarrow Bioscience, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
+      "ticker": "YBGJ",
+      "name": "Yubo International Biotech Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024, 2025"
+    },
+    {
+      "ticker": "YCBD",
+      "name": "cbdMD, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
+      "ticker": "YDKG",
+      "name": "Yueda Digital Holding",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2022, 2024"
     },
     {
       "ticker": "YUMC",
@@ -2624,9 +6804,19 @@
       "failed": "average return on equity 13.4% is not above 15%"
     },
     {
+      "ticker": "YYAI",
+      "name": "AIRWA INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2021, 2022, 2023"
+    },
+    {
       "ticker": "ZBRA",
       "name": "ZEBRA TECHNOLOGIES CORP",
       "failed": "long-term debt is 5.63x net income (max 4.0x)"
+    },
+    {
+      "ticker": "ZEOX",
+      "name": "Zeo ScientifiX, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021"
     },
     {
       "ticker": "ZION",
@@ -2634,14 +6824,39 @@
       "failed": "average return on equity 14.2% is not above 15%"
     },
     {
+      "ticker": "ZIVO",
+      "name": "Zivo Bioscience, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2023, 2024"
+    },
+    {
+      "ticker": "ZLAB",
+      "name": "Zai Lab Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020, 2021, 2022"
+    },
+    {
       "ticker": "ZM",
       "name": "Zoom Communications, Inc.",
       "failed": "average return on equity 12.8% is not above 15%"
     },
     {
+      "ticker": "ZNB",
+      "name": "Zeta Network Group",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024, 2025"
+    },
+    {
+      "ticker": "ZOMDF",
+      "name": "Zomedica Corp.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2025"
+    },
+    {
       "ticker": "ZTO",
       "name": "ZTO Express (Cayman) Inc.",
       "failed": "average return on equity 13.0% is not above 15%"
+    },
+    {
+      "ticker": "ZVRA",
+      "name": "ZEVRA THERAPEUTICS, INC.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2024"
     }
   ]
 }
