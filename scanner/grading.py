@@ -62,6 +62,17 @@ def grade_company(history: dict, years: list[int], q: dict) -> Grade:
         failures.append(f"no net income reported since {max(ni)}")
         return Grade(False, failures, m)
 
+    # 1b. Data sanity: net income far larger than revenue means a reporting/scale error
+    #     in SEC's data (for example a figure filed in thousands as if in dollars).
+    rev_all = series(history, "revenue", years)
+    limit = q.get("max_net_income_to_revenue")
+    if limit:
+        bad = [y for y in ni if rev_all.get(y, 0) > 0 and abs(ni[y]) > limit * rev_all[y]]
+        if bad:
+            failures.append(f"data looks wrong: net income is more than {limit:g}x revenue in "
+                            f"{', '.join(map(str, bad))}")
+            return Grade(False, failures, m)
+
     # 2. Consistent profits.
     loss_years = [y for y, v in ni.items() if v <= 0]
     m["loss_years"] = len(loss_years)
@@ -77,7 +88,9 @@ def grade_company(history: dict, years: list[int], q: dict) -> Grade:
             if eq[y] <= 0:
                 negative_equity = True
                 continue
-            roes.append(ni[y] / eq[y])
+            # A sliver of equity (after big buybacks) makes ROE explode; cap each year
+            # so one odd year can't carry the 5-year average.
+            roes.append(min(ni[y] / eq[y], q.get("max_roe_per_year", float("inf"))))
     if negative_equity and not q["allow_negative_equity"]:
         failures.append("shareholders' equity is zero or negative (return on equity can't be judged)")
     needed = max(1, q["roe_years"] - 2)

@@ -24,7 +24,8 @@ def load_sample(name):
 class FakeSecClient:
     """Answers like data.sec.gov, from tests/sample_data. Unknown frames -> 404."""
 
-    def __init__(self, fail_tags=()):
+    def __init__(self, fail_tags=(), submissions=None):
+        self.submissions = submissions or {}
         self.frames = load_sample("sec_frames.json")
         self.tickers = load_sample("company_tickers.json")
         self.fail_tags = set(fail_tags)
@@ -34,6 +35,11 @@ class FakeSecClient:
         self.calls.append(url)
         if url.endswith("company_tickers.json"):
             return self.tickers
+        if "/submissions/" in url:
+            cik = int(url.rsplit("CIK", 1)[1].removesuffix(".json"))
+            if cik in self.submissions:
+                return self.submissions[cik]
+            raise HttpError("not found: HTTP 404", 404)
         parts = url.split("/")
         tag, period = parts[-3], parts[-1].removesuffix(".json")
         if tag in self.fail_tags:

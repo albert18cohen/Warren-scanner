@@ -83,10 +83,26 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             shares_source = "SEC cover page (dei)"
         fcf = {int(y): val for y, val in g.metrics["fcf_by_year"].items()}
         ni = {int(y): val for y, val in g.metrics["net_income_by_year"].items()}
+        prof = sec.company_profile(sec_client, cik, problems) or {}
         val = valuation.value_company(fcf, ni, shares, v, q["growth_compare_years"])
-        if val is None:
-            problems.add(f"{ticker}: passed grading but has no valuation "
-                         f"({'no share count' if not shares else 'owner earnings not positive'})")
+        note = None
+        if prof.get("financial") and not v["value_financials_with_fcf"]:
+            note = (f"Financial company ({prof.get('sic_description') or 'SIC ' + str(prof.get('sic'))}): "
+                    "free cash flow doesn't measure its earnings, so Warren values it")
+        elif prof.get("foreign_filer") and not v["value_foreign_filers"]:
+            note = ("Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match "
+                    "the US price, so Warren values it")
+        elif val is not None and high and shares and g.metrics["latest_net_income"] > 0:
+            pe_at_high = high * shares / g.metrics["latest_net_income"]
+            if pe_at_high < v["min_believable_pe"]:
+                note = (f"Numbers don't add up (P/E at the 52-week high would be {pe_at_high:.1f}). "
+                        "Usually a wrong share count or a one-time gain, so no buy-below price; "
+                        "Warren checks it")
+        if note:
+            val = None
+        elif val is None:
+            note = "no share count" if not shares else "owner earnings not positive"
+            problems.add(f"{ticker}: passed grading but has no valuation ({note})")
         m = g.metrics
         stocks.append({
             "ticker": ticker,
@@ -96,6 +112,11 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             "intrinsic_value": val.intrinsic_value_per_share if val else None,
             "buy_below": val.buy_below if val else None,
             "week52_high": high,
+            "valuation_note": note,
+            "sic": prof.get("sic"),
+            "sic_description": prof.get("sic_description"),
+            "financial": prof.get("financial", False),
+            "foreign_filer": prof.get("foreign_filer", False),
             "moat": moat.moat_score(history.companies[cik], years, q["treat_missing_capex_as_zero"]),
             "shares_outstanding": round(shares) if shares else None,
             "shares_source": shares_source if shares else None,

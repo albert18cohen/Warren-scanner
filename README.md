@@ -120,6 +120,14 @@ fails, the run logs it and carries on with the rest.
   (IFRS, for example many ADRs) aren't in the SEC's US-GAAP data, so they aren't graded.
 - **Negative equity.** Companies with negative shareholders' equity (often from big
   buybacks) fail the return-on-equity test, because the ratio means nothing then.
+- **No buy-below price for some companies (for now).** Banks, insurers, brokers and REITs
+  (free cash flow doesn't measure what they earn), foreign 20-F/40-F filers such as ADRs
+  (share counts and currency may not match the US price), and companies whose numbers
+  don't add up (a price-to-earnings ratio below 3 at the 52-week high) stay on the list
+  and still get drop alerts, but Warren values them instead of the formula.
+- **Bad SEC data is skipped.** A company whose net income is more than twice its revenue
+  in any year has a units error in SEC's data and isn't graded. Each year's return on
+  equity counts as at most 100% in the average.
 - **Intrinsic value is a rough, mechanical estimate.** It ignores cash and debt on the
   balance sheet and knows nothing about the business's moat. That's Warren's job.
 - **Timing.** GitHub's schedules use UTC and can start 5 to 30 minutes late, and

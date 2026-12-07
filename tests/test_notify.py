@@ -154,7 +154,10 @@ def test_weekly_digest(tmp_path, settings, sent):
                     datetime(2026, 12, 7, 4, 0, tzinfo=timezone.utc), Problems())
     md = (tmp_path / "DIGEST.md").read_text()
     assert "1 companies passed" in md and "first list" in md
-    assert len(sent) == 1 and sent[0][0].startswith("Warren weekly digest")
+    assert len(sent) == 1 and sent[0][0].startswith("Warren weekly digest")   # Sunday 11 PM
+    jobs.run_weekly(settings, tmp_path / "data", tmp_path, FakeSecClient(), FakeFinnhub(),
+                    datetime(2026, 12, 8, 15, 0, tzinfo=timezone.utc), Problems())   # by hand, Tuesday
+    assert len(sent) == 1      # DIGEST.md refreshed, no extra email
     # After a nightly run there are prices, and the next digest compares lists.
     jobs.run_nightly(settings, tmp_path / "data", tmp_path, FakeMassive(),
                      datetime(2026, 12, 5, 6, 0, tzinfo=timezone.utc), Problems())

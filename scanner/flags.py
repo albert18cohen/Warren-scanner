@@ -40,6 +40,7 @@ def _base(stock: dict, price: float) -> dict:
         # Negative = price is below the buy-below price by this much.
         "vs_buy_below": round(price / bb - 1, 4) if bb else None,
         "cik": stock.get("cik"),
+        "valuation_note": stock.get("valuation_note"),
         "quality": _quality(stock),
     }
 

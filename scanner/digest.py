@@ -89,6 +89,8 @@ def write_and_send(root: Path, data_dir: Path, quality: dict, previous: dict, no
                    settings: dict) -> bool | None:
     md, title, body = build(data_dir, quality, previous, now, settings)
     (root / "DIGEST.md").write_text(md, encoding="utf-8")
-    if not settings["alerts"]["weekly_digest"]:
+    # Only the Sunday-night run emails it; a weekly run started by hand on another day
+    # just refreshes DIGEST.md.
+    if not settings["alerts"]["weekly_digest"] or now.astimezone(NY).weekday() != 6:
         return None
     return notify._send(title, body, settings)

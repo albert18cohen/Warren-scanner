@@ -145,3 +145,44 @@ def fetch_shares_fallback(client: Client, year: int, problems: Problems) -> dict
         for cik, val in values.items():
             shares.setdefault(cik, val)   # newest quarter wins
     return shares
+
+
+SUBMISSIONS_URL = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
+
+# SIC codes (SEC industry codes) for businesses whose free cash flow doesn't measure
+# what they earn: banks and lenders, brokers, insurers, and REITs.
+FINANCIAL_SIC = [(6000, 6411), (6798, 6798)]
+FOREIGN_FORMS = {"20-F", "40-F", "20-F/A", "40-F/A", "6-K"}
+
+
+def is_financial(sic: int | None) -> bool:
+    return bool(sic) and any(lo <= sic <= hi for lo, hi in FINANCIAL_SIC)
+
+
+def parse_submissions(payload: dict) -> dict:
+    recent = (payload.get("filings") or {}).get("recent") or {}
+    forms = recent.get("form") or []
+    dates = recent.get("filingDate") or []
+    try:
+        sic = int(payload.get("sic") or 0) or None
+    except (TypeError, ValueError):
+        sic = None
+    annual = [f for f in forms if f in ("10-K", "20-F", "40-F")]
+    return {
+        "sic": sic,
+        "sic_description": payload.get("sicDescription") or "",
+        "financial": is_financial(sic),
+        # Files annual reports as a foreign company (20-F/40-F), usually an ADR whose
+        # share count and currency may not match the US-listed price.
+        "foreign_filer": bool(annual) and annual[0] in ("20-F", "40-F"),
+        "latest_filings": [{"form": f, "date": d} for f, d in list(zip(forms, dates))[:5]],
+    }
+
+
+def company_profile(client: Client, cik: int, problems: Problems) -> dict | None:
+    try:
+        return parse_submissions(client.get_json(SUBMISSIONS_URL.format(cik=cik)))
+    except HttpError as exc:
+        if exc.status != 404:
+            problems.add(f"SEC company profile for CIK {cik}: {exc}")
+        return None

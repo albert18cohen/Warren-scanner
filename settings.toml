@@ -42,6 +42,14 @@ treat_missing_capex_as_zero = true
 # return-on-equity test (the ratio means nothing when equity is negative).
 allow_negative_equity = false
 
+# Each year's return on equity counts as at most this much in the average
+# (1.0 = 100%). Stops a sliver of equity after big buybacks from faking a high average.
+max_roe_per_year = 1.0
+
+# Data check: if net income is more than this many times revenue in any year,
+# SEC's figures are wrong for that company (usually a units error), so it's skipped.
+max_net_income_to_revenue = 2.0
+
 # Skip tiny companies: latest yearly revenue must be at least this many dollars.
 min_latest_revenue = 100000000
 
@@ -61,6 +69,17 @@ terminal_growth_rate = 0.03
 discount_rate = 0.10
 # Margin of safety: buy-below price = intrinsic value x (1 - this).
 margin_of_safety = 0.30
+
+# Banks, insurers, brokers and REITs (by SEC industry code): free cash flow doesn't
+# measure what they earn, so the scanner gives them no buy-below price yet and Warren
+# values them. They stay on the list and still get drop alerts.
+value_financials_with_fcf = false
+# Foreign companies that file 20-F/40-F reports (usually ADRs): their share counts and
+# currency often don't match the US price, so no buy-below price; Warren values them.
+value_foreign_filers = false
+# Sanity check: if the price-to-earnings ratio at the 52-week high comes out below
+# this, the share count or a figure is almost certainly wrong, so no buy-below price.
+min_believable_pe = 3.0
 
 [nightly]
 # Flag a quality stock that fell at least this much in one day...

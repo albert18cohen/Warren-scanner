@@ -146,6 +146,8 @@ def _block(f: dict) -> list[str]:
              f"{REASON_SENTENCE.get(f['reason'], REASON_TEXT.get(f['reason'], ''))} "
              f"Detail: {f.get('detail', '')}.",
              ]
+    if not bb and f.get("valuation_note"):
+        lines.append(f"No buy-below price: {f['valuation_note']}.")
     q = _quality_line(f.get("quality"))
     if q:
         lines.append(q)
