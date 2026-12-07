@@ -83,7 +83,7 @@ grace_minutes_after_close = 20
 
 [alerts]
 # Open a GitHub Issue (which emails you) for each NEW flag.
-open_github_issues = true
+open_github_issues = false
 # The same ticker + reason opens at most one issue per day (New York date).
 # Mention the repository owner in each issue so GitHub is sure to notify you.
 mention_owner = true
