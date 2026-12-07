@@ -32,6 +32,8 @@ CONCEPTS: dict[str, tuple[list[str], str]] = {
                 "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"], "instant"),
     "long_term_debt": (["LongTermDebt", "LongTermDebtNoncurrent",
                         "LongTermDebtAndCapitalLeaseObligations"], "instant"),
+    # For banks and insurers: how much of the balance sheet is owners' money.
+    "assets": (["Assets"], "instant"),
     # Only for the moat score (gross-margin stability). Optional.
     "gross_profit": (["GrossProfit"], "duration"),
     "cost_of_revenue": (["CostOfRevenue", "CostOfGoodsAndServicesSold"], "duration"),
@@ -159,6 +161,18 @@ def is_financial(sic: int | None) -> bool:
     return bool(sic) and any(lo <= sic <= hi for lo, hi in FINANCIAL_SIC)
 
 
+def financial_kind(sic: int | None) -> str | None:
+    if not is_financial(sic):
+        return None
+    if sic == 6798:
+        return "reit"
+    if 6300 <= sic <= 6411:
+        return "insurer"
+    if 6200 <= sic <= 6299:
+        return "broker"
+    return "bank"
+
+
 def parse_submissions(payload: dict) -> dict:
     recent = (payload.get("filings") or {}).get("recent") or {}
     forms = recent.get("form") or []
@@ -172,6 +186,7 @@ def parse_submissions(payload: dict) -> dict:
         "sic": sic,
         "sic_description": payload.get("sicDescription") or "",
         "financial": is_financial(sic),
+        "financial_kind": financial_kind(sic),
         # Files annual reports as a foreign company (20-F/40-F), usually an ADR whose
         # share count and currency may not match the US-listed price.
         "foreign_filer": bool(annual) and annual[0] in ("20-F", "40-F"),

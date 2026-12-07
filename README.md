@@ -1,5 +1,8 @@
 # Warren scanner
 
+> **Guiding line: this is a Warren Buffett computer.** Every rule asks Buffett's
+> questions: is this a wonderful business, and is it on sale?
+
 A free stock screen that checks the whole US market for Buffett-style businesses
 and flags them when they get cheap or drop sharply. It runs by itself on GitHub,
 costs $0, and writes its findings to **ALERTS.md**, which the Warren analyst reads.
@@ -30,6 +33,16 @@ from Finnhub and estimates a conservative **intrinsic value per share**:
 3. After that, 3% a year forever.
 4. Discount everything back at 10% a year.
 5. **Buy-below price** = intrinsic value x 0.70 (a 30% margin of safety).
+
+**Banks, insurers and brokers** (by SEC industry code) get Buffett's rules for
+financial companies instead, because deposits and insurance float make their cash flow
+and "debt" look bad when they aren't. They must have: an average return on equity of at
+least 12% over 5 years, with at least 8% in 8 of every 10 years; book value growing at
+least 3% a year; owners' equity at least 8% of assets for a bank, 15% for an insurer and
+5% for a broker; profits in at least 9 of 10 years; and growing earnings. Their
+intrinsic value uses the same steps, but with average net income as owner earnings and
+growth capped at 6%. Their moat footprint uses lower return-on-equity bars and leaves
+out free cash flow. REITs still go to Warren to value.
 
 It also reads each company's latest quarterly report (10-Q or 10-K) to show how this
 year to date compares with a year earlier, with a warning if net income fell 25% or
@@ -141,11 +154,12 @@ fails, the run logs it and carries on with the rest.
   (IFRS, for example many ADRs) aren't in the SEC's US-GAAP data, so they aren't graded.
 - **Negative equity.** Companies with negative shareholders' equity (often from big
   buybacks) fail the return-on-equity test, because the ratio means nothing then.
-- **No buy-below price for some companies (for now).** Banks, insurers, brokers and REITs
-  (free cash flow doesn't measure what they earn), foreign 20-F/40-F filers such as ADRs
-  (share counts and currency may not match the US price), and companies whose numbers
-  don't add up (a price-to-earnings ratio below 3 at the 52-week high) stay on the list
-  and still get drop alerts, but Warren values them instead of the formula.
+- **No buy-below price for some companies.** REITs, foreign 20-F/40-F filers such as
+  ADRs (share counts and currency may not match the US price), and companies whose
+  numbers don't add up (a price-to-earnings ratio below 3 at the 52-week high) stay on
+  the list and still get drop alerts, but Warren values them instead of the formula.
+- **Bank and insurer book value is total, not per share.** Buybacks shrink total equity,
+  so the book-value bar is kept low (3% a year). Warren checks book value per share.
 - **Bad SEC data is skipped.** A company whose net income is more than twice its revenue
   in any year has a units error in SEC's data and isn't graded. Each year's return on
   equity counts as at most 100% in the average.

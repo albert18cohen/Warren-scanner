@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import alerts, digest, flags, grading, moat, valuation
+from . import alerts, digest, financials, flags, grading, moat, valuation
 from .finnhub import symbol_for
 from .http import HttpError
 from .log import Problems, get_logger
@@ -15,6 +15,10 @@ from .massive import NotAvailableYet
 from .storage import read_json, write_json
 
 log = get_logger()
+
+# Ordinary tests a bank or insurer may fail without that meaning anything: cash flow and
+# debt work differently for them, and their return-on-equity bar is set separately.
+FINANCIAL_EXCUSED = {"fcf", "fcf_data", "debt", "roe"}
 
 
 class JobFailed(Exception):
@@ -56,7 +60,8 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
     for y in thin:
         problems.add(f"SEC returned net income for only {ni_counts[y]} companies for {y}")
 
-    passed, near_misses, graded = [], [], 0
+    fin = settings.get("financials", {})
+    passed, near_misses, graded, fin_candidates = [], [], 0, []
     for cik, company in history.companies.items():
         if cik not in tickers:
             continue          # no longer trades under a ticker SEC knows
@@ -65,10 +70,36 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             graded += 1
         if g.passed:
             passed.append((cik, g))
-        elif len(g.failures) == 1 and g.metrics.get("years_of_data", 0) >= q["min_years_of_data"]:
-            near_misses.append({"ticker": tickers[cik]["ticker"], "name": tickers[cik]["name"],
-                                "failed": g.failures[0]})
+        else:
+            # Banks and insurers fail the cash-flow and debt tests by nature; if those are
+            # the ONLY failures, check whether it's a financial company and grade it on
+            # its own rules below.
+            if fin.get("enabled") and g.codes and set(g.codes) <= FINANCIAL_EXCUSED:
+                fin_candidates.append((cik, g))
+            if len(g.failures) == 1 and g.metrics.get("years_of_data", 0) >= q["min_years_of_data"]:
+                near_misses.append({"ticker": tickers[cik]["ticker"], "name": tickers[cik]["name"],
+                                    "failed": g.failures[0]})
     log.info("Graded %d companies with enough history; %d passed", graded, len(passed))
+
+    # Company profiles (SEC industry code etc.) for everything that passed, and for the
+    # possible banks/insurers. Banks, insurers and brokers are then graded on their own
+    # rules, whichever way the ordinary tests went.
+    profiles: dict[int, dict] = {}
+    final, fin_passed = [], 0
+    for cik, g in passed + fin_candidates:
+        prof = sec.company_profile(sec_client, cik, problems) or {}
+        profiles[cik] = prof
+        kind = prof.get("financial_kind")
+        if fin.get("enabled") and kind and kind != "reit":
+            fg = financials.grade_financial(history.companies[cik], years, kind, q, fin)
+            if fg.passed:
+                final.append((cik, fg))
+                fin_passed += 1
+        elif g.passed:
+            final.append((cik, g))
+    passed = final
+    log.info("%d banks/insurers/brokers passed their own rules; %d on the list in all",
+             fin_passed, len(passed))
 
     shares_fallback = None
     stocks = []
@@ -91,7 +122,7 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             shares_source = "SEC cover page (dei)"
         fcf = {int(y): val for y, val in g.metrics["fcf_by_year"].items()}
         ni = {int(y): val for y, val in g.metrics["net_income_by_year"].items()}
-        prof = sec.company_profile(sec_client, cik, problems) or {}
+        prof = profiles.get(cik) or {}
         latest_report = None
         if settings["quarterly"]["read_in_weekly"]:
             from . import quarterly
@@ -107,9 +138,13 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             except HttpError as exc:
                 if exc.status != 404:
                     problems.add(f"SEC company facts for {ticker}: {exc}")
-        val = valuation.value_company(fcf, ni, shares, v, q["growth_compare_years"])
+        rules = g.metrics.get("rules", "ordinary")
+        if rules != "ordinary":
+            val = financials.value_financial(ni, shares, v, fin, q["growth_compare_years"])
+        else:
+            val = valuation.value_company(fcf, ni, shares, v, q["growth_compare_years"])
         note = None
-        if prof.get("financial") and not v["value_financials_with_fcf"]:
+        if rules == "ordinary" and prof.get("financial") and not v["value_financials_with_fcf"]:
             note = (f"Financial company ({prof.get('sic_description') or 'SIC ' + str(prof.get('sic'))}): "
                     "free cash flow doesn't measure its earnings, so Warren values it")
         elif prof.get("foreign_filer") and not v["value_foreign_filers"]:
@@ -140,8 +175,10 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             "sic": prof.get("sic"),
             "sic_description": prof.get("sic_description"),
             "financial": prof.get("financial", False),
+            "financial_kind": prof.get("financial_kind"),
             "foreign_filer": prof.get("foreign_filer", False),
-            "moat": moat.moat_score(history.companies[cik], years, q["treat_missing_capex_as_zero"]),
+            "moat": moat.moat_score(history.companies[cik], years, q["treat_missing_capex_as_zero"],
+                                 financial=rules != "ordinary"),
             "shares_outstanding": round(shares) if shares else None,
             "shares_source": shares_source if shares else None,
             "metrics": {
@@ -158,6 +195,10 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
                 "owner_earnings": round(val.owner_earnings) if val else None,
                 "historical_growth": val.historical_growth if val else None,
                 "growth_used": val.growth_used if val else None,
+                "rules": rules,
+                "book_value_growth": m.get("book_value_growth"),
+                "equity_to_assets": m.get("equity_to_assets"),
+                "good_roe_years": m.get("good_roe_years"),
             },
             "net_income_by_year": m["net_income_by_year"],
             "fcf_by_year": m["fcf_by_year"],

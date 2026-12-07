@@ -53,7 +53,8 @@ def _quality(stock: dict) -> dict:
     """The few quality numbers an email shows in one line."""
     m = stock.get("metrics") or {}
     out = {k: m.get(k) for k in ("years_of_data", "loss_years", "avg_roe_5y", "negative_fcf_years",
-                                 "debt_to_earnings", "growth_used")}
+                                 "debt_to_earnings", "growth_used", "rules", "book_value_growth",
+                                 "equity_to_assets")}
     out["moat"] = stock.get("moat")
     return out
 

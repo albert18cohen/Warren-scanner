@@ -116,7 +116,16 @@ def _quality_line(q: dict | None) -> str:
         parts.append(f"free cash flow positive {yrs - q['negative_fcf_years']} of {yrs} years")
     if q.get("debt_to_earnings") is not None:
         parts.append(f"long-term debt {q['debt_to_earnings']:.1f}x a year's earnings")
-    return ", ".join(parts)
+    if q.get("book_value_growth") is not None:
+        parts.append(f"book value growing {q['book_value_growth']:.0%} a year")
+    if q.get("equity_to_assets") is not None:
+        parts.append(f"owners' equity {q['equity_to_assets']:.0%} of assets")
+    line = ", ".join(parts)
+    rules = q.get("rules") or ""
+    if rules.startswith("financial"):
+        kind = rules[rules.find("(") + 1:-1] if "(" in rules else "financial company"
+        line = f"graded on Buffett's {kind} rules: " + line
+    return line
 
 
 def _links(f: dict) -> str:

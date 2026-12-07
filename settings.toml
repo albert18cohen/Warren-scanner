@@ -70,9 +70,9 @@ discount_rate = 0.10
 # Margin of safety: buy-below price = intrinsic value x (1 - this).
 margin_of_safety = 0.30
 
-# Banks, insurers, brokers and REITs (by SEC industry code): free cash flow doesn't
-# measure what they earn, so the scanner gives them no buy-below price yet and Warren
-# values them. They stay on the list and still get drop alerts.
+# Banks, insurers and brokers are graded and valued with their own rules (the
+# [financials] section below). REITs get no buy-below price and Warren values them.
+# Set this to true only to force the ordinary free-cash-flow valuation on them.
 value_financials_with_fcf = false
 # Foreign companies that file 20-F/40-F reports (usually ADRs): their share counts and
 # currency often don't match the US price, so no buy-below price; Warren values them.
@@ -80,6 +80,32 @@ value_foreign_filers = false
 # Sanity check: if the price-to-earnings ratio at the 52-week high comes out below
 # this, the share count or a figure is almost certainly wrong, so no buy-below price.
 min_believable_pe = 3.0
+
+[financials]
+# Banks, insurers and brokers (by SEC industry code). Their free cash flow and debt
+# don't mean what they mean elsewhere (deposits and insurance float are how they
+# earn), so Buffett judges them on steady returns, growing book value and leverage.
+# Turn this off to drop them back to "Warren values it".
+enabled = true
+# Average return on equity over the last 5 years must be at least this.
+min_avg_roe = 0.12
+# A "good" year is one with return on equity at least this...
+min_roe_each_year = 0.08
+# ...and at least this share of the years must be good (steadiness).
+min_share_of_good_roe_years = 0.8
+# Book value (shareholders' equity) must grow at least this much a year on average.
+# Kept low because buybacks shrink equity even at well-run companies.
+min_book_value_growth = 0.03
+# Valuation: owner earnings = average net income of the last 3 years, with growth
+# capped at this (banks and insurers grow roughly with the economy).
+max_growth_rate = 0.06
+
+[financials.min_equity_to_assets]
+# Owners' money as a share of everything on the balance sheet (latest year).
+# Below this, the company is too leveraged for Buffett's taste.
+bank = 0.08
+insurer = 0.15
+broker = 0.05
 
 [nightly]
 # Flag a quality stock that fell at least this much in one day...

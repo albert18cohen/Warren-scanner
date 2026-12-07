@@ -44,7 +44,11 @@ def gross_margins(history: dict, years: list[int]) -> dict[int, float]:
     return out
 
 
-def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = True) -> dict:
+def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = True,
+               financial: bool = False) -> dict:
+    """financial=True for banks, insurers and brokers: their return-on-equity bars are
+    lower (8% median earns nothing, 18% full marks, 'good year' = 12%), and free cash
+    flow is left out because it doesn't measure what they earn."""
     years = sorted(years)
     ni = series(history, "net_income", years)
     eq = series(history, "equity", years)
@@ -52,9 +56,10 @@ def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = Tr
 
     roes = [ni[y] / eq[y] for y in years if y in ni and y in eq and eq[y] > 0]
     if len(roes) >= 3:
-        # 10% median earns nothing, 25% or more earns full marks.
-        parts["roe_level"] = _clamp((median(roes) - 0.10) / 0.15)
-        parts["roe_consistency"] = sum(r >= 0.15 for r in roes) / len(roes)
+        # 10% median earns nothing, 25% or more earns full marks (8% and 18% for banks).
+        lo, hi, good = (0.08, 0.18, 0.12) if financial else (0.10, 0.25, 0.15)
+        parts["roe_level"] = _clamp((median(roes) - lo) / (hi - lo))
+        parts["roe_consistency"] = sum(r >= good for r in roes) / len(roes)
 
     gms = gross_margins(history, years)
     if len(gms) >= 5:
@@ -66,7 +71,7 @@ def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = Tr
         steady = sum(1 for a, b in zip(ordered, ordered[1:]) if b > 0 and (a <= 0 or b >= 0.8 * a))
         parts["profit_steadiness"] = steady / (len(ordered) - 1)
 
-    fcf = fcf_series(history, years, missing_capex_is_zero)
+    fcf = {} if financial else fcf_series(history, years, missing_capex_is_zero)
     if len(fcf) >= 3:
         parts["fcf_steadiness"] = sum(v > 0 for v in fcf.values()) / len(fcf)
 
@@ -79,7 +84,8 @@ def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = Tr
             "parts": {k: round(v, 3) for k, v in parts.items()},
             "median_roe": round(median(roes), 4) if roes else None,
             "gross_margin_spread": round(pstdev(gms.values()), 4) if len(gms) >= 5 else None,
-            "missing": [k for k in PARTS if k not in parts]}
+            "missing": [k for k in PARTS if k not in parts and not (financial and k == "fcf_steadiness")],
+            "financial_rules": financial}
 
 
 def describe(m: dict | None) -> str:

@@ -55,10 +55,67 @@ def load():
     return test_settings()
 
 
-def test_financials_get_no_buy_below(tmp_path):
-    s = weekly(tmp_path, {101: {"sic": "6331", "sicDescription": "Fire, marine & casualty insurance",
+def test_reits_get_no_buy_below(tmp_path):
+    s = weekly(tmp_path, {101: {"sic": "6798", "sicDescription": "Real estate investment trusts",
                                "filings": {"recent": {"form": ["10-K"], "filingDate": ["2026-02-20"]}}}})
     assert s["financial"] and s["buy_below"] is None and "Financial company" in s["valuation_note"]
+
+
+def test_insurer_is_graded_and_valued_on_its_own_rules(tmp_path):
+    s = weekly(tmp_path, {101: {"sic": "6331", "sicDescription": "Fire, marine & casualty insurance",
+                               "filings": {"recent": {"form": ["10-K"], "filingDate": ["2026-02-20"]}}}})
+    assert s["financial_kind"] == "insurer" and s["metrics"]["rules"] == "financial (insurer)"
+    assert s["buy_below"] and s["valuation_note"] is None
+
+
+def bank(override=None):
+    """A steady bank: ROE about 13% (below the ordinary 15% bar), negative free cash flow
+    (loan growth shows up as investing outflows), big 'debt', growing book value."""
+    h = {}
+    for i, y in enumerate(YEARS):
+        eq = 1000.0 * 1.06 ** i
+        h[y] = {"net_income": eq * 0.13, "equity": eq, "assets": eq * 10,
+                "operating_cash_flow": -50.0, "capex": 10.0, "long_term_debt": eq * 3}
+    for y, vals in (override or {}).items():
+        h[y].update(vals)
+    return h
+
+
+def test_bank_fails_ordinary_tests_only_on_excused_ones(settings):
+    g = grading.grade_company(bank(), YEARS, settings["quality"])
+    assert not g.passed and set(g.codes) <= jobs.FINANCIAL_EXCUSED
+
+
+def test_bank_passes_financial_rules_and_gets_valued(settings):
+    from scanner import financials
+    f = settings["financials"]
+    g = financials.grade_financial(bank(), YEARS, "bank", settings["quality"], f)
+    assert g.passed, g.failures
+    assert g.metrics["equity_to_assets"] == 0.1 and g.metrics["book_value_growth"] > 0.05
+    ni = {int(y): v for y, v in g.metrics["net_income_by_year"].items()}
+    val = financials.value_financial(ni, 100.0, settings["valuation"], f)
+    assert val.growth_used <= f["max_growth_rate"] and val.buy_below < val.intrinsic_value_per_share
+    from scanner import moat
+    m = moat.moat_score(bank(), YEARS, financial=True)
+    assert "fcf_steadiness" not in m["parts"] and m["parts"]["roe_level"] == 0.5
+
+
+def test_financial_rules_catch_weak_banks(settings):
+    from scanner import financials
+    f, q = settings["financials"], settings["quality"]
+    # Too leveraged: equity only 4% of assets.
+    thin = bank({y: {"assets": 25000.0 * 1.06 ** i} for i, y in enumerate(YEARS)})
+    g = financials.grade_financial(thin, YEARS, "bank", q, f)
+    assert "leverage" in g.codes
+    # 4% is below the brokers' 5% bar too.
+    assert "leverage" in financials.grade_financial(thin, YEARS, "broker", q, f).codes
+    # Returns only good in a few years.
+    lumpy = bank({y: {"net_income": 20.0} for y in YEARS[:4]})
+    assert "roe_consistency" in financials.grade_financial(lumpy, YEARS, "bank", q, f).codes
+    # Book value shrinking.
+    shrink = bank({y: {"equity": 2000.0 - 50 * i, "assets": (2000.0 - 50 * i) * 10}
+                   for i, y in enumerate(YEARS)})
+    assert "book_growth" in financials.grade_financial(shrink, YEARS, "bank", q, f).codes
 
 
 def test_foreign_filers_get_no_buy_below(tmp_path):
