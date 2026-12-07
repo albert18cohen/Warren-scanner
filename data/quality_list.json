@@ -20452,12 +20452,9 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-08-01 (filed 2026-09-01): year to date revenue +17%, net income +52% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-08-01",
-        "filed": "2026-09-01",
-        "accession": "0000745732-26-000041",
-        "ttm_net_income": 2659063000,
-        "ttm_revenue": 24511798000
+        "seen": "2026-12-07 17:49 EST",
+        "accession": "0000745732-26-000050",
+        "form": "10-Q"
       },
       "sic": 5651,
       "sic_description": "Retail-Family Clothing Stores",
@@ -20524,7 +20521,8 @@
         "2024": 1636884000.0,
         "2025": 2207608000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000745732&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000745732&type=10-K",
+      "valued_from": "10-Q filed 2026-12-07 17:49 EST"
     },
     {
       "ticker": "RPM",
