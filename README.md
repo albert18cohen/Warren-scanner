@@ -40,8 +40,10 @@ and "debt" look bad when they aren't. They must have: an average return on equit
 least 12% over 5 years, with at least 8% in 8 of every 10 years; book value growing at
 least 3% a year; owners' equity at least 8% of assets for a bank, 15% for an insurer and
 5% for a broker; profits in at least 9 of 10 years; and growing earnings. Their
-intrinsic value uses the same steps, but with average net income as owner earnings and
-growth capped at 6%. Their moat footprint uses lower return-on-equity bars and leaves
+intrinsic value is more conservative, because their earnings are leveraged: the middle
+of the last 3 years' net income (so a one-time gain doesn't count), growth capped at
+5%, and a 12% return demanded. That puts the buy-below price at roughly 6.5 to 9 times
+earnings. Their moat footprint uses lower return-on-equity bars and leaves
 out free cash flow. REITs still go to Warren to value.
 
 It also reads each company's latest quarterly report (10-Q or 10-K) to show how this

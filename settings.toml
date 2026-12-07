@@ -96,9 +96,12 @@ min_share_of_good_roe_years = 0.8
 # Book value (shareholders' equity) must grow at least this much a year on average.
 # Kept low because buybacks shrink equity even at well-run companies.
 min_book_value_growth = 0.03
-# Valuation: owner earnings = average net income of the last 3 years, with growth
-# capped at this (banks and insurers grow roughly with the economy).
-max_growth_rate = 0.06
+# Valuation, more conservative than for other companies because their earnings are
+# leveraged: owner earnings = the middle (median) net income of the last 3 years, so a
+# one-time gain doesn't count; growth capped at this; and this return demanded.
+# Together the buy-below price works out to roughly 6.5 to 9 times earnings.
+max_growth_rate = 0.05
+discount_rate = 0.12
 
 [financials.min_equity_to_assets]
 # Owners' money as a share of everything on the balance sheet (latest year).

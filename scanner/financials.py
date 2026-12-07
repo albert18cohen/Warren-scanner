@@ -7,12 +7,12 @@ the cash-flow valuation don't fit. Buffett judges them on:
   - growing book value (shareholders' equity),
   - sensible leverage (enough owners' money behind the balance sheet),
   - profits that rarely turn to losses and grow over time.
-They're valued on earnings instead of free cash flow. REITs are left to Warren.
+They're valued on earnings instead of free cash flow, more conservatively. REITs are left to Warren.
 Pure math, easy to test.
 """
 from __future__ import annotations
 
-from statistics import mean
+from statistics import mean, median
 
 from .grading import Grade, series
 from .valuation import Valuation, dcf_value, historical_growth
@@ -94,18 +94,21 @@ def grade_financial(history: dict, years: list[int], kind: str, q: dict, f: dict
 
 def value_financial(ni_by_year: dict[int, float], shares: float, v: dict, f: dict,
                     growth_compare_years: int = 3) -> Valuation | None:
-    """Like the normal valuation, but owner earnings = average net income of the last
-    3 years, and growth capped lower (banks and insurers grow with the economy)."""
+    """Like the normal valuation, but more conservative, because a bank's or insurer's
+    earnings are leveraged and can swing: owner earnings = the MIDDLE (median) net
+    income of the last 3 years, so one-time gains don't count; growth capped lower; and
+    a higher return demanded (the [financials] discount rate)."""
     if not shares or shares <= 0:
         return None
     ys = sorted(ni_by_year)
     recent = [ni_by_year[y] for y in ys[-v["owner_earnings_years"]:]]
-    if not recent or mean(recent) <= 0:
+    if not recent or median(recent) <= 0:
         return None
-    oe = mean(recent)
+    oe = median(recent)
     hist = historical_growth(ni_by_year, growth_compare_years)
     g = min(max(hist if hist is not None else 0.0, v["min_growth_rate"]), f["max_growth_rate"])
-    total = dcf_value(oe, g, v["growth_years"], v["terminal_growth_rate"], v["discount_rate"])
+    total = dcf_value(oe, g, v["growth_years"], v["terminal_growth_rate"],
+                      f.get("discount_rate", v["discount_rate"]))
     per_share = total / shares
     return Valuation(owner_earnings=oe, historical_growth=hist, growth_used=g,
                      intrinsic_value_total=total, intrinsic_value_per_share=round(per_share, 2),
