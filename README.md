@@ -198,6 +198,7 @@ fails, the run logs it and carries on with the rest.
 | `tests/` | checks of the math using made-up sample data |
 | `data/` | the quality list, current alerts, email state, latest prices, Berkshire's 13F |
 | `DIGEST.md` | the Sunday digest |
+| `WARREN_PROMPT.md` | the prompt for Warren, the analyst that reads ALERTS.md |
 | `ALERTS.md` | the current flags, for you and Warren |
 | `setup/scanner.yml` | a copy of the GitHub schedule file (the live one is `.github/workflows/scanner.yml`) |
 
