@@ -1,14 +1,14 @@
 # Warren weekly digest
 
-Written 2026-12-07 15:49 EST, after the weekly grading.
+Written 2026-12-07 16:05 EST, after the weekly grading.
 
 Research flags from a mechanical screen, not recommendations to buy.
 
 ## Quality list
 
-280 companies passed out of 3560 graded (fiscal years 2016-2025).
-Joined this week (0): none.
-Left this week (3): MGY, RCMT, SNFCA.
+319 companies passed out of 3560 graded (fiscal years 2016-2025).
+Joined this week (53): AMAL, ARES, AXP, BANF, BRO, BX, CCB, CFR, CI, CINF, ELV, ENVA, ESNT, FBIZ, FCNCA, FDBC, FFIN, FMNB, FNLC, GABC, GS, HAFC, HBT, IBOC, ITIC, JPM, LPLA, MBIN, MBWM, MOH, MRSH, MS, MTG, NDAQ, OAK-PA, ORI, OVLY, PEBK, PKBK, PRK, QCRH, RDN, RJF, RM, SNEX, SPFI, SRCE, TRV, UBCP, UMBF, UNH, VRTS, WBHC.
+Left this week (14): AFG, AMG, AMP, BPOP, CNO, ESQ, FBP, HIG, IBKR, PLMR, RVRF, SAMG, UNB, UWHR.
 
 ## At or below buy-below (no closing prices yet)
 
@@ -94,4 +94,4 @@ No prices yet.
 
 ## Scanner health
 
-No problems reported.
+Weekly grading reported 2 problems.
