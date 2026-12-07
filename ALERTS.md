@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-07 16:40 EST
+Last updated: 2026-12-07 16:42 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -81,10 +81,24 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | NVDA | NVIDIA Corporation | $138.81 | $38.06 | $54.37 | -155.3% | Down sharply over about a month | closed -30.6% vs $200.13 about a month earlier | Daily watch email | nightly | 2026-12-07 15:30 EST |
 | FN | Fabrinet | $323.13 | $80.05 | $114.36 | -182.6% | Down sharply in one day | closed -10.5% vs previous close $360.91 | Daily watch email | nightly | 2026-12-07 15:30 EST |
 
+## Berkshire Hathaway's latest 13F
+
+Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC EDGAR, Berkshire's 13F.
+
+- **Bending Spoons Spa:** new position: 20,689,655 shares
+- **Delta Air Lines Inc:** added its position by 12%, from 57,320,000 to 64,450,000 shares
+- **Lennar Corp:** added its position by 99%, from 13,111,741 to 26,034,436 shares
+- **Lennar Corp:** added its position by 86%, from 298,117 to 553,000 shares
+- **Bank Of Amer Corp:** reduced its position by 6%, from 483,394,015 to 455,860,908 shares
+- **Capital One Finl Corp:** reduced its position by 62%, from 3,000,000 to 1,150,000 shares
+- **Kroger Co:** reduced its position by 10%, from 39,000,000 to 35,000,000 shares
+- **Nucor Corp:** reduced its position by 15%, from 1,857,752 to 1,580,776 shares
+- **Verisign Inc:** reduced its position by 34%, from 8,989,880 to 5,922,136 shares
+
 ## Last runs
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-07 15:30 EST, prices from 2026-12-04, 279 stocks checked, 69 flagged
 - Market-hours check (Finnhub quotes): has not run yet
-- New reports (SEC EDGAR, last 3 days): 2026-12-07 16:40 EST, 319 stocks checked, 0 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-07 16:42 EST, 319 stocks checked, 0 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.

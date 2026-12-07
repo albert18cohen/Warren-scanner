@@ -1,0 +1,238 @@
+{
+  "checked_at": "2026-12-07T21:42:28.052161+00:00",
+  "holdings": {
+    "02005N100": {
+      "name": "ALLY FINL INC",
+      "shares": 27000000.0,
+      "value": 1015740001.0
+    },
+    "02079K107": {
+      "name": "ALPHABET INC",
+      "shares": 27188433.0,
+      "value": 9264186660.0
+    },
+    "02079K305": {
+      "name": "ALPHABET INC",
+      "shares": 78791167.0,
+      "value": 27110464741.0
+    },
+    "025816109": {
+      "name": "AMERICAN EXPRESS CO",
+      "shares": 151610700.0,
+      "value": 46104813870.0
+    },
+    "037833100": {
+      "name": "APPLE INC",
+      "shares": 227917808.0,
+      "value": 75901188420.0
+    },
+    "060505104": {
+      "name": "BANK OF AMER CORP",
+      "shares": 455860908.0,
+      "value": 24812509222.0
+    },
+    "14040H105": {
+      "name": "CAPITAL ONE FINL CORP",
+      "shares": 1150000.0,
+      "value": 222030500.0
+    },
+    "166764100": {
+      "name": "CHEVRON CORPORATION",
+      "shares": 84375856.0,
+      "value": 17230393553.0
+    },
+    "191216100": {
+      "name": "COCA COLA CO",
+      "shares": 400000000.0,
+      "value": 34432000000.0
+    },
+    "23331A109": {
+      "name": "D R HORTON INC",
+      "shares": 3564.0,
+      "value": 487021.0
+    },
+    "23918K108": {
+      "name": "DAVITA INC",
+      "shares": 28697229.0,
+      "value": 5019719296.0
+    },
+    "247361702": {
+      "name": "DELTA AIR LINES INC",
+      "shares": 64450000.0,
+      "value": 5378997000.0
+    },
+    "47233W109": {
+      "name": "JEFFERIES FINANCIAL GROUP IN",
+      "shares": 433558.0,
+      "value": 19826607.0
+    },
+    "500754106": {
+      "name": "KRAFT HEINZ CO",
+      "shares": 325634818.0,
+      "value": 7398423065.0
+    },
+    "501044101": {
+      "name": "KROGER CO",
+      "shares": 35000000.0,
+      "value": 2051700000.0
+    },
+    "526057104": {
+      "name": "LENNAR CORP",
+      "shares": 26034436.0,
+      "value": 2124149633.0
+    },
+    "526057302": {
+      "name": "LENNAR CORP",
+      "shares": 553000.0,
+      "value": 44234470.0
+    },
+    "530909100": {
+      "name": "LIBERTY LIVE HOLDINGS INC",
+      "shares": 4986588.0,
+      "value": 471930689.0
+    },
+    "530909308": {
+      "name": "LIBERTY LIVE HOLDINGS INC",
+      "shares": 10587143.0,
+      "value": 1029599657.0
+    },
+    "546347105": {
+      "name": "LOUISIANA PAC CORP",
+      "shares": 5664793.0,
+      "value": 365662388.0
+    },
+    "55616P104": {
+      "name": "MACYS INC",
+      "shares": 7538800.0,
+      "value": 171658476.0
+    },
+    "615369105": {
+      "name": "MOODYS CORP",
+      "shares": 24669778.0,
+      "value": 11203286284.0
+    },
+    "62944T105": {
+      "name": "NVR INC",
+      "shares": 11112.0,
+      "value": 68387582.0
+    },
+    "650111107": {
+      "name": "NEW YORK TIMES CO MTN BE",
+      "shares": 15700000.0,
+      "value": 1000090000.0
+    },
+    "670346105": {
+      "name": "NUCOR CORP",
+      "shares": 1580776.0,
+      "value": 369506390.0
+    },
+    "674599105": {
+      "name": "OCCIDENTAL PETE CORP",
+      "shares": 264941431.0,
+      "value": 14656559963.0
+    },
+    "829933100": {
+      "name": "SIRIUSXM HOLDINGS INC",
+      "shares": 124807117.0,
+      "value": 3230008188.0
+    },
+    "92343E102": {
+      "name": "VERISIGN INC",
+      "shares": 5922136.0,
+      "value": 1670101573.0
+    },
+    "H1467J104": {
+      "name": "CHUBB LIMITED",
+      "shares": 34249183.0,
+      "value": 11139546771.0
+    },
+    "T19377109": {
+      "name": "BENDING SPOONS SPA",
+      "shares": 20689655.0,
+      "value": 689379305.0
+    }
+  },
+  "changes": [
+    {
+      "cusip": "T19377109",
+      "name": "BENDING SPOONS SPA",
+      "change": "new",
+      "shares": 20689655.0,
+      "old_shares": 0,
+      "pct": null
+    },
+    {
+      "cusip": "247361702",
+      "name": "DELTA AIR LINES INC",
+      "change": "added",
+      "shares": 64450000.0,
+      "old_shares": 57320000.0,
+      "pct": 0.1244
+    },
+    {
+      "cusip": "526057104",
+      "name": "LENNAR CORP",
+      "change": "added",
+      "shares": 26034436.0,
+      "old_shares": 13111741.0,
+      "pct": 0.9856
+    },
+    {
+      "cusip": "526057302",
+      "name": "LENNAR CORP",
+      "change": "added",
+      "shares": 553000.0,
+      "old_shares": 298117.0,
+      "pct": 0.855
+    },
+    {
+      "cusip": "060505104",
+      "name": "BANK OF AMER CORP",
+      "change": "reduced",
+      "shares": 455860908.0,
+      "old_shares": 483394015.0,
+      "pct": -0.057
+    },
+    {
+      "cusip": "14040H105",
+      "name": "CAPITAL ONE FINL CORP",
+      "change": "reduced",
+      "shares": 1150000.0,
+      "old_shares": 3000000.0,
+      "pct": -0.6167
+    },
+    {
+      "cusip": "501044101",
+      "name": "KROGER CO",
+      "change": "reduced",
+      "shares": 35000000.0,
+      "old_shares": 39000000.0,
+      "pct": -0.1026
+    },
+    {
+      "cusip": "670346105",
+      "name": "NUCOR CORP",
+      "change": "reduced",
+      "shares": 1580776.0,
+      "old_shares": 1857752.0,
+      "pct": -0.1491
+    },
+    {
+      "cusip": "92343E102",
+      "name": "VERISIGN INC",
+      "change": "reduced",
+      "shares": 5922136.0,
+      "old_shares": 8989880.0,
+      "pct": -0.3412
+    }
+  ],
+  "filing": {
+    "form": "13F-HR",
+    "accession": "0001193125-26-463399",
+    "filed": "2026-11-16",
+    "period": "2026-09-30"
+  },
+  "baseline": true,
+  "latest_accession": "0001193125-26-463399",
+  "updated_at": "2026-12-07 16:42 EST"
+}
