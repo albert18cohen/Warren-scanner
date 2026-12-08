@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-07 21:59 EST
+Last updated: 2026-12-08 07:15 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -74,6 +74,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | SNEX | StoneX Group Inc | $37.22 | $19.88 | $28.40 | -31.1% | Down sharply over about a month | closed -31.5% vs $54.31 about a month earlier | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | NVDA | NVIDIA Corporation | $130.87 | $38.06 | $54.37 | -140.7% | Down sharply over about a month | closed -29.9% vs $186.64 about a month earlier | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | ROST | Ross Stores Inc | n/a | $65.23 | $93.18 | n/a | New report filed | 10-Q for the period ending 2026-08-01 (filed 2026-09-01): year to date revenue +17%, net income +52% vs a year earlier | Daily watch email | filings | 2026-12-07 17:49 EST |
+| BRC | Brady Corporation | n/a | $43.57 | $62.25 | n/a | New report filed | earnings press release (8-K) filed 2026-12-08 07:08; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-08 07:15 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -93,6 +94,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-07 20:30 EST, prices from 2026-12-07, 315 stocks checked, 62 flagged
 - Market-hours check (Finnhub quotes): has not run yet
-- New reports (SEC EDGAR, last 3 days): 2026-12-07 21:59 EST, 319 stocks checked, 1 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-08 07:15 EST, 319 stocks checked, 2 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.

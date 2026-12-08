@@ -2804,7 +2804,7 @@
     "ROST|new_report|0000745732-26-000050": {
       "tier": "watch",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "emailed": "2026-12-07 17:50 EST",
       "flag": {
         "ticker": "ROST",
@@ -4020,6 +4020,29 @@
         "source": "nightly",
         "tier": "watch"
       }
+    },
+    "BRC|new_report|0000746598-26-000060": {
+      "tier": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "emailed": null,
+      "flag": {
+        "ticker": "BRC",
+        "name": "Brady Corporation",
+        "cik": 746598,
+        "price": null,
+        "intrinsic_value": 62.25,
+        "buy_below": 43.57,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-08 07:15 EST",
+        "source": "filings",
+        "key_suffix": "0000746598-26-000060",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-08 07:08; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
@@ -4035,7 +4058,8 @@
     "SNEX|down_1m",
     "UBCP|near_buy",
     "WABC|near_buy",
-    "WHD|near_buy"
+    "WHD|near_buy",
+    "BRC|new_report|0000746598-26-000060"
   ],
   "last_watch_email": "2026-12-07",
   "last_watch_slot": "2026-12-07 16:30"

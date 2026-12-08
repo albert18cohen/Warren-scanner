@@ -2965,13 +2965,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-07 21:59 EST",
+  "updated_at": "2026-12-08 07:15 EST",
   "quality_list": {
     "generated_at": "2026-12-07 16:23 EST",
     "count": 319
   },
   "filings": {
-    "run_at": "2026-12-07 21:59 EST",
+    "run_at": "2026-12-08 07:15 EST",
     "price_date": null,
     "checked": 319,
     "flags": [
@@ -3019,6 +3019,23 @@
             }
           }
         },
+        "tier": "watch"
+      },
+      {
+        "ticker": "BRC",
+        "name": "Brady Corporation",
+        "cik": 746598,
+        "price": null,
+        "intrinsic_value": 62.25,
+        "buy_below": 43.57,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-08 07:15 EST",
+        "source": "filings",
+        "key_suffix": "0000746598-26-000060",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-08 07:08; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],
