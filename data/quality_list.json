@@ -1980,14 +1980,11 @@
       "week52_high": 74.0192,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-08-01 (filed 2026-09-09): year to date revenue +5%, net income +11% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue +5%, net income +9% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-08-01",
-        "filed": "2026-09-09",
-        "accession": "0001817358-26-000149",
-        "ttm_net_income": 395850000,
-        "ttm_revenue": 6191455000
+        "seen": "2026-12-08 16:13 EST",
+        "accession": "0001817358-26-000162",
+        "form": "10-Q"
       },
       "sic": 5940,
       "sic_description": "Retail-Miscellaneous Shopping Goods Stores",
@@ -2050,7 +2047,8 @@
         "2024": 328493000.0,
         "2025": 222130000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001817358&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001817358&type=10-K",
+      "valued_from": "10-Q filed 2026-12-08 16:13 EST"
     },
     {
       "ticker": "AVGO",
@@ -14474,14 +14472,13 @@
       "week52_high": 225.98,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-08-02 (filed 2026-09-03): year to date revenue -0%, net income -24% vs a year earlier",
-        "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-08-02",
-        "filed": "2026-09-03",
-        "accession": "0001397187-26-000127",
-        "ttm_net_income": 1417977000,
-        "ttm_revenue": 11093955000
+        "summary": "10-Q for the period ending 2026-11-01 (filed 2026-12-08): year to date revenue -3%, net income -28% vs a year earlier",
+        "warnings": [
+          "net income down 28% vs a year earlier (3 quarter(s) so far)"
+        ],
+        "seen": "2026-12-08 16:13 EST",
+        "accession": "0001397187-26-000150",
+        "form": "10-Q"
       },
       "sic": 2300,
       "sic_description": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
@@ -14548,7 +14545,8 @@
         "2024": 1583481000.0,
         "2025": 921675000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001397187&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001397187&type=10-K",
+      "valued_from": "10-Q filed 2026-12-08 16:13 EST"
     },
     {
       "ticker": "MA",
@@ -21110,16 +21108,13 @@
       "week52_high": 17.74,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-08-01 (filed 2026-09-10): year to date revenue -5%, net income -98% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue -5%, net income -127% vs a year earlier",
         "warnings": [
-          "net income down 98% vs a year earlier (2 quarter(s) so far)"
+          "net income turned to a loss (3 quarter(s) so far)"
         ],
-        "form": "10-Q",
-        "period_end": "2026-08-01",
-        "filed": "2026-09-10",
-        "accession": "0001193125-26-387855",
-        "ttm_net_income": 24332000,
-        "ttm_revenue": 1106260000
+        "seen": "2026-12-08 16:13 EST",
+        "accession": "0001193125-26-491007",
+        "form": "10-Q"
       },
       "sic": 5661,
       "sic_description": "Retail-Shoe Stores",
@@ -21186,7 +21181,8 @@
         "2024": 69477000.0,
         "2025": 26584000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895447&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895447&type=10-K",
+      "valued_from": "10-Q filed 2026-12-08 16:13 EST"
     },
     {
       "ticker": "SHW",
