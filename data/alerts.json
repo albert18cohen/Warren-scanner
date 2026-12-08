@@ -2965,13 +2965,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-08 16:23 EST",
+  "updated_at": "2026-12-08 16:37 EST",
   "quality_list": {
     "generated_at": "2026-12-07 16:23 EST",
     "count": 319
   },
   "filings": {
-    "run_at": "2026-12-08 16:23 EST",
+    "run_at": "2026-12-08 16:37 EST",
     "price_date": null,
     "checked": 319,
     "flags": [
@@ -3330,6 +3330,69 @@
         "valuation_note": null,
         "reason": "new_report",
         "detail": "earnings press release (8-K) filed 2026-12-08 16:16; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      },
+      {
+        "ticker": "CASY",
+        "name": "Caseys General Stores Inc",
+        "cik": 726958,
+        "price": null,
+        "intrinsic_value": 322.19,
+        "buy_below": 225.53,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-08 16:37 EST",
+        "source": "filings",
+        "key_suffix": "0000726958-26-000094",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000094/0000726958-26-000094-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue +27%, net income +17% vs a year earlier",
+        "quarterly": {
+          "form": "10-Q",
+          "fiscal_year": 2027,
+          "fiscal_period": "Q2",
+          "period_end": "2026-10-31",
+          "filed": "2026-12-08",
+          "accession": "0000726958-26-000094",
+          "ytd_days": 183,
+          "metrics": {
+            "net_income": {
+              "ytd": 494293000,
+              "ytd_prior": 421691000,
+              "change": 0.1722,
+              "ttm": 787050000
+            },
+            "revenue": {
+              "ytd": 11557411000,
+              "ytd_prior": 9073190000,
+              "change": 0.2738,
+              "ttm": 20045322000
+            },
+            "operating_cash_flow": {
+              "ytd": 755679000,
+              "ytd_prior": 719486000,
+              "change": 0.0503,
+              "ttm": 1413733000
+            }
+          }
+        },
+        "tier": "watch"
+      },
+      {
+        "ticker": "CASY",
+        "name": "Caseys General Stores Inc",
+        "cik": 726958,
+        "price": null,
+        "intrinsic_value": 322.19,
+        "buy_below": 225.53,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-08 16:37 EST",
+        "source": "filings",
+        "key_suffix": "0000726958-26-000093",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-08 16:30; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],

@@ -3795,14 +3795,11 @@
       "week52_high": 927.85,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-07-31 (filed 2026-09-08): year to date revenue +24%, net income +27% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue +27%, net income +17% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-08",
-        "accession": "0000726958-26-000085",
-        "ttm_net_income": 772813000,
-        "ttm_revenue": 18672331000
+        "seen": "2026-12-08 16:37 EST",
+        "accession": "0000726958-26-000094",
+        "form": "10-Q"
       },
       "sic": 5500,
       "sic_description": "Retail-Auto Dealers & Gasoline Stations",
@@ -3870,7 +3867,8 @@
         "2024": 584630000.0,
         "2025": 721620000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000726958&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000726958&type=10-K",
+      "valued_from": "10-Q filed 2026-12-08 16:37 EST"
     },
     {
       "ticker": "CAT",
