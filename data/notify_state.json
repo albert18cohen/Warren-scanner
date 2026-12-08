@@ -4600,10 +4600,77 @@
         },
         "tier": "watch"
       }
+    },
+    "WHD|insider_buy_after_drop|0001628280-26-077956": {
+      "tier": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "emailed": null,
+      "flag": {
+        "ticker": "WHD",
+        "name": "Cactus, Inc.",
+        "cik": 1699136,
+        "price": 61.79,
+        "intrinsic_value": 81.01,
+        "buy_below": 56.71,
+        "vs_buy_below": 0.0896,
+        "discount_to_value": 0.2373,
+        "valuation_note": null,
+        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +55%, net income +14% vs a year earlier",
+        "report_warnings": [],
+        "quality": {
+          "years_of_data": 10,
+          "loss_years": 1,
+          "avg_roe_5y": 0.1605,
+          "negative_fcf_years": 0,
+          "debt_to_earnings": 0.0,
+          "growth_used": 0.08,
+          "rules": "ordinary",
+          "book_value_growth": null,
+          "equity_to_assets": null,
+          "moat": {
+            "score": 70,
+            "label": "moderate",
+            "parts": {
+              "roe_level": 0.552,
+              "roe_consistency": 0.625,
+              "profit_steadiness": 0.778,
+              "fcf_steadiness": 1.0
+            },
+            "median_roe": 0.1829,
+            "gross_margin_spread": null,
+            "missing": [
+              "margin_stability"
+            ],
+            "financial_rules": false
+          }
+        },
+        "timestamp": "2026-12-08 16:57 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "Rosenthal Gary L (director) bought 13,299 shares on the open market at about $61.78, $821,612 in all, on 2026-12-08; the stock is 17% below its 52-week high of $74.07",
+        "key_suffix": "0001628280-26-077956",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1699136/000162828026077956/0001628280-26-077956-index.htm",
+        "insider": {
+          "shares": 13299.0,
+          "value": 821612.22,
+          "avg_price": 61.78,
+          "first_date": "2026-12-08",
+          "last_date": "2026-12-08",
+          "owners": [
+            "Rosenthal Gary L"
+          ],
+          "roles": [
+            "director"
+          ]
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
-    "ETD|insider_buy_after_drop|0001437749-26-039145"
+    "ETD|insider_buy_after_drop|0001437749-26-039145",
+    "WHD|insider_buy_after_drop|0001628280-26-077956"
   ],
   "last_watch_email": "2026-12-08",
   "last_watch_slot": "2026-12-08 16:30"

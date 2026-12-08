@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-08 16:47 EST
+Last updated: 2026-12-08 16:57 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -122,6 +122,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | MGRC | McGrath RentCorp | $125.00 | $115.42 | $164.89 | +24.2% | Within reach of buy-below price | closed at $125.00, 8.3% above buy-below $115.42 | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | MGRC | McGrath RentCorp | $125.58 | $115.42 | $164.89 | +23.8% | Within reach of buy-below price | trading at $125.58, 8.8% above buy-below $115.42 | Daily watch email | intraday | 2026-12-08 16:17 EST |
 | WHD | Cactus, Inc. | $61.79 | $56.71 | $81.01 | +23.7% | Within reach of buy-below price | closed at $61.79, 9.0% above buy-below $56.71 | Daily watch email | nightly | 2026-12-07 20:30 EST |
+| WHD | Cactus, Inc. | $61.79 | $56.71 | $81.01 | +23.7% | Insider bought shares after a drop | Rosenthal Gary L (director) bought 13,299 shares on the open market at about $61.78, $821,612 in all, on 2026-12-08; the stock is 17% below its 52-week high of $74.07 | Daily watch email | filings | 2026-12-08 16:57 EST |
 | WHD | Cactus, Inc. | $61.81 | $56.71 | $81.01 | +23.7% | Within reach of buy-below price | trading at $61.81, 9.0% above buy-below $56.71 | Daily watch email | intraday | 2026-12-08 16:17 EST |
 | CSL | Carlisle Companies Incorporated | $413.88 | $378.92 | $541.31 | +23.5% | Within reach of buy-below price | closed at $413.88, 9.2% above buy-below $378.92 | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | ANF | Abercrombie & Fitch Co. | $179.50 | $164.16 | $234.52 | +23.5% | Within reach of buy-below price | trading at $179.50, 9.3% above buy-below $164.16 | Daily watch email | intraday | 2026-12-08 16:17 EST |
@@ -161,6 +162,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-07 20:30 EST, prices from 2026-12-07, 315 stocks checked, 62 flagged
 - Market-hours check (Finnhub quotes): 2026-12-08 16:17 EST, 317 stocks checked, 55 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-08 16:47 EST, 319 stocks checked, 13 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-08 16:57 EST, 319 stocks checked, 14 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
