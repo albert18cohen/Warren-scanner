@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-08 16:37 EST
+Last updated: 2026-12-08 16:47 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -18,6 +18,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | LKQ | LKQ Corp | $19.23 | $52.28 | $74.69 | +74.2% | At or below buy-below price | closed at $19.23, at or below buy-below $52.28 | Emailed right away | nightly | 2026-12-07 20:30 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.52 | $39.14 | $55.91 | +74.0% | Down sharply over about a month | closed -27.7% vs $20.07 about a month earlier | Sunday digest | nightly | 2026-12-07 20:30 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.52 | $39.14 | $55.91 | +74.0% | At or below buy-below price | closed at $14.52, at or below buy-below $39.14 | Emailed right away | nightly | 2026-12-07 20:30 EST |
+| ETD | Ethan Allen Interiors Inc. | $14.52 | $39.14 | $55.91 | +74.0% | Insider bought shares after a drop | OReilly Lindsay (director) bought 5,000 shares on the open market at about $14.39, $71,975 in all, on 2026-12-08; the stock is 43% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-08 16:47 EST |
 | SHOE | Shoe Station Group Inc | $9.92 | $21.01 | $30.01 | +66.9% | At or below buy-below price | trading at $9.92, at or below buy-below $21.01 | Emailed right away | intraday | 2026-12-08 16:17 EST |
 | SHOE | Shoe Station Group Inc | $10.07 | $21.01 | $30.01 | +66.4% | Down sharply over about a month | closed -30.7% vs $14.54 about a month earlier | Sunday digest | nightly | 2026-12-07 20:30 EST |
 | SHOE | Shoe Station Group Inc | $10.07 | $21.01 | $30.01 | +66.4% | At or below buy-below price | closed at $10.07, at or below buy-below $21.01 | Emailed right away | nightly | 2026-12-07 20:30 EST |
@@ -160,6 +161,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-07 20:30 EST, prices from 2026-12-07, 315 stocks checked, 62 flagged
 - Market-hours check (Finnhub quotes): 2026-12-08 16:17 EST, 317 stocks checked, 55 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-08 16:37 EST, 319 stocks checked, 12 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-08 16:47 EST, 319 stocks checked, 13 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
