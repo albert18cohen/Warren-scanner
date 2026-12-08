@@ -1111,13 +1111,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-07 18:59 EST",
+  "updated_at": "2026-12-07 20:09 EST",
   "quality_list": {
     "generated_at": "2026-12-07 16:23 EST",
     "count": 319
   },
   "filings": {
-    "run_at": "2026-12-07 18:59 EST",
+    "run_at": "2026-12-07 20:09 EST",
     "price_date": null,
     "checked": 319,
     "flags": [
