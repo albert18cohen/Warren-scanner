@@ -2991,12 +2991,9 @@
       "latest_report": {
         "summary": "10-K for the period ending 2026-07-31 (filed 2026-09-03): full year revenue +10%, net income +9% vs a year earlier",
         "warnings": [],
-        "form": "10-K",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-03",
-        "accession": "0000746598-26-000044",
-        "ttm_net_income": 205378000,
-        "ttm_revenue": 1661565000
+        "seen": "2026-12-08 07:25 EST",
+        "accession": "0000746598-26-000062",
+        "form": "10-Q"
       },
       "sic": 3990,
       "sic_description": "Miscellaneous Manufacturing Industries",
@@ -3063,7 +3060,8 @@
         "2024": 175182000.0,
         "2025": 153619000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000746598&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000746598&type=10-K",
+      "valued_from": "10-Q filed 2026-12-08 07:25 EST"
     },
     {
       "ticker": "BRO",

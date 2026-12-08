@@ -4043,6 +4043,58 @@
         "detail": "earnings press release (8-K) filed 2026-12-08 07:08; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
+    },
+    "BRC|new_report|0000746598-26-000062": {
+      "tier": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "emailed": null,
+      "flag": {
+        "ticker": "BRC",
+        "name": "Brady Corporation",
+        "cik": 746598,
+        "price": null,
+        "intrinsic_value": 62.25,
+        "buy_below": 43.57,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-08 07:25 EST",
+        "source": "filings",
+        "key_suffix": "0000746598-26-000062",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000062/0000746598-26-000062-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-K for the period ending 2026-07-31 (filed 2026-09-03): full year revenue +10%, net income +9% vs a year earlier",
+        "quarterly": {
+          "form": "10-K",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_end": "2026-07-31",
+          "filed": "2026-09-03",
+          "accession": "0000746598-26-000044",
+          "ytd_days": 364,
+          "metrics": {
+            "net_income": {
+              "ytd": 205378000,
+              "ytd_prior": 189256000,
+              "change": 0.0852,
+              "ttm": 205378000
+            },
+            "revenue": {
+              "ytd": 1661565000,
+              "ytd_prior": 1513605000,
+              "change": 0.0978,
+              "ttm": 1661565000
+            },
+            "operating_cash_flow": {
+              "ytd": 244127000,
+              "ytd_prior": 181196000,
+              "change": 0.3473,
+              "ttm": 244127000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
@@ -4059,7 +4111,8 @@
     "UBCP|near_buy",
     "WABC|near_buy",
     "WHD|near_buy",
-    "BRC|new_report|0000746598-26-000060"
+    "BRC|new_report|0000746598-26-000060",
+    "BRC|new_report|0000746598-26-000062"
   ],
   "last_watch_email": "2026-12-07",
   "last_watch_slot": "2026-12-07 16:30"
