@@ -2965,13 +2965,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-08 07:25 EST",
+  "updated_at": "2026-12-08 08:05 EST",
   "quality_list": {
     "generated_at": "2026-12-07 16:23 EST",
     "count": 319
   },
   "filings": {
-    "run_at": "2026-12-08 07:25 EST",
+    "run_at": "2026-12-08 08:05 EST",
     "price_date": null,
     "checked": 319,
     "flags": [
@@ -3082,6 +3082,23 @@
             }
           }
         },
+        "tier": "watch"
+      },
+      {
+        "ticker": "ASO",
+        "name": "Academy Sports and Outdoors, Inc.",
+        "cik": 1817358,
+        "price": null,
+        "intrinsic_value": 56.2,
+        "buy_below": 39.34,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-08 08:05 EST",
+        "source": "filings",
+        "key_suffix": "0001817358-26-000160",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/0001817358-26-000160-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-08 08:03; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],
