@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-09 16:46 EST
+Last updated: 2026-12-09 16:56 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -16,6 +16,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | LKQ | LKQ Corp | $18.91 | $52.28 | $74.69 | +74.7% | At or below buy-below price | closed at $18.91, at or below buy-below $52.28 | Emailed right away | nightly | 2026-12-08 20:23 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.26 | $39.14 | $55.91 | +74.5% | Down sharply over about a month | closed -28.9% vs $20.07 about a month earlier | Sunday digest | nightly | 2026-12-08 20:23 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.26 | $39.14 | $55.91 | +74.5% | At or below buy-below price | closed at $14.26, at or below buy-below $39.14 | Emailed right away | nightly | 2026-12-08 20:23 EST |
+| ETD | Ethan Allen Interiors Inc. | $14.26 | $39.14 | $55.91 | +74.5% | Insider bought shares after a drop | Treanor Adam (director) bought 3,500 shares on the open market at about $14.33, $50,155 in all, on 2026-12-08 to 2026-12-09; the stock is 44% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-09 16:56 EST |
 | LKQ | LKQ Corp | $19.10 | $52.28 | $74.69 | +74.4% | At or below buy-below price | trading at $19.10, at or below buy-below $52.28 | Emailed right away | intraday | 2026-12-09 16:16 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.52 | $39.14 | $55.91 | +74.0% | Insider bought shares after a drop | OReilly Lindsay (director) bought 5,000 shares on the open market at about $14.39, $71,975 in all, on 2026-12-08; the stock is 43% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-08 16:47 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.78 | $39.14 | $55.91 | +73.6% | At or below buy-below price | trading at $14.78, at or below buy-below $39.14 | Emailed right away | intraday | 2026-12-09 16:16 EST |
@@ -164,6 +165,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-08 20:23 EST, prices from 2026-12-08, 315 stocks checked, 61 flagged
 - Market-hours check (Finnhub quotes): 2026-12-09 16:16 EST, 317 stocks checked, 53 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-09 16:46 EST, 319 stocks checked, 19 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-09 16:56 EST, 319 stocks checked, 20 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
