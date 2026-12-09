@@ -2965,13 +2965,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-08 19:03 EST",
+  "updated_at": "2026-12-08 19:13 EST",
   "quality_list": {
     "generated_at": "2026-12-07 16:23 EST",
     "count": 319
   },
   "filings": {
-    "run_at": "2026-12-08 19:03 EST",
+    "run_at": "2026-12-08 19:13 EST",
     "price_date": null,
     "checked": 319,
     "flags": [
@@ -3510,6 +3510,65 @@
           "last_date": "2026-12-08",
           "owners": [
             "Rosenthal Gary L"
+          ],
+          "roles": [
+            "director"
+          ]
+        },
+        "tier": "watch"
+      },
+      {
+        "ticker": "NTB",
+        "name": "Bank of NT Butterfield & Son Ltd",
+        "cik": 1653242,
+        "price": 52.53,
+        "intrinsic_value": null,
+        "buy_below": null,
+        "vs_buy_below": null,
+        "discount_to_value": null,
+        "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
+        "latest_report": null,
+        "report_warnings": [],
+        "quality": {
+          "years_of_data": 10,
+          "loss_years": 0,
+          "avg_roe_5y": 0.2107,
+          "negative_fcf_years": null,
+          "debt_to_earnings": null,
+          "growth_used": null,
+          "rules": "financial (bank)",
+          "book_value_growth": 0.0541,
+          "equity_to_assets": 0.081,
+          "moat": {
+            "score": 100,
+            "label": "strong",
+            "parts": {
+              "roe_level": 1.0,
+              "roe_consistency": 1.0,
+              "profit_steadiness": 1.0
+            },
+            "median_roe": 0.1947,
+            "gross_margin_spread": null,
+            "missing": [
+              "margin_stability"
+            ],
+            "financial_rules": true
+          }
+        },
+        "timestamp": "2026-12-08 19:13 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "Lynch Mark T (director) bought 2,000 shares on the open market at about $52.50, $105,000 in all, on 2026-12-04; the stock is 18% below its 52-week high of $64.17",
+        "key_suffix": "0001653242-26-000186",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1653242/000165324226000186/0001653242-26-000186-index.htm",
+        "insider": {
+          "shares": 2000.0,
+          "value": 105000.0,
+          "avg_price": 52.5,
+          "first_date": "2026-12-04",
+          "last_date": "2026-12-04",
+          "owners": [
+            "Lynch Mark T"
           ],
           "roles": [
             "director"

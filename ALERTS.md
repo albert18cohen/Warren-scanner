@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-08 19:03 EST
+Last updated: 2026-12-08 19:13 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -142,6 +142,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | BR | Broadridge Financial Solutions Inc | n/a | $128.16 | $183.08 | n/a | New report filed | earnings press release (8-K) filed 2026-12-08 16:16; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-08 16:23 EST |
 | CASY | Caseys General Stores Inc | n/a | $225.53 | $322.19 | n/a | New report filed | 10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue +27%, net income +17% vs a year earlier | Daily watch email | filings | 2026-12-08 16:37 EST |
 | CASY | Caseys General Stores Inc | n/a | $225.53 | $322.19 | n/a | New report filed | earnings press release (8-K) filed 2026-12-08 16:30; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-08 16:37 EST |
+| NTB | Bank of NT Butterfield & Son Ltd | $52.53 | n/a | n/a | n/a | Insider bought shares after a drop | Lynch Mark T (director) bought 2,000 shares on the open market at about $52.50, $105,000 in all, on 2026-12-04; the stock is 18% below its 52-week high of $64.17 | Daily watch email | filings | 2026-12-08 19:13 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -162,6 +163,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-07 20:30 EST, prices from 2026-12-07, 315 stocks checked, 62 flagged
 - Market-hours check (Finnhub quotes): 2026-12-08 16:17 EST, 317 stocks checked, 55 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-08 19:03 EST, 319 stocks checked, 14 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-08 19:13 EST, 319 stocks checked, 15 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
