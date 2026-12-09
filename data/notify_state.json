@@ -5231,11 +5231,80 @@
         },
         "tier": "watch"
       }
+    },
+    "VRTS|insider_buy_after_drop|0001385266-26-000010": {
+      "tier": "watch",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "emailed": null,
+      "flag": {
+        "ticker": "VRTS",
+        "name": "Virtus Investment Partners, Inc.",
+        "cik": 883237,
+        "price": 109.73,
+        "intrinsic_value": 280.76,
+        "buy_below": 196.53,
+        "vs_buy_below": -0.4417,
+        "discount_to_value": 0.6092,
+        "valuation_note": null,
+        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -7%, net income -31% vs a year earlier",
+        "report_warnings": [
+          "net income down 31% vs a year earlier (3 quarter(s) so far)"
+        ],
+        "quality": {
+          "years_of_data": 10,
+          "loss_years": 0,
+          "avg_roe_5y": 0.1854,
+          "negative_fcf_years": null,
+          "debt_to_earnings": null,
+          "growth_used": 0.05,
+          "rules": "financial (broker)",
+          "book_value_growth": 0.1257,
+          "equity_to_assets": 0.2177,
+          "moat": {
+            "score": 69,
+            "label": "moderate",
+            "parts": {
+              "roe_level": 0.636,
+              "roe_consistency": 0.7,
+              "profit_steadiness": 0.778
+            },
+            "median_roe": 0.1436,
+            "gross_margin_spread": null,
+            "missing": [
+              "margin_stability"
+            ],
+            "financial_rules": true
+          },
+          "buffett_warnings": []
+        },
+        "timestamp": "2026-12-09 17:06 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "MORRIS W HOWARD (director) bought 2,037 shares on the open market at about $110.95, $226,000 in all, on 2026-12-07; the stock is 38% below its 52-week high of $175.66",
+        "key_suffix": "0001385266-26-000010",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/883237/000138526626000010/0001385266-26-000010-index.htm",
+        "insider": {
+          "shares": 2036.913,
+          "value": 226000.22,
+          "avg_price": 110.95,
+          "first_date": "2026-12-07",
+          "last_date": "2026-12-07",
+          "owners": [
+            "MORRIS W HOWARD"
+          ],
+          "roles": [
+            "director"
+          ]
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
     "NVDA|new_report|0001045810-26-000101",
-    "ETD|insider_buy_after_drop|0001437749-26-039265"
+    "ETD|insider_buy_after_drop|0001437749-26-039265",
+    "VRTS|insider_buy_after_drop|0001385266-26-000010"
   ],
   "last_watch_email": "2026-12-09",
   "last_watch_slot": "2026-12-09 16:30"

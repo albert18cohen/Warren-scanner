@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-09 16:56 EST
+Last updated: 2026-12-09 17:06 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -30,6 +30,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | LEN | Lennar Corporation | $79.22 | $153.34 | $219.06 | +63.8% | At or below buy-below price | trading at $79.22, at or below buy-below $153.34 | Emailed right away | intraday | 2026-12-09 16:16 EST |
 | LULU | lululemon athletica inc. | $99.64 | $186.28 | $266.11 | +62.6% | At or below buy-below price | trading at $99.64, at or below buy-below $186.28 | Emailed right away | intraday | 2026-12-09 16:16 EST |
 | VRTS | Virtus Investment Partners, Inc. | $109.73 | $196.53 | $280.76 | +60.9% | At or below buy-below price | closed at $109.73, at or below buy-below $196.53 | Emailed right away | nightly | 2026-12-08 20:23 EST |
+| VRTS | Virtus Investment Partners, Inc. | $109.73 | $196.53 | $280.76 | +60.9% | Insider bought shares after a drop | MORRIS W HOWARD (director) bought 2,037 shares on the open market at about $110.95, $226,000 in all, on 2026-12-07; the stock is 38% below its 52-week high of $175.66 | Daily watch email | filings | 2026-12-09 17:06 EST |
 | LFVN | LifeVantage Corp | $3.71 | $6.63 | $9.47 | +60.8% | Down sharply over about a month | closed -28.9% vs $5.22 about a month earlier | Sunday digest | nightly | 2026-12-08 20:23 EST |
 | LFVN | LifeVantage Corp | $3.71 | $6.63 | $9.47 | +60.8% | At or below buy-below price | closed at $3.71, at or below buy-below $6.63 | Emailed right away | nightly | 2026-12-08 20:23 EST |
 | VRTS | Virtus Investment Partners, Inc. | $112.41 | $196.53 | $280.76 | +60.0% | At or below buy-below price | trading at $112.41, at or below buy-below $196.53 | Emailed right away | intraday | 2026-12-09 16:16 EST |
@@ -165,6 +166,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-08 20:23 EST, prices from 2026-12-08, 315 stocks checked, 61 flagged
 - Market-hours check (Finnhub quotes): 2026-12-09 16:16 EST, 317 stocks checked, 53 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-09 16:56 EST, 319 stocks checked, 20 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-09 17:06 EST, 319 stocks checked, 21 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
