@@ -5492,14 +5492,11 @@
       "week52_high": 41.79,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-K for the period ending 2026-07-31 (filed 2026-09-29): full year revenue +0%, net income -4% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-09): year to date revenue +5%, net income -19% vs a year earlier",
         "warnings": [],
-        "form": "10-K",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-29",
-        "accession": "0001193125-26-405731",
-        "ttm_net_income": 1484270000,
-        "ttm_revenue": 4666209000
+        "seen": "2026-12-09 17:16 EST",
+        "accession": "0001193125-26-492197",
+        "form": "10-Q"
       },
       "sic": 5500,
       "sic_description": "Retail-Auto Dealers & Gasoline Stations",
@@ -5567,7 +5564,8 @@
         "2024": 961574000.0,
         "2025": 1230760000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000900075&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000900075&type=10-K",
+      "valued_from": "10-Q filed 2026-12-09 17:16 EST"
     },
     {
       "ticker": "CRAI",

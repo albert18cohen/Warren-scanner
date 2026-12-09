@@ -5299,12 +5299,65 @@
         },
         "tier": "watch"
       }
+    },
+    "CPRT|new_report|0001193125-26-492197": {
+      "tier": "watch",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "emailed": null,
+      "flag": {
+        "ticker": "CPRT",
+        "name": "Copart Inc",
+        "cik": 900075,
+        "price": null,
+        "intrinsic_value": 23.3,
+        "buy_below": 16.31,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-09 17:16 EST",
+        "source": "filings",
+        "key_suffix": "0001193125-26-492197",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/900075/000119312526492197/0001193125-26-492197-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-Q for the period ending 2026-10-31 (filed 2026-12-09): year to date revenue +5%, net income -19% vs a year earlier",
+        "quarterly": {
+          "form": "10-Q",
+          "fiscal_year": 2027,
+          "fiscal_period": "Q1",
+          "period_end": "2026-10-31",
+          "filed": "2026-12-09",
+          "accession": "0001193125-26-492197",
+          "ytd_days": 91,
+          "metrics": {
+            "net_income": {
+              "ytd": 326992000,
+              "ytd_prior": 403714000,
+              "change": -0.19,
+              "ttm": 1407548000
+            },
+            "revenue": {
+              "ytd": 1210944000,
+              "ytd_prior": 1155030000,
+              "change": 0.0484,
+              "ttm": 4722123000
+            },
+            "operating_cash_flow": {
+              "ytd": 428055000,
+              "ytd_prior": 535253000,
+              "change": -0.2003,
+              "ttm": 1497294000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
     "NVDA|new_report|0001045810-26-000101",
     "ETD|insider_buy_after_drop|0001437749-26-039265",
-    "VRTS|insider_buy_after_drop|0001385266-26-000010"
+    "VRTS|insider_buy_after_drop|0001385266-26-000010",
+    "CPRT|new_report|0001193125-26-492197"
   ],
   "last_watch_email": "2026-12-09",
   "last_watch_slot": "2026-12-09 16:30"

@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-09 17:06 EST
+Last updated: 2026-12-09 17:16 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -146,6 +146,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | ADBE | Adobe Inc | n/a | $314.99 | $449.99 | n/a | New report filed | earnings press release (8-K) filed 2026-12-09 16:05; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-09 16:11 EST |
 | AVGO | Broadcom Inc | n/a | $66.59 | $95.13 | n/a | New report filed | earnings press release (8-K) filed 2026-12-09 16:17; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-09 16:21 EST |
 | NVDA | NVIDIA Corporation | n/a | $38.06 | $54.37 | n/a | New report filed | 10-Q for the period ending 2026-10-25 (filed 2026-12-09): year to date revenue +99%, net income +138% vs a year earlier | Daily watch email | filings | 2026-12-09 16:46 EST |
+| CPRT | Copart Inc | n/a | $16.31 | $23.30 | n/a | New report filed | 10-Q for the period ending 2026-10-31 (filed 2026-12-09): year to date revenue +5%, net income -19% vs a year earlier | Daily watch email | filings | 2026-12-09 17:16 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -166,6 +167,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-08 20:23 EST, prices from 2026-12-08, 315 stocks checked, 61 flagged
 - Market-hours check (Finnhub quotes): 2026-12-09 16:16 EST, 317 stocks checked, 53 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-09 17:06 EST, 319 stocks checked, 21 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-09 17:16 EST, 319 stocks checked, 22 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
