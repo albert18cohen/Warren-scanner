@@ -5351,13 +5351,80 @@
         },
         "tier": "watch"
       }
+    },
+    "IESC|insider_buy_after_drop|0002039454-26-000007": {
+      "tier": "watch",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "emailed": null,
+      "flag": {
+        "ticker": "IESC",
+        "name": "IES Holdings Inc",
+        "cik": 1048268,
+        "price": 183.97,
+        "intrinsic_value": 95.95,
+        "buy_below": 67.16,
+        "vs_buy_below": 1.7393,
+        "discount_to_value": -0.9174,
+        "valuation_note": null,
+        "latest_report": "10-K for the period ending 2026-09-30 (filed 2026-11-20): full year revenue +33%, net income +75% vs a year earlier",
+        "report_warnings": [],
+        "quality": {
+          "years_of_data": 10,
+          "loss_years": 1,
+          "avg_roe_5y": 0.231,
+          "negative_fcf_years": 1,
+          "debt_to_earnings": 0.0,
+          "growth_used": 0.08,
+          "rules": "ordinary",
+          "book_value_growth": null,
+          "equity_to_assets": null,
+          "moat": {
+            "score": 62,
+            "label": "moderate",
+            "parts": {
+              "roe_level": 0.426,
+              "roe_consistency": 0.5,
+              "margin_stability": 0.762,
+              "profit_steadiness": 0.667,
+              "fcf_steadiness": 0.9
+            },
+            "median_roe": 0.1639,
+            "gross_margin_spread": 0.0314,
+            "missing": [],
+            "financial_rules": false
+          },
+          "buffett_warnings": []
+        },
+        "timestamp": "2026-12-09 17:26 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "Fouts John Louis (director) bought 2,500 shares on the open market at about $187.39, $468,475 in all, on 2026-12-07; the stock is 55% below its 52-week high of $408.25",
+        "key_suffix": "0002039454-26-000007",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000007/0002039454-26-000007-index.htm",
+        "insider": {
+          "shares": 2500.0,
+          "value": 468475.0,
+          "avg_price": 187.39,
+          "first_date": "2026-12-07",
+          "last_date": "2026-12-07",
+          "owners": [
+            "Fouts John Louis"
+          ],
+          "roles": [
+            "director"
+          ]
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
     "NVDA|new_report|0001045810-26-000101",
     "ETD|insider_buy_after_drop|0001437749-26-039265",
     "VRTS|insider_buy_after_drop|0001385266-26-000010",
-    "CPRT|new_report|0001193125-26-492197"
+    "CPRT|new_report|0001193125-26-492197",
+    "IESC|insider_buy_after_drop|0002039454-26-000007"
   ],
   "last_watch_email": "2026-12-09",
   "last_watch_slot": "2026-12-09 16:30"

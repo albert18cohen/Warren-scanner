@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-09 17:16 EST
+Last updated: 2026-12-09 17:26 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -130,6 +130,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | WSM | Williams-Sonoma Inc | $187.80 | $155.54 | $222.20 | +15.5% | Down sharply over about a month | closed -26.1% vs $254.06 about a month earlier | Daily watch email | nightly | 2026-12-08 20:23 EST |
 | CCB | Coastal Financial Corp (EVERETT) | $36.06 | $27.19 | $38.85 | +7.2% | Insider bought shares after a drop | HOVDE STEVEN D (director, 10% owner) bought 3,313 shares on the open market at about $36.00, $119,268 in all, on 2026-12-07; the stock is 70% below its 52-week high of $120.05 | Daily watch email | filings | 2026-12-08 19:33 EST |
 | SNEX | StoneX Group Inc | $37.40 | $19.88 | $28.40 | -31.7% | Down sharply over about a month | closed -31.1% vs $54.31 about a month earlier | Daily watch email | nightly | 2026-12-08 20:23 EST |
+| IESC | IES Holdings Inc | $183.97 | $67.16 | $95.95 | -91.7% | Insider bought shares after a drop | Fouts John Louis (director) bought 2,500 shares on the open market at about $187.39, $468,475 in all, on 2026-12-07; the stock is 55% below its 52-week high of $408.25 | Daily watch email | filings | 2026-12-09 17:26 EST |
 | NVDA | NVIDIA Corporation | $129.86 | $38.06 | $54.37 | -138.8% | Down sharply over about a month | closed -30.4% vs $186.64 about a month earlier | Daily watch email | nightly | 2026-12-08 20:23 EST |
 | ROST | Ross Stores Inc | n/a | $65.23 | $93.18 | n/a | New report filed | 10-Q for the period ending 2026-08-01 (filed 2026-09-01): year to date revenue +17%, net income +52% vs a year earlier | Daily watch email | filings | 2026-12-07 17:49 EST |
 | BRC | Brady Corporation | n/a | $43.57 | $62.25 | n/a | New report filed | earnings press release (8-K) filed 2026-12-08 07:08; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-08 07:15 EST |
@@ -167,6 +168,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-08 20:23 EST, prices from 2026-12-08, 315 stocks checked, 61 flagged
 - Market-hours check (Finnhub quotes): 2026-12-09 16:16 EST, 317 stocks checked, 53 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-09 17:16 EST, 319 stocks checked, 22 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-09 17:26 EST, 319 stocks checked, 23 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.
