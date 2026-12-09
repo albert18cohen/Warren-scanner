@@ -190,7 +190,7 @@ def test_moat_score():
                  "operating_cash_flow": [50, -10, 60, -20, 40, 10, 30, -5, 20, 10][i]}
              for i, y in enumerate(years)}
     m2 = moat.moat_score(bumpy, years)
-    assert m2["label"] == "weak" and m2["score"] < 30
+    assert m2["label"] == "weak" and m2["score"] < 40
     assert "weak on" in moat.describe(m2)
     no_margin = {y: {k: v for k, v in d.items() if k != "gross_profit"} for y, d in great.items()}
     m3 = moat.moat_score(no_margin, years)

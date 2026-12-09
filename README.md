@@ -12,11 +12,14 @@ starting points for research, not recommendations.
 
 ## What each job does
 
-**Job 1: weekly quality grading** (Sunday about 10 PM New York time)
+**Job 1: quality grading** (every night about 10:15 PM New York time, after the watcher
+stops; Sunday night's run also sends the weekly digest)
 Downloads about 10 years of yearly numbers for every US public company from the
 SEC (net income, revenue, operating cash flow, capital spending, shareholders'
-equity, long-term debt). A company makes the **quality list** only if it passes
-all of these (each number can be changed in `settings.toml`):
+equity, long-term debt, operating income, dividends, buybacks, diluted share count and
+the market value on each 10-K's cover page). Because it runs every night, a company that
+starts to qualify joins the list within a day. A company makes the **quality list** only
+if it passes all of these (each number can be changed in `settings.toml`):
 
 - At least 8 years of data, and lost money in no more than 1 year.
 - Average return on equity above 15% over the last 5 years.
@@ -24,6 +27,30 @@ all of these (each number can be changed in `settings.toml`):
 - Long-term debt no more than 4 times the latest year's net income.
 - Earnings growing: the latest 3-year average is above the earliest 3-year average.
 - Latest yearly revenue of at least $100 million (skips shell companies).
+- **Honest earnings:** over the 10 years, cash from operations is at least 80% of
+  reported net income (profits that turn into cash, not just accounting entries).
+- **Light spending:** over the 10 years, capital spending takes at most 70% of cash
+  from operations, so most of what the business earns is left over.
+- **Share count:** the diluted share count grows by no more than 2% a year on average
+  (flat or shrinking from buybacks passes). SEC doesn't restate older years for later
+  stock splits, so a one-year jump of more than 40% is treated as a split and skipped.
+
+Two more of Buffett's tests are **signals**, shown with each stock but never a reason to
+drop it, because Buffett weighs them with judgment:
+
+- **The $1 test:** over the last 5 years, did each $1 of retained earnings (net income
+  minus dividends and buybacks) add at least $1 of market value? Market value here is
+  the "public float" from each 10-K's cover page (stock held by outside investors),
+  the only market-value history in SEC's free data, so it's an approximation: it leaves
+  out insiders' shares and moves with the market.
+- **Steady margins:** a warning if the operating margin swings by more than 5 points
+  from year to year or the latest 3 years average 25% below the earliest 3 (pricing
+  power fading). Companies that don't report operating income use the net margin.
+
+Missing data never fails a company on these five; it shows as "no data". Each stock's
+results are in `buffett_checks` in `data/quality_list.json`, and any signal that came out
+"worth a look" appears in its emails. The list also records how many companies the three
+newer pass/fail tests kept off it (`newer_tests`).
 
 For each company that passes, it gets the share count, industry and 52-week high
 from Finnhub and estimates a conservative **intrinsic value per share**:
@@ -43,8 +70,10 @@ least 3% a year; owners' equity at least 8% of assets for a bank, 15% for an ins
 intrinsic value is more conservative, because their earnings are leveraged: the middle
 of the last 3 years' net income (so a one-time gain doesn't count), growth capped at
 5%, and a 12% return demanded. That puts the buy-below price at roughly 6.5 to 9 times
-earnings. Their moat footprint uses lower return-on-equity bars and leaves
-out free cash flow. REITs still go to Warren to value.
+earnings. They also take the share-count test and the $1 test, but not the honest-earnings,
+light-spending or margin tests, which don't fit their accounts. Their moat footprint uses
+lower return-on-equity bars and leaves out free cash flow, capital spending and margins.
+REITs still go to Warren to value.
 
 It also reads each company's latest quarterly report (10-Q or 10-K) to show how this
 year to date compares with a year earlier, with a warning if net income fell 25% or
@@ -102,7 +131,9 @@ so each run stops itself in time and the next scheduled one carries on.
      stocks within 10% of their buy-below price, new reports, insiders buying, and
      Berkshire buying a quality-list stock.
   3. **Everything else** goes in the **Sunday digest** (DIGEST.md plus one email):
-     who joined or left the quality list, what's closest to buy-below, everything flagged.
+     who joined or left the quality list since last Sunday's digest, what's closest to
+     buy-below, everything flagged. The list is regraded every night, but only Sunday
+     night's grading writes the digest and emails it, once a week.
 
   Each email has a short block per stock: price, buy-below, how far above or below it,
   why it was flagged in a plain sentence, its key quality numbers, its moat footprint,
@@ -111,13 +142,15 @@ so each run stops itself in time and the next scheduled one carries on.
   you hear about it again. If one email lists many stocks at once, it says so, because
   with Buffett's approach that should be rare.
 - **Health checks**: a broken data feed must never look like "no alerts". If SEC returns
-  numbers for too few companies, the quality list would shrink by more than 60% in a
-  week, Massive returns prices for fewer than 3,000 stocks, Finnhub answers for less
-  than half the list, or the nightly prices or weekly list go stale, the scanner keeps
+  numbers for too few companies, the quality list would shrink by more than 60% from one
+  night's grading to the next, Massive returns prices for fewer than 3,000 stocks, Finnhub
+  answers for less than half the list, the nightly prices go stale, or the list hasn't been
+  regraded for 3 days, the scanner keeps
   the previous results and sends one "Scanner problem" email until it works again.
 - **Moat footprint** (0-100, in each email and in data/quality_list.json): a
   numbers-only proxy built from SEC data (return on equity level and consistency,
-  gross-margin steadiness, how rarely profits fall hard, steady free cash flow).
+  gross- and operating-margin steadiness, how rarely profits fall hard, steady free cash
+  flow, light capital spending).
   It hints at a moat; judging the real moat is Warren's job.
 
 ## Changing settings
@@ -127,14 +160,15 @@ On GitHub: open `settings.toml`, click the pencil icon, change a number, then cl
 **Commit changes**. The next run uses the new value. Percentages are written as
 decimals: `0.15` means 15%.
 
-Grading thresholds take effect at the next weekly run (or run it by hand, below).
+Grading thresholds take effect at the next nightly grading (or run it by hand, below).
 
 ## Running a job by hand
 
 1. Open the repository on GitHub and click the **Actions** tab.
 2. Click **Warren scanner** on the left.
 3. Click **Run workflow** (on the right), choose the job, and click the green **Run workflow** button.
-   - `weekly` rebuilds the quality list (takes about 10 to 30 minutes).
+   - `weekly` regrades the quality list now, the same grading that runs every night
+     (takes about 10 to 30 minutes). Run by hand on a weekday it doesn't send the digest.
    - `nightly` checks the last closing prices.
    - `intraday` checks live quotes. Run by hand, it works even when the market is closed.
    - `tests` checks the math with sample data.
@@ -148,7 +182,7 @@ Grading thresholds take effect at the next weekly run (or run it by hand, below)
 | SEC EDGAR | 10 years of financials, every company | 10 requests/second, name and email required | 4 per second |
 | Finnhub | live quotes, share counts, industry, 52-week high | 60 calls/minute | 55 per minute |
 | Massive (formerly Polygon.io) | every US stock's daily close in one call | 5 calls/minute, end-of-day only, 2 years of history | 4 per minute, 3 calls a night |
-| GitHub Actions | runs the jobs | unlimited minutes for public repositories | about 1.5 to 2.5 hours a week |
+| GitHub Actions | runs the jobs | unlimited minutes for public repositories | the weekday watcher, plus about 10 to 30 minutes of grading a night |
 
 Failed requests are retried politely (waiting longer each time). If one source
 fails, the run logs it and carries on with the rest.
@@ -175,6 +209,12 @@ fails, the run logs it and carries on with the rest.
 - **Bad SEC data is skipped.** A company whose net income is more than twice its revenue
   in any year has a units error in SEC's data and isn't graded. Each year's return on
   equity counts as at most 100% in the average.
+- **Buffett's newer tests use the best free data, not perfect data.** Market value for
+  the $1 test is the public float (outside investors' shares only, measured mid fiscal
+  year). Share counts aren't restated for old splits, so big one-year jumps are skipped
+  as splits; a genuine 40%+ dilution in one year (a big all-stock deal) is skipped too.
+  Dividends or buybacks filed under an unusual label count as zero, which makes the $1
+  test stricter, not looser.
 - **Intrinsic value is a rough, mechanical estimate.** It ignores cash and debt on the
   balance sheet and knows nothing about the business's moat. That's Warren's job.
 - **Timing.** GitHub's schedules use UTC and can start 5 to 30 minutes late, and
@@ -186,7 +226,7 @@ fails, the run logs it and carries on with the rest.
 - **Surprise market closures** (like a national day of mourning) aren't known in
   advance: add the date to `extra_closed_days` in `settings.toml`.
 - GitHub pauses schedules in a repository with no activity for 60 days. The scanner's
-  own weekly save counts as activity, so this shouldn't happen while it's running.
+  own nightly saves count as activity, so this shouldn't happen while it's running.
 
 ## Files
 

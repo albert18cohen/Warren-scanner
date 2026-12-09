@@ -14,7 +14,7 @@ from __future__ import annotations
 
 from statistics import mean, median
 
-from .grading import Grade, series
+from .grading import Grade, buffett_checks, series
 from .valuation import Valuation, dcf_value, historical_growth
 
 
@@ -84,6 +84,13 @@ def grade_financial(history: dict, years: list[int], kind: str, q: dict, f: dict
     early, late = mean(ordered[:n]), mean(ordered[-n:])
     if late <= early:
         fail("growth", "earnings are not growing (latest 3-year average not above earliest)")
+
+    # Buffett's extra tests that fit a bank or insurer: the share count (hard) and the $1
+    # test (signal). Cash-conversion, capital-spending and margin tests don't apply.
+    checks, hard = buffett_checks(history, years, q, financial=True)
+    m["buffett_checks"] = checks
+    for code, text in hard:
+        fail(code, text)
 
     latest = max(ni)
     m.update(latest_year=latest, latest_net_income=ni[latest], negative_fcf_years=None,

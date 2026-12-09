@@ -130,6 +130,8 @@ def _quality_line(q: dict | None) -> str:
     if q.get("equity_to_assets") is not None:
         parts.append(f"owners' equity {q['equity_to_assets']:.0%} of assets")
     line = ", ".join(parts)
+    if q.get("buffett_warnings"):
+        line += ". Worth a look: " + "; ".join(q["buffett_warnings"])
     rules = q.get("rules") or ""
     if rules.startswith("financial"):
         kind = rules[rules.find("(") + 1:-1] if "(" in rules else "financial company"

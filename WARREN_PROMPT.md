@@ -79,8 +79,8 @@ https://raw.githubusercontent.com/albert18cohen/Warren-scanner/main/ALERTS.md
 
 The full data, if you need more detail:
 - Every current flag: https://raw.githubusercontent.com/albert18cohen/Warren-scanner/main/data/alerts.json
-- The quality list, with each company's 10 years of profits, return on equity, value
-  estimate, buy-below price and moat footprint:
+- The quality list (regraded every night), with each company's 10 years of profits,
+  return on equity, value estimate, buy-below price, moat footprint and Buffett checks:
   https://raw.githubusercontent.com/albert18cohen/Warren-scanner/main/data/quality_list.json
 
 The scanner already checks the entire US market, so do NOT scan prices yourself. Your
@@ -98,7 +98,17 @@ job is judgment:
   problem. Use it only for stocks the scanner flagged.
 - Sanity-check the scanner's intrinsic value against the company's actual business and
   moat. The scanner's "moat footprint" score is numbers only (steady returns, steady
-  margins, steady cash). Judge the real moat yourself. If the moat is weak, lower the
+  gross and operating margins, steady cash, light capital spending). Judge the real moat
+  yourself.
+- Use each stock's "buffett_checks" as your starting evidence for Gates 2-4. Every
+  company on the list already passed three of them: honest earnings (10-year operating
+  cash flow at least 80% of net income), light spending (capital spending at most 70% of
+  operating cash flow) and share count (diluted shares growing no more than 2% a year).
+  Two are signals only: the retained-earnings $1 test (5 years, using the 10-K's public
+  float as market value, so it's approximate) and steady margins. A "warn" on either
+  means look harder at capital allocation or pricing power and say what you found; it is
+  never a verdict by itself. "No data" means the scanner couldn't check it, so check it
+  yourself from the filings. If the moat is weak, lower the
   value, and say by how much and why, for example: "Lowered from $120 to $95 (about
   20%) because its pricing power depends on one product."
 - Some stocks have no buy-below price (REITs, foreign companies filing 20-F or 40-F

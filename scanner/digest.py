@@ -1,14 +1,17 @@
 """The Sunday digest: DIGEST.md plus ONE email with everything that didn't need an
-email during the week. Written after the weekly grading."""
+email during the week. Written after Sunday night's grading (the list is regraded every
+night; the digest compares it with the list in last Sunday's digest)."""
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import notify
 from .flags import REASON_TEXT
 from .market_calendar import NY
-from .storage import read_json
+from .storage import read_json, write_json
+
+STATE = "digest_state.json"
 
 
 def _money(v) -> str:
@@ -38,7 +41,7 @@ def build(data_dir: Path, quality: dict, previous: dict, now: datetime, settings
     st = notify.load_state(data_dir)
     active = sorted(st["active"].values(), key=lambda e: (e["tier"], e["flag"]["ticker"]))
 
-    md = ["# Warren weekly digest", "", f"Written {stamp}, after the weekly grading.", "",
+    md = ["# Warren weekly digest", "", f"Written {stamp}, after Sunday night's grading.", "",
           "Research flags from a mechanical screen, not recommendations to buy.", "",
           "## Quality list", "",
           f"{quality.get('count', 0)} companies passed out of {quality.get('companies_graded', 0)} graded "
@@ -78,7 +81,7 @@ def build(data_dir: Path, quality: dict, previous: dict, now: datetime, settings
         md += [""] + bl[:-1]
     problems = quality.get("problems") or []
     md += ["", "## Scanner health", "",
-           f"Weekly grading reported {len(problems)} problems." if problems else "No problems reported."]
+           f"Tonight's grading reported {len(problems)} problems." if problems else "No problems reported."]
     md.append("")
     text = "\n".join(md)
 
@@ -89,12 +92,39 @@ def build(data_dir: Path, quality: dict, previous: dict, now: datetime, settings
     return text, title, body
 
 
+def digest_sunday(now: datetime):
+    """The Sunday this run's digest belongs to, or None if it isn't digest time. Sunday
+    night's grading sometimes starts after midnight, so early Monday still counts."""
+    local = now.astimezone(NY)
+    if local.weekday() == 6:
+        return local.date()
+    if local.weekday() == 0 and local.hour < 6:
+        return local.date() - timedelta(days=1)
+    return None
+
+
 def write_and_send(root: Path, data_dir: Path, quality: dict, previous: dict, now: datetime,
                    settings: dict) -> bool | None:
-    md, title, body = build(data_dir, quality, previous, now, settings)
-    (root / "DIGEST.md").write_text(md, encoding="utf-8")
-    # Only the Sunday-night run emails it; a weekly run started by hand on another day
-    # just refreshes DIGEST.md.
-    if not settings["alerts"]["weekly_digest"] or now.astimezone(NY).weekday() != 6:
+    """Only Sunday night's grading writes DIGEST.md and emails it, once per week. The
+    other nights' gradings leave the digest alone, so nothing is emailed twice."""
+    sunday = digest_sunday(now)
+    if sunday is None:
         return None
-    return notify._send(title, body, settings)
+    state = read_json(data_dir / STATE, {})
+    week = sunday.isoformat()
+    if state.get("week_of") == week:
+        baseline = state.get("baseline")          # a rerun this Sunday: same comparison
+    else:
+        baseline = state.get("tickers")           # the list in last Sunday's digest
+    if baseline is None:                          # first digest since nightly grading began
+        baseline = [s["ticker"] for s in previous.get("stocks", [])] if previous.get("stocks") else []
+    md, title, body = build(data_dir, quality, {"stocks": [{"ticker": t} for t in baseline]}, now, settings)
+    (root / "DIGEST.md").write_text(md, encoding="utf-8")
+    already = state.get("week_of") == week and state.get("emailed")
+    sent = None
+    if settings["alerts"]["weekly_digest"] and not already:
+        sent = notify._send(title, body, settings)
+    write_json(data_dir / STATE, {"week_of": week, "baseline": baseline,
+                                  "tickers": sorted(s["ticker"] for s in quality.get("stocks", [])),
+                                  "emailed": bool(already or sent)})
+    return sent

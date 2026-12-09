@@ -18,7 +18,7 @@ log = get_logger()
 
 # Ordinary tests a bank or insurer may fail without that meaning anything: cash flow and
 # debt work differently for them, and their return-on-equity bar is set separately.
-FINANCIAL_EXCUSED = {"fcf", "fcf_data", "debt", "roe"}
+FINANCIAL_EXCUSED = {"fcf", "fcf_data", "debt", "roe"} | grading.NOT_FOR_FINANCIALS
 
 
 class JobFailed(Exception):
@@ -32,6 +32,8 @@ def latest_complete_fiscal_year(now: datetime) -> int:
 
 
 # --------------------------------------------------------------------------- Job 1
+# Quality grading. It runs every night (the name "weekly" is kept so existing settings,
+# buttons and saved state keep working); the Sunday-night run also writes the digest.
 def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, now: datetime,
                problems: Problems) -> dict:
     from . import sec   # local import keeps the pure modules import-light for tests
@@ -39,7 +41,7 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
     q, v = settings["quality"], settings["valuation"]
     latest = latest_complete_fiscal_year(now)
     years = list(range(latest - q["years_of_history"] + 1, latest + 1))
-    log.info("Weekly grading: fiscal years %d-%d", years[0], years[-1])
+    log.info("Quality grading: fiscal years %d-%d", years[0], years[-1])
 
     try:
         tickers = sec.ticker_map(sec_client)
@@ -50,18 +52,21 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
     missing_critical = [m for m in sec.CRITICAL if m in history.failed_metrics]
     if missing_critical:
         raise JobFailed(f"SEC data unavailable for {', '.join(missing_critical)}; "
-                        "keeping last week's quality list")
+                        "keeping the previous quality list")
     h = settings["health"]
     ni_counts = {y: sum(1 for c in history.companies.values() if "net_income" in c.get(y, {})) for y in years}
     thin = [y for y, n in ni_counts.items() if n < h["min_companies_per_year"]]
     if len(thin) > len(years) // 2:
         raise JobFailed(f"SEC returned net income for too few companies in {len(thin)} of {len(years)} years "
-                        f"(fewest: {min(ni_counts.values())}); keeping last week's quality list")
+                        f"(fewest: {min(ni_counts.values())}); keeping the previous quality list")
     for y in thin:
         problems.add(f"SEC returned net income for only {ni_counts[y]} companies for {y}")
 
     fin = settings.get("financials", {})
     passed, near_misses, graded, fin_candidates = [], [], 0, []
+    # Companies that failed ONLY Buffett's newer hard tests (cash, spending, share count),
+    # to count how much those tests change the list.
+    extra_only: dict[int, list[str]] = {}
     for cik, company in history.companies.items():
         if cik not in tickers:
             continue          # no longer trades under a ticker SEC knows
@@ -71,6 +76,8 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
         if g.passed:
             passed.append((cik, g))
         else:
+            if g.codes and set(g.codes) <= grading.EXTRA_CODES:
+                extra_only[cik] = list(g.codes)
             # Banks and insurers fail the cash-flow and debt tests by nature; if those are
             # the ONLY failures, check whether it's a financial company and grade it on
             # its own rules below.
@@ -95,11 +102,24 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
             if fg.passed:
                 final.append((cik, fg))
                 fin_passed += 1
+            elif fg.codes and set(fg.codes) <= grading.EXTRA_CODES:
+                extra_only[cik] = list(fg.codes)
+            else:
+                extra_only.pop(cik, None)
         elif g.passed:
             final.append((cik, g))
     passed = final
     log.info("%d banks/insurers/brokers passed their own rules; %d on the list in all",
              fin_passed, len(passed))
+    on_list = {cik for cik, _ in passed}
+    removed_by: dict[str, int] = {}
+    for cik, cs in extra_only.items():
+        if cik not in on_list:
+            for c in cs:
+                removed_by[c] = removed_by.get(c, 0) + 1
+    removed = sum(1 for cik in extra_only if cik not in on_list)
+    log.info("Buffett's newer hard tests kept %d companies off the list (%s)", removed,
+             ", ".join(f"{k}: {v}" for k, v in sorted(removed_by.items())) or "none")
 
     shares_fallback = None
     stocks = []
@@ -200,6 +220,7 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
                 "equity_to_assets": m.get("equity_to_assets"),
                 "good_roe_years": m.get("good_roe_years"),
             },
+            "buffett_checks": m.get("buffett_checks"),
             "net_income_by_year": m["net_income_by_year"],
             "fcf_by_year": m["fcf_by_year"],
             "sec_filings": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik:010d}&type=10-K",
@@ -213,6 +234,10 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
         "companies_with_ticker": sum(1 for c in history.companies if c in tickers),
         "companies_graded": graded,
         "count": len(stocks),
+        # How many companies passed every older test but failed one of Buffett's newer hard
+        # tests (honest earnings = accruals, light spending = capex_heavy, share count = dilution).
+        "newer_tests": {"kept_off_list": removed, "by_test": removed_by,
+                        "list_size_without_them": len(stocks) + removed},
         "settings": {"quality": q, "valuation": v},
         "problems": problems.items[:50],
         "stocks": stocks,
@@ -220,8 +245,8 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
     previous = read_json(data_dir / "quality_list.json", {})
     before = previous.get("count") or 0
     if before >= 20 and len(stocks) < before * (1 - settings["health"]["max_quality_list_drop"]):
-        raise JobFailed(f"The quality list would shrink from {before} to {len(stocks)} companies in one week, "
-                        "which usually means missing data; keeping last week's list. If it's real, "
+        raise JobFailed(f"The quality list would shrink from {before} to {len(stocks)} companies since the last "
+                        "grading, which usually means missing data; keeping the previous list. If it's real, "
                         "raise max_quality_list_drop in settings.toml and run the weekly job again.")
     write_json(data_dir / "quality_list.json", out)
     write_json(data_dir / "near_misses.json",
@@ -522,7 +547,7 @@ def check_staleness(settings: dict, data_dir: Path, now: datetime) -> list[str]:
     if pd and pd < oldest_ok.isoformat():
         found.append(("nightly-prices", f"the nightly check's latest prices are from {pd}"))
     gen = read_json(data_dir / "quality_list.json", {}).get("generated_at", "")
-    if gen and gen[:10] < (today - timedelta(days=9)).isoformat():
+    if gen and gen[:10] < (today - timedelta(days=settings["health"].get("stale_list_after_days", 3))).isoformat():
         found.append(("weekly-list", f"the quality list was last graded {gen[:10]}"))
     for job, msg in found:
         notify.health_failed(data_dir, job, msg + ", so it hasn't been refreshed on schedule", now, settings)

@@ -1,6 +1,6 @@
 """Run one scanner job:
 
-    python run.py weekly      # Job 1: grade the whole market (Sunday night)
+    python run.py weekly      # Job 1: grade the whole market (every night; Sunday's also sends the digest)
     python run.py nightly     # Job 2: whole-market drop check (about 1 AM New York)
     python run.py intraday    # Job 3: market-hours check (every 30 minutes)
     python run.py watch       # all day: new reports, live prices, nightly check, watch emails
@@ -58,7 +58,10 @@ def main(argv=None) -> int:
             result = jobs.run_weekly(settings, data_dir, ROOT, sec.make_client(ua, settings),
                                      finnhub_mod.make_client(fh_key, settings) if fh_key else None,
                                      now, problems)
-            headline = f"Weekly grading done: {result['count']} quality companies out of {result['companies_graded']} graded."
+            nt = result.get("newer_tests") or {}
+            headline = (f"Quality grading done: {result['count']} quality companies out of "
+                        f"{result['companies_graded']} graded ({nt.get('kept_off_list', 0)} more would pass "
+                        "without Buffett's newer cash, spending and share-count tests).")
         elif args.job == "nightly":
             key = secret("MASSIVE_API_KEY")
             if not key:

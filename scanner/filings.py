@@ -15,7 +15,7 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
-from . import grading, quarterly, valuation
+from . import financials, grading, quarterly, valuation
 from .http import HttpError
 from .log import Problems, get_logger
 from .market_calendar import NY
@@ -95,7 +95,13 @@ def reassess(stock: dict, facts: dict, settings: dict, years: list[int]) -> dict
     """Regrade and revalue one company from its newest structured data."""
     q, v = settings["quality"], settings["valuation"]
     hist = quarterly.annual_history(facts, years)
-    g = grading.grade_company(hist, years, q)
+    # Banks, insurers and brokers are regraded on their own rules, as in the nightly grading.
+    financial = str((stock.get("metrics") or {}).get("rules", "")).startswith("financial")
+    if financial:
+        g = financials.grade_financial(hist, years, stock.get("financial_kind") or "bank", q,
+                                       settings.get("financials", {}))
+    else:
+        g = grading.grade_company(hist, years, q)
     report = quarterly.latest_report(facts)
     res = {"report": report, "passed": g.passed, "failures": g.failures,
            "warnings": quarterly.deterioration(report, settings["quarterly"]),
@@ -103,7 +109,11 @@ def reassess(stock: dict, facts: dict, settings: dict, years: list[int]) -> dict
     if g.passed and stock.get("buy_below") and stock.get("shares_outstanding"):
         fcf = {int(y): x for y, x in g.metrics["fcf_by_year"].items()}
         ni = {int(y): x for y, x in g.metrics["net_income_by_year"].items()}
-        val = valuation.value_company(fcf, ni, stock["shares_outstanding"], v, q["growth_compare_years"])
+        if financial:
+            val = financials.value_financial(ni, stock["shares_outstanding"], v, settings["financials"],
+                                             q["growth_compare_years"])
+        else:
+            val = valuation.value_company(fcf, ni, stock["shares_outstanding"], v, q["growth_compare_years"])
         if val:
             res["intrinsic_value"], res["buy_below"] = val.intrinsic_value_per_share, val.buy_below
     return res

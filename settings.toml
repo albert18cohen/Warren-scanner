@@ -53,6 +53,40 @@ max_net_income_to_revenue = 2.0
 # Skip tiny companies: latest yearly revenue must be at least this many dollars.
 min_latest_revenue = 100000000
 
+# ---- Five more of Buffett's number tests --------------------------------------------
+# The first three are PASS/FAIL tests. The last two are SIGNALS: they're shown with each
+# stock (and in its moat footprint) but never knock a company off the list, because
+# Buffett weighs them with judgment rather than as hard rules. Missing data never fails
+# a company; it shows as "no data". Banks, insurers and brokers skip tests 1, 2 and 5.
+
+# 1. Honest earnings (pass/fail): over the 10 years, cash from operations must be at
+#    least this share of reported net income. Below it, profits aren't turning into cash.
+min_cash_to_earnings = 0.8
+
+# 2. Light spending (pass/fail): over the 10 years, capital spending may take at most this
+#    share of cash from operations (0.7 = 70%, so at least 30% is left over as real cash).
+max_capex_to_cash = 0.7
+
+# 3. Share count (pass/fail): the diluted share count may grow by at most this much a year
+#    on average. Shrinking or flat (buybacks) passes; steady dilution fails.
+max_share_growth = 0.02
+# SEC doesn't restate older years for later stock splits, so a one-year jump bigger than
+# this (up or down) is treated as a split and left out of the average.
+share_split_jump = 0.4
+
+# 4. The $1 test (signal): over this many years, each $1 of retained earnings (net income
+#    minus dividends and buybacks) should have added at least this much market value.
+#    Market value = the "public float" on each 10-K's cover page (stock held by outside
+#    investors), the only market-value history in SEC's free data.
+dollar_test_years = 5
+dollar_test_min = 1.0
+
+# 5. Steady margins (signal, a sign of pricing power): warn if the operating margin swings
+#    by more than this from year to year (standard deviation, in points)...
+max_margin_spread = 0.05
+# ...or if the latest 3-year average margin is this much below the earliest 3-year average.
+max_margin_decline = 0.25
+
 [valuation]
 # Owner earnings = average free cash flow over this many recent years.
 owner_earnings_years = 3
@@ -211,7 +245,9 @@ watch_email_times = ["12:00", "16:30"]
 # once it hasn't shown up for this many trading days; if it comes back after
 # that, you get emailed again.
 resolve_after_trading_days = 2
-# Send the Sunday digest (DIGEST.md plus one email) after the weekly grading.
+# Send the Sunday digest (DIGEST.md plus one email) after Sunday night's grading. The
+# quality list is regraded every night, but the digest stays weekly and compares the list
+# with the one in last Sunday's digest.
 weekly_digest = true
 # How many "closest to buy-below" stocks the digest lists.
 digest_closest = 10
@@ -220,9 +256,9 @@ digest_closest = 10
 # Checks that catch silent failures (a source returning almost nothing), so a
 # broken data feed never quietly turns into "no alerts". A failed check keeps the
 # previous results and sends one "scanner problem" email until it works again.
-# Weekly: each year should have net income for at least this many companies...
+# Quality grading: each year should have net income for at least this many companies...
 min_companies_per_year = 1000
-# ...and the quality list may not shrink by more than this share in one week.
+# ...and the quality list may not shrink by more than this share from one grading to the next.
 max_quality_list_drop = 0.6
 # Nightly: Massive should return prices for at least this many US stocks.
 min_massive_tickers = 3000
@@ -230,6 +266,8 @@ min_massive_tickers = 3000
 min_quote_share = 0.5
 # If the nightly check hasn't produced prices for this many trading days, email.
 stale_after_trading_days = 2
+# If the quality list hasn't been regraded for this many days (it's graded every night), email.
+stale_list_after_days = 3
 
 [limits]
 # Stay safely under each service's published limit.

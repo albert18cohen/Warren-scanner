@@ -6,7 +6,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-16-000101",
@@ -36,6 +36,15 @@
     "start": "2016-01-01"
    },
    {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 100000000,
+    "start": "2016-01-01"
+   },
+   {
     "accn": "0000000000-16-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -53,7 +62,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-17-000101",
@@ -83,6 +92,15 @@
     "start": "2017-01-01"
    },
    {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 108000000,
+    "start": "2017-01-01"
+   },
+   {
     "accn": "0000000000-17-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -100,7 +118,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-18-000101",
@@ -130,6 +148,15 @@
     "start": "2018-01-01"
    },
    {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 117000000,
+    "start": "2018-01-01"
+   },
+   {
     "accn": "0000000000-18-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -147,7 +174,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-19-000101",
@@ -177,6 +204,15 @@
     "start": "2019-01-01"
    },
    {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 126000000,
+    "start": "2019-01-01"
+   },
+   {
     "accn": "0000000000-19-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -194,7 +230,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-20-000101",
@@ -224,6 +260,15 @@
     "start": "2020-01-01"
    },
    {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 136000000,
+    "start": "2020-01-01"
+   },
+   {
     "accn": "0000000000-20-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -241,7 +286,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-21-000101",
@@ -280,6 +325,15 @@
     "start": "2021-01-01"
    },
    {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 147000000,
+    "start": "2021-01-01"
+   },
+   {
     "accn": "0000000000-21-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -297,7 +351,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-22-000101",
@@ -336,6 +390,15 @@
     "start": "2022-01-01"
    },
    {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 159000000,
+    "start": "2022-01-01"
+   },
+   {
     "accn": "0000000000-22-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -353,7 +416,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-23-000101",
@@ -392,6 +455,15 @@
     "start": "2023-01-01"
    },
    {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 171000000,
+    "start": "2023-01-01"
+   },
+   {
     "accn": "0000000000-23-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -409,7 +481,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-24-000101",
@@ -448,6 +520,15 @@
     "start": "2024-01-01"
    },
    {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 185000000,
+    "start": "2024-01-01"
+   },
+   {
     "accn": "0000000000-24-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -465,7 +546,7 @@
   "uom": "USD",
   "label": "NetIncomeLoss",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-25-000101",
@@ -504,6 +585,15 @@
     "start": "2025-01-01"
    },
    {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 200000000,
+    "start": "2025-01-01"
+   },
+   {
     "accn": "0000000000-25-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -521,7 +611,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-16-000101",
@@ -548,6 +638,14 @@
     "val": 250000000
    },
    {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 600000000
+   },
+   {
     "accn": "0000000000-16-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -564,7 +662,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-17-000101",
@@ -591,6 +689,14 @@
     "val": 270000000
    },
    {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 640000000
+   },
+   {
     "accn": "0000000000-17-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -607,7 +713,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-18-000101",
@@ -634,6 +740,14 @@
     "val": 290000000
    },
    {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 690000000
+   },
+   {
     "accn": "0000000000-18-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -650,7 +764,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-19-000101",
@@ -677,6 +791,14 @@
     "val": 320000000
    },
    {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 740000000
+   },
+   {
     "accn": "0000000000-19-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -693,7 +815,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-20-000101",
@@ -720,6 +842,14 @@
     "val": 350000000
    },
    {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 800000000
+   },
+   {
     "accn": "0000000000-20-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -736,7 +866,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-21-000101",
@@ -771,6 +901,14 @@
     "val": 200000000
    },
    {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 860000000
+   },
+   {
     "accn": "0000000000-21-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -787,7 +925,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-22-000101",
@@ -822,6 +960,14 @@
     "val": 200000000
    },
    {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 930000000
+   },
+   {
     "accn": "0000000000-22-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -838,7 +984,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-23-000101",
@@ -873,6 +1019,14 @@
     "val": 200000000
    },
    {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 1000000000
+   },
+   {
     "accn": "0000000000-23-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -889,7 +1043,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-24-000101",
@@ -924,6 +1078,14 @@
     "val": 200000000
    },
    {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 1080000000
+   },
+   {
     "accn": "0000000000-24-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -940,7 +1102,7 @@
   "uom": "USD",
   "label": "StockholdersEquity",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-25-000101",
@@ -975,6 +1137,14 @@
     "val": 200000000
    },
    {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1160000000
+   },
+   {
     "accn": "0000000000-25-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -991,7 +1161,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-16-000101",
@@ -1021,6 +1191,15 @@
     "start": "2016-01-01"
    },
    {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 130000000,
+    "start": "2016-01-01"
+   },
+   {
     "accn": "0000000000-16-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1038,7 +1217,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-17-000101",
@@ -1068,6 +1247,15 @@
     "start": "2017-01-01"
    },
    {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 140000000,
+    "start": "2017-01-01"
+   },
+   {
     "accn": "0000000000-17-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1085,7 +1273,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-18-000101",
@@ -1115,6 +1303,15 @@
     "start": "2018-01-01"
    },
    {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 150000000,
+    "start": "2018-01-01"
+   },
+   {
     "accn": "0000000000-18-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1132,7 +1329,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-19-000101",
@@ -1162,6 +1359,15 @@
     "start": "2019-01-01"
    },
    {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 162000000,
+    "start": "2019-01-01"
+   },
+   {
     "accn": "0000000000-19-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1179,7 +1385,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-20-000101",
@@ -1209,6 +1415,15 @@
     "start": "2020-01-01"
    },
    {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 175000000,
+    "start": "2020-01-01"
+   },
+   {
     "accn": "0000000000-20-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1226,7 +1441,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-21-000101",
@@ -1265,6 +1480,15 @@
     "start": "2021-01-01"
    },
    {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 189000000,
+    "start": "2021-01-01"
+   },
+   {
     "accn": "0000000000-21-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1282,7 +1506,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-22-000101",
@@ -1321,6 +1545,15 @@
     "start": "2022-01-01"
    },
    {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 204000000,
+    "start": "2022-01-01"
+   },
+   {
     "accn": "0000000000-22-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1338,7 +1571,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-23-000101",
@@ -1377,6 +1610,15 @@
     "start": "2023-01-01"
    },
    {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 220000000,
+    "start": "2023-01-01"
+   },
+   {
     "accn": "0000000000-23-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1394,7 +1636,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-24-000101",
@@ -1433,6 +1675,15 @@
     "start": "2024-01-01"
    },
    {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 238000000,
+    "start": "2024-01-01"
+   },
+   {
     "accn": "0000000000-24-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1450,7 +1701,7 @@
   "uom": "USD",
   "label": "NetCashProvidedByUsedInOperatingActivities",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-25-000101",
@@ -1489,6 +1740,15 @@
     "start": "2025-01-01"
    },
    {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 257000000,
+    "start": "2025-01-01"
+   },
+   {
     "accn": "0000000000-25-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1506,7 +1766,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-16-000101",
@@ -1536,6 +1796,15 @@
     "start": "2016-01-01"
    },
    {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 30000000,
+    "start": "2016-01-01"
+   },
+   {
     "accn": "0000000000-16-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1553,7 +1822,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-17-000101",
@@ -1583,6 +1852,15 @@
     "start": "2017-01-01"
    },
    {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 32000000,
+    "start": "2017-01-01"
+   },
+   {
     "accn": "0000000000-17-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1600,7 +1878,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-18-000101",
@@ -1630,6 +1908,15 @@
     "start": "2018-01-01"
    },
    {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 34000000,
+    "start": "2018-01-01"
+   },
+   {
     "accn": "0000000000-18-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1647,7 +1934,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-19-000101",
@@ -1677,6 +1964,15 @@
     "start": "2019-01-01"
    },
    {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 36000000,
+    "start": "2019-01-01"
+   },
+   {
     "accn": "0000000000-19-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1694,7 +1990,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-20-000101",
@@ -1724,6 +2020,15 @@
     "start": "2020-01-01"
    },
    {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 38000000,
+    "start": "2020-01-01"
+   },
+   {
     "accn": "0000000000-20-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1741,7 +2046,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-21-000101",
@@ -1780,6 +2085,15 @@
     "start": "2021-01-01"
    },
    {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 41000000,
+    "start": "2021-01-01"
+   },
+   {
     "accn": "0000000000-21-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1797,7 +2111,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-22-000101",
@@ -1836,6 +2150,15 @@
     "start": "2022-01-01"
    },
    {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 44000000,
+    "start": "2022-01-01"
+   },
+   {
     "accn": "0000000000-22-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1853,7 +2176,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-23-000101",
@@ -1892,6 +2215,15 @@
     "start": "2023-01-01"
    },
    {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 47000000,
+    "start": "2023-01-01"
+   },
+   {
     "accn": "0000000000-23-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1909,7 +2241,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-24-000101",
@@ -1948,6 +2280,15 @@
     "start": "2024-01-01"
    },
    {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 51000000,
+    "start": "2024-01-01"
+   },
+   {
     "accn": "0000000000-24-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -1965,7 +2306,7 @@
   "uom": "USD",
   "label": "PaymentsToAcquirePropertyPlantAndEquipment",
   "description": "sample",
-  "pts": 5,
+  "pts": 6,
   "data": [
    {
     "accn": "0000000000-25-000101",
@@ -2001,6 +2342,15 @@
     "loc": "US-XX",
     "end": "2025-12-31",
     "val": 5000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 55000000,
     "start": "2025-01-01"
    },
    {
@@ -2411,7 +2761,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-16-000102",
@@ -2429,6 +2779,15 @@
     "loc": "US-XX",
     "end": "2016-12-31",
     "val": 700000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 1000000000,
     "start": "2016-01-01"
    },
    {
@@ -2449,7 +2808,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-17-000102",
@@ -2467,6 +2826,15 @@
     "loc": "US-XX",
     "end": "2017-12-31",
     "val": 700000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 1080000000,
     "start": "2017-01-01"
    },
    {
@@ -2487,7 +2855,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-18-000102",
@@ -2505,6 +2873,15 @@
     "loc": "US-XX",
     "end": "2018-12-31",
     "val": 700000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 1160000000,
     "start": "2018-01-01"
    },
    {
@@ -2525,7 +2902,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-19-000102",
@@ -2543,6 +2920,15 @@
     "loc": "US-XX",
     "end": "2019-12-31",
     "val": 700000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 1250000000,
     "start": "2019-01-01"
    },
    {
@@ -2563,7 +2949,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-20-000102",
@@ -2581,6 +2967,15 @@
     "loc": "US-XX",
     "end": "2020-12-31",
     "val": 700000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 1350000000,
     "start": "2020-01-01"
    },
    {
@@ -2601,7 +2996,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-21-000102",
@@ -2628,6 +3023,15 @@
     "loc": "US-XX",
     "end": "2021-12-31",
     "val": 400000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 1460000000,
     "start": "2021-01-01"
    },
    {
@@ -2648,7 +3052,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-22-000102",
@@ -2678,6 +3082,15 @@
     "start": "2022-01-01"
    },
    {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 1580000000,
+    "start": "2022-01-01"
+   },
+   {
     "accn": "0000000000-22-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2695,7 +3108,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-23-000102",
@@ -2725,6 +3138,15 @@
     "start": "2023-01-01"
    },
    {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 1700000000,
+    "start": "2023-01-01"
+   },
+   {
     "accn": "0000000000-23-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2742,7 +3164,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-24-000102",
@@ -2772,6 +3194,15 @@
     "start": "2024-01-01"
    },
    {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 1840000000,
+    "start": "2024-01-01"
+   },
+   {
     "accn": "0000000000-24-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2789,7 +3220,7 @@
   "uom": "USD",
   "label": "Revenues",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-25-000102",
@@ -2819,6 +3250,15 @@
     "start": "2025-01-01"
    },
    {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 1990000000,
+    "start": "2025-01-01"
+   },
+   {
     "accn": "0000000000-25-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2836,7 +3276,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-16-000102",
@@ -2855,6 +3295,14 @@
     "val": 1150000000
    },
    {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-16-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2871,7 +3319,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-17-000102",
@@ -2890,6 +3338,14 @@
     "val": 1150000000
    },
    {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-17-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2906,7 +3362,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-18-000102",
@@ -2925,6 +3381,14 @@
     "val": 1150000000
    },
    {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-18-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2941,7 +3405,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-19-000102",
@@ -2960,6 +3424,14 @@
     "val": 1150000000
    },
    {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-19-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -2976,7 +3448,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 3,
+  "pts": 4,
   "data": [
    {
     "accn": "0000000000-20-000102",
@@ -2995,6 +3467,14 @@
     "val": 1150000000
    },
    {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-20-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -3011,7 +3491,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-21-000102",
@@ -3038,6 +3518,14 @@
     "val": 0
    },
    {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-21-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -3054,7 +3542,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-22-000102",
@@ -3081,6 +3569,14 @@
     "val": 0
    },
    {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-22-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -3097,7 +3593,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-23-000102",
@@ -3124,6 +3620,14 @@
     "val": 0
    },
    {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-23-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -3140,7 +3644,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-24-000102",
@@ -3167,6 +3671,14 @@
     "val": 0
    },
    {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-24-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
@@ -3183,7 +3695,7 @@
   "uom": "USD",
   "label": "LongTermDebt",
   "description": "sample",
-  "pts": 4,
+  "pts": 5,
   "data": [
    {
     "accn": "0000000000-25-000102",
@@ -3210,12 +3722,548 @@
     "val": 0
    },
    {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 300000000
+   },
+   {
     "accn": "0000000000-25-000105",
     "cik": 105,
     "entityName": "Gone Private Inc",
     "loc": "US-XX",
     "end": "2025-12-31",
     "val": 0
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2016",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 25000000,
+    "start": "2016-01-01"
+   },
+   {
+    "accn": "0000000000-16-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 100000000.0,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2017",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 100000000,
+    "start": "2017-01-01"
+   },
+   {
+    "accn": "0000000000-17-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 106000000.0,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2018",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 100000000,
+    "start": "2018-01-01"
+   },
+   {
+    "accn": "0000000000-18-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 112400000.0,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2019",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 99000000,
+    "start": "2019-01-01"
+   },
+   {
+    "accn": "0000000000-19-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 119100000.0,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2020",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 99000000,
+    "start": "2020-01-01"
+   },
+   {
+    "accn": "0000000000-20-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 126200000.0,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2021",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 98000000,
+    "start": "2021-01-01"
+   },
+   {
+    "accn": "0000000000-21-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 133800000.00000001,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2022",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 98000000,
+    "start": "2022-01-01"
+   },
+   {
+    "accn": "0000000000-22-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 141900000.0,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2023",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 97000000,
+    "start": "2023-01-01"
+   },
+   {
+    "accn": "0000000000-23-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 150400000.0,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2024",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 97000000,
+    "start": "2024-01-01"
+   },
+   {
+    "accn": "0000000000-24-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 159400000.0,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "WeightedAverageNumberOfDilutedSharesOutstanding/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "ccp": "CY2025",
+  "uom": "shares",
+  "label": "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "description": "sample",
+  "pts": 2,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 96000000,
+    "start": "2025-01-01"
+   },
+   {
+    "accn": "0000000000-25-000106",
+    "cik": 106,
+    "entityName": "Share Printer Corp",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 168900000.0,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2016": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2016",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-16-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2016-12-31",
+    "val": 40000000,
+    "start": "2016-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2017": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2017",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-17-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2017-12-31",
+    "val": 43000000,
+    "start": "2017-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2018": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2018",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-18-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2018-12-31",
+    "val": 47000000,
+    "start": "2018-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2019": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2019",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-19-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2019-12-31",
+    "val": 50000000,
+    "start": "2019-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2020": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2020",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-12-31",
+    "val": 54000000,
+    "start": "2020-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2021": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2021",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-21-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2021-12-31",
+    "val": 59000000,
+    "start": "2021-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2022": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2022",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-22-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2022-12-31",
+    "val": 64000000,
+    "start": "2022-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2023": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2023",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-23-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2023-12-31",
+    "val": 68000000,
+    "start": "2023-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2024": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2024",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-24-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2024-12-31",
+    "val": 74000000,
+    "start": "2024-01-01"
+   }
+  ]
+ },
+ "PaymentsOfDividends/CY2025": {
+  "taxonomy": "us-gaap",
+  "tag": "PaymentsOfDividends",
+  "ccp": "CY2025",
+  "uom": "USD",
+  "label": "PaymentsOfDividends",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-12-31",
+    "val": 80000000,
+    "start": "2025-01-01"
+   }
+  ]
+ },
+ "EntityPublicFloat/CY2020Q2I": {
+  "taxonomy": "dei",
+  "tag": "EntityPublicFloat",
+  "ccp": "CY2020Q2I",
+  "uom": "USD",
+  "label": "EntityPublicFloat",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-20-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2020-06-30",
+    "val": 2000000000
+   }
+  ]
+ },
+ "EntityPublicFloat/CY2025Q2I": {
+  "taxonomy": "dei",
+  "tag": "EntityPublicFloat",
+  "ccp": "CY2025Q2I",
+  "uom": "USD",
+  "label": "EntityPublicFloat",
+  "description": "sample",
+  "pts": 1,
+  "data": [
+   {
+    "accn": "0000000000-25-000101",
+    "cik": 101,
+    "entityName": "Steady Compounder Inc",
+    "loc": "US-XX",
+    "end": "2025-06-30",
+    "val": 3000000000
    }
   ]
  },

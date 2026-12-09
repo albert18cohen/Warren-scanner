@@ -42,9 +42,21 @@ def test_weekly_end_to_end(repo, settings):
     expected = valuation.value_company(fcf, fcf, 100e6, settings["valuation"])
     assert s["intrinsic_value"] == expected.intrinsic_value_per_share
     assert s["buy_below"] == expected.buy_below
-    assert out["companies_graded"] == 3      # BMPY, LEVR and STDY have enough years; YUNG doesn't
+    assert out["companies_graded"] == 4      # BMPY, LEVR, PRNT and STDY have enough years; YUNG doesn't
     near = read_json(repo / "data" / "near_misses.json", {})
-    assert {n["ticker"] for n in near["stocks"]} == {"BMPY", "LEVR"}
+    assert {n["ticker"] for n in near["stocks"]} == {"BMPY", "LEVR", "PRNT"}
+    prnt = next(n for n in near["stocks"] if n["ticker"] == "PRNT")
+    assert "diluted share count grew 6.0% a year" in prnt["failed"]
+    # PRNT passes every older test, so the newer tests keep exactly one company off.
+    assert out["newer_tests"] == {"kept_off_list": 1, "by_test": {"dilution": 1}, "list_size_without_them": 2}
+    # STDY passes all five of Buffett's extra tests; its 2017 stock split isn't dilution.
+    checks = s["buffett_checks"]
+    assert {k: c["status"] for k, c in checks.items()} == {
+        "honest_earnings": "pass", "light_spending": "pass", "share_count": "pass",
+        "dollar_test": "pass", "steady_margins": "pass"}
+    assert "skipped 2017" in checks["share_count"]["text"]
+    # $1 test: float 2020->2025 rose $1,000M; kept earnings 2021-25 = 862 - 345 = 517.
+    assert checks["dollar_test"]["value"] == round(1000 / 517, 2)
 
 
 def test_weekly_keeps_going_when_finnhub_fails(repo, settings):

@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from datetime import date
 
-from .sec import CONCEPTS
+from .sec import CONCEPTS, period_codes, source
 
 COMPANYFACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
 REPORT_FORMS = {"10-Q", "10-K", "10-Q/A", "10-K/A"}
@@ -22,9 +22,9 @@ def _d(s: str) -> date:
     return date.fromisoformat(s)
 
 
-def _entries(facts: dict, tag: str) -> list[dict]:
-    units = ((facts.get("facts") or {}).get("us-gaap") or {}).get(tag, {}).get("units", {})
-    return units.get("USD", [])
+def _entries(facts: dict, tag: str, taxonomy: str = "us-gaap", unit: str = "USD") -> list[dict]:
+    units = ((facts.get("facts") or {}).get(taxonomy) or {}).get(tag, {}).get("units", {})
+    return units.get(unit, [])
 
 
 def annual_history(facts: dict, years: list[int]) -> dict[int, dict[str, float]]:
@@ -32,12 +32,13 @@ def annual_history(facts: dict, years: list[int]) -> dict[int, dict[str, float]]
     weekly whole-market download, so a regrade matches the weekly grade."""
     out: dict[int, dict[str, float]] = {}
     for metric, (tags, kind) in CONCEPTS.items():
+        taxonomy, unit = source(metric)
         for tag in tags:
-            by_frame = {e["frame"]: e["val"] for e in _entries(facts, tag) if e.get("frame")}
+            by_frame = {e["frame"]: e["val"] for e in _entries(facts, tag, taxonomy, unit) if e.get("frame")}
             for y in years:
-                frame = f"CY{y}" if kind == "duration" else f"CY{y}Q4I"
-                if frame in by_frame and metric not in out.get(y, {}):
-                    out.setdefault(y, {})[metric] = float(by_frame[frame])
+                for frame in period_codes(y, kind):
+                    if frame in by_frame and metric not in out.get(y, {}):
+                        out.setdefault(y, {})[metric] = float(by_frame[frame])
     return out
 
 

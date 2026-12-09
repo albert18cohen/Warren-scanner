@@ -19,7 +19,14 @@ COMPANIES = {
               capex=[30, 32, 34, 36, 38, 41, 44, 47, 51, 55],
               revenue_tag="RevenueFromContractWithCustomerExcludingAssessedTax",
               revenue=[1000, 1080, 1160, 1250, 1350, 1460, 1580, 1700, 1840, 1990],
-              debt_tag="LongTermDebtNoncurrent", debt=[300] * 10),
+              debt_tag="LongTermDebtNoncurrent", debt=[300] * 10,
+              # Buffett's extra tests: a steady share count (in millions of shares), 40%
+              # of profit paid as dividends, and market value (public float) that grew by
+              # more than the earnings it kept. 2016 is in pre-split shares (a 4-for-1
+              # split in 2017 that SEC never restated), which must not look like dilution.
+              shares=[25, 100, 100, 99, 99, 98, 98, 97, 97, 96],
+              dividends=[40, 43, 47, 50, 54, 59, 64, 68, 74, 80],
+              float_q2=[None] * 4 + [2000, None, None, None, None, 3000]),
     # Lost money in 2019 and 2020: fails the profit-consistency test.
     102: dict(name="Bumpy Cyclical Corp", ticker="BMPY",
               ni=[80, 90, 70, -20, -40, 90, 110, 130, 150, 170],
@@ -39,6 +46,17 @@ COMPANIES = {
               ocf=[None] * 5 + [50] * 5, capex=[None] * 5 + [5] * 5,
               revenue_tag="Revenues", revenue=[None] * 5 + [400] * 5,
               debt_tag="LongTermDebt", debt=[None] * 5 + [0] * 5),
+    # The compounder's numbers, but it issues 6% more shares every year: fails only the
+    # share-count test (a near miss).
+    106: dict(name="Share Printer Corp", ticker="PRNT",
+              ni=[100, 108, 117, 126, 136, 147, 159, 171, 185, 200],
+              equity=[600, 640, 690, 740, 800, 860, 930, 1000, 1080, 1160],
+              ocf=[130, 140, 150, 162, 175, 189, 204, 220, 238, 257],
+              capex=[30, 32, 34, 36, 38, 41, 44, 47, 51, 55],
+              revenue_tag="Revenues",
+              revenue=[1000, 1080, 1160, 1250, 1350, 1460, 1580, 1700, 1840, 1990],
+              debt_tag="LongTermDebt", debt=[300] * 10,
+              shares=[round(100 * 1.06 ** i, 1) for i in range(10)]),
     # Passes the numbers but has no ticker in SEC's list (e.g. delisted): skipped.
     105: dict(name="Gone Private Inc", ticker=None,
               ni=[100 + 10 * i for i in range(10)], equity=[500] * 10, ocf=[150] * 10,
@@ -54,8 +72,16 @@ CONCEPT_FIELDS = [
 ]
 
 
-def frame(tag, period, rows):
-    return {"taxonomy": "us-gaap", "tag": tag, "ccp": period, "uom": "USD",
+# Optional extras: (tag, field, kind, unit, taxonomy)
+EXTRA_FIELDS = [
+    ("WeightedAverageNumberOfDilutedSharesOutstanding", "shares", "duration", "shares", "us-gaap"),
+    ("PaymentsOfDividends", "dividends", "duration", "USD", "us-gaap"),
+    ("EntityPublicFloat", "float_q2", "q2", "USD", "dei"),
+]
+
+
+def frame(tag, period, rows, unit="USD", taxonomy="us-gaap"):
+    return {"taxonomy": taxonomy, "tag": tag, "ccp": period, "uom": unit,
             "label": tag, "description": "sample", "pts": len(rows), "data": rows}
 
 
@@ -80,6 +106,19 @@ def build():
                 period = f"CY{year}" if kind == "duration" else f"CY{year}Q4I"
                 frames.setdefault((tag, period), []).append(row(cik, c["name"], year, v * M, kind))
     payload = {f"{tag}/{period}": frame(tag, period, rows) for (tag, period), rows in frames.items()}
+    extra = {}
+    for cik, c in COMPANIES.items():
+        for tag, key, kind, unit, taxonomy in EXTRA_FIELDS:
+            for year, v in zip(YEARS, c.get(key) or []):
+                if v is None:
+                    continue
+                period = {"duration": f"CY{year}", "q2": f"CY{year}Q2I"}[kind]
+                r = row(cik, c["name"], year, v * M, "duration" if kind == "duration" else "instant")
+                if kind == "q2":
+                    r["end"] = f"{year}-06-30"
+                extra.setdefault((tag, period, unit, taxonomy), []).append(r)
+    for (tag, period, unit, taxonomy), rows in extra.items():
+        payload[f"{tag}/{period}"] = frame(tag, period, rows, unit, taxonomy)
     # Steady Compounder ALSO reports a lower "ProfitLoss" number: NetIncomeLoss must win.
     payload["ProfitLoss/CY2025"] = frame("ProfitLoss", "CY2025", [row(101, "Steady Compounder Inc", 2025, 1 * M, "duration")])
     (OUT / "sec_frames.json").write_text(json.dumps(payload, indent=1))

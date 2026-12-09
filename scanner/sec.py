@@ -37,7 +37,27 @@ CONCEPTS: dict[str, tuple[list[str], str]] = {
     # Only for the moat score (gross-margin stability). Optional.
     "gross_profit": (["GrossProfit"], "duration"),
     "cost_of_revenue": (["CostOfRevenue", "CostOfGoodsAndServicesSold"], "duration"),
+    # For Buffett's extra tests (steady margins, share count, the $1 test). Optional:
+    # a company that doesn't report one of these just gets "no data" for that test.
+    "operating_income": (["OperatingIncomeLoss"], "duration"),
+    "dividends": (["PaymentsOfDividends", "PaymentsOfDividendsCommonStock"], "duration"),
+    "buybacks": (["PaymentsForRepurchaseOfCommonStock"], "duration"),
+    "diluted_shares": (["WeightedAverageNumberOfDilutedSharesOutstanding",
+                        "WeightedAverageNumberOfSharesOutstandingBasic"], "duration"),
+    # Market value held by outside investors, from the 10-K cover page (measured at the
+    # middle of the fiscal year, so in any calendar quarter: "instant_any").
+    "public_float": (["EntityPublicFloat"], "instant_any"),
 }
+
+# Metrics that aren't in us-gaap dollars: (taxonomy, unit). Everything else is ("us-gaap", "USD").
+SOURCES: dict[str, tuple[str, str]] = {
+    "diluted_shares": ("us-gaap", "shares"),
+    "public_float": ("dei", "USD"),
+}
+
+
+def source(metric: str) -> tuple[str, str]:
+    return SOURCES.get(metric, ("us-gaap", "USD"))
 
 # Metrics without which a run is pointless: if every request for these fails,
 # the weekly job stops instead of overwriting a good list with an empty one.
@@ -46,6 +66,14 @@ CRITICAL = ("net_income", "operating_cash_flow")
 
 def period_code(year: int, kind: str) -> str:
     return f"CY{year}" if kind == "duration" else f"CY{year}Q4I"
+
+
+def period_codes(year: int, kind: str) -> list[str]:
+    """Frames to ask for, best first. "instant_any" = a year-end balance OR one measured
+    in any quarter of the year (the public float is measured mid fiscal year)."""
+    if kind == "instant_any":
+        return [f"CY{year}Q{q}I" for q in (4, 3, 2, 1)]
+    return [period_code(year, kind)]
 
 
 def make_client(user_agent: str, settings: dict) -> Client:
@@ -105,27 +133,28 @@ def fetch_market_history(client: Client, years: list[int], problems: Problems) -
     history = MarketHistory(years=list(years))
     for metric, (tags, kind) in CONCEPTS.items():
         ok_requests = 0
+        taxonomy, unit = source(metric)
         for tag in tags:
             for year in years:
-                url = FRAMES_URL.format(taxonomy="us-gaap", concept=tag, unit="USD",
-                                        period=period_code(year, kind))
-                try:
-                    payload = client.get_json(url)
-                except HttpError as exc:
-                    if exc.status == 404:
-                        # No company used this tag for this period: normal.
-                        ok_requests += 1
+                for period in period_codes(year, kind):
+                    url = FRAMES_URL.format(taxonomy=taxonomy, concept=tag, unit=unit, period=period)
+                    try:
+                        payload = client.get_json(url)
+                    except HttpError as exc:
+                        if exc.status == 404:
+                            # No company used this tag for this period: normal.
+                            ok_requests += 1
+                            continue
+                        problems.add(f"SEC {tag} {period}: {exc}")
                         continue
-                    problems.add(f"SEC {tag} {period_code(year, kind)}: {exc}")
-                    continue
-                ok_requests += 1
-                for item in payload.get("data", []):
-                    cik = int(item.get("cik", 0) or 0)
-                    if cik and cik not in history.names and item.get("entityName"):
-                        history.names[cik] = item["entityName"]
-                added = history.add(metric, year, parse_frame(payload))
-                log.info("SEC %-55s %s: %5d values (%d new)", tag, period_code(year, kind),
-                         len(payload.get("data", [])), added)
+                    ok_requests += 1
+                    for item in payload.get("data", []):
+                        cik = int(item.get("cik", 0) or 0)
+                        if cik and cik not in history.names and item.get("entityName"):
+                            history.names[cik] = item["entityName"]
+                    added = history.add(metric, year, parse_frame(payload))
+                    log.info("SEC %-55s %s: %5d values (%d new)", tag, period,
+                             len(payload.get("data", [])), added)
         if ok_requests == 0:
             history.failed_metrics.add(metric)
     return history

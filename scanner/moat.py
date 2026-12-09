@@ -2,24 +2,29 @@
 
 A real moat (brand, network, cost advantage, switching costs) can't be read from a
 spreadsheet; that's Warren's judgment. But durable moats leave footprints in the numbers:
-high returns on equity year after year, steady gross margins (pricing power), profits
-that rarely fall hard, and steady free cash flow. This scores those footprints.
+high returns on equity year after year, steady gross and operating margins (pricing
+power), profits that rarely fall hard, steady free cash flow, and light capital spending
+(most of the cash a business makes is left over). This scores those footprints.
 It is a proxy, not a judgment. Pure math, easy to test.
 """
 from __future__ import annotations
 
 from statistics import median, pstdev
 
-from .grading import fcf_series, series
+from .grading import fcf_series, operating_margins, series
 
 # weight, plain-English name
 PARTS = {
-    "roe_level": (30, "high return on equity (10-year median)"),
-    "roe_consistency": (20, "return on equity above 15% year after year"),
-    "margin_stability": (20, "steady gross margin (pricing power)"),
+    "roe_level": (25, "high return on equity (10-year median)"),
+    "roe_consistency": (15, "return on equity above 15% year after year"),
+    "margin_stability": (15, "steady gross margin (pricing power)"),
+    "op_margin_stability": (10, "steady operating margin"),
     "profit_steadiness": (15, "profits that rarely fall hard"),
-    "fcf_steadiness": (15, "free cash flow positive year after year"),
+    "fcf_steadiness": (10, "free cash flow positive year after year"),
+    "light_capex": (10, "light capital spending"),
 }
+# Parts that don't fit banks, insurers and brokers.
+NOT_FOR_FINANCIALS = {"fcf_steadiness", "light_capex", "op_margin_stability"}
 
 
 def _clamp(x: float) -> float:
@@ -75,6 +80,22 @@ def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = Tr
     if len(fcf) >= 3:
         parts["fcf_steadiness"] = sum(v > 0 for v in fcf.values()) / len(fcf)
 
+    if not financial:
+        oms, _ = operating_margins(history, years)
+        if len(oms) >= 5:
+            # Same scale as the gross margin: 1 point of spread or less = full marks.
+            parts["op_margin_stability"] = _clamp(1 - (pstdev(oms.values()) - 0.01) / 0.09)
+        ys = [y for y in years if (history.get(y) or {}).get("operating_cash_flow") is not None
+              and (missing_capex_is_zero or "capex" in history[y])]
+        total_ocf = sum(history[y]["operating_cash_flow"] for y in ys)
+        if len(ys) >= 3:
+            if total_ocf <= 0:
+                parts["light_capex"] = 0.0
+            else:
+                ratio = sum(abs(history[y].get("capex") or 0.0) for y in ys) / total_ocf
+                # Capital spending of 25% of operating cash or less = full marks; 70% or more = none.
+                parts["light_capex"] = _clamp(1 - (ratio - 0.25) / 0.45)
+
     if not parts:
         return {"score": None, "label": "not enough data", "parts": {}, "missing": list(PARTS)}
     total_w = sum(PARTS[k][0] for k in parts)
@@ -84,7 +105,7 @@ def moat_score(history: dict, years: list[int], missing_capex_is_zero: bool = Tr
             "parts": {k: round(v, 3) for k, v in parts.items()},
             "median_roe": round(median(roes), 4) if roes else None,
             "gross_margin_spread": round(pstdev(gms.values()), 4) if len(gms) >= 5 else None,
-            "missing": [k for k in PARTS if k not in parts and not (financial and k == "fcf_steadiness")],
+            "missing": [k for k in PARTS if k not in parts and not (financial and k in NOT_FOR_FINANCIALS)],
             "financial_rules": financial}
 
 

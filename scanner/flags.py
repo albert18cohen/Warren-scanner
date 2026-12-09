@@ -60,6 +60,9 @@ def _quality(stock: dict) -> dict:
                                  "debt_to_earnings", "growth_used", "rules", "book_value_growth",
                                  "equity_to_assets")}
     out["moat"] = stock.get("moat")
+    # Buffett's signal tests that came out "warn" (the $1 test, steady margins).
+    checks = stock.get("buffett_checks") or {}
+    out["buffett_warnings"] = [c["text"] for c in checks.values() if c.get("status") == "warn"]
     return out
 
 

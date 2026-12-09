@@ -5,7 +5,9 @@ name: Warren scanner
 on:
   schedule:
     # Times are a few minutes off the hour on purpose: GitHub is busiest on the hour.
-    - cron: "17 3 * * 1"         # Job 1, weekly grading: Sunday 10:17 PM New York (11:17 PM in summer)
+    - cron: "17 3 * * *"         # Job 1, quality grading: every night at 10:17 PM New York (11:17 PM in
+                                 #   summer), after the watcher stops at 10 PM. Sunday night's run also
+                                 #   sends the weekly digest.
     - cron: "37 1 * * 2-6"       # Job 2, nightly check, backups: the watcher normally runs it at about
     - cron: "7 6 * * 2-6"        #   8:20 PM New York; these do nothing if it already ran
     - cron: "53 10 * * 1-5"      # All-day watcher, 6 AM to 10 PM New York: new reports, live prices,
@@ -38,7 +40,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "job=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "17 3 * * 1" ]; then
+          elif [ "${{ github.event.schedule }}" = "17 3 * * *" ]; then
             echo "job=weekly" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event.schedule }}" = "37 1 * * 2-6" ] || [ "${{ github.event.schedule }}" = "7 6 * * 2-6" ]; then
             echo "job=nightly" >> "$GITHUB_OUTPUT"
