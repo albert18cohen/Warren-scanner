@@ -5110,9 +5110,63 @@
         "detail": "earnings press release (8-K) filed 2026-12-09 16:17; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
+    },
+    "NVDA|new_report|0001045810-26-000101": {
+      "tier": "watch",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "emailed": null,
+      "flag": {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "cik": 1045810,
+        "price": null,
+        "intrinsic_value": 54.37,
+        "buy_below": 38.06,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-09 16:46 EST",
+        "source": "filings",
+        "key_suffix": "0001045810-26-000101",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-Q for the period ending 2026-10-25 (filed 2026-12-09): year to date revenue +99%, net income +138% vs a year earlier",
+        "quarterly": {
+          "form": "10-Q",
+          "fiscal_year": 2027,
+          "fiscal_period": "Q3",
+          "period_end": "2026-10-25",
+          "filed": "2026-12-09",
+          "accession": "0001045810-26-000101",
+          "ytd_days": 272,
+          "metrics": {
+            "net_income": {
+              "ytd": 183297000000,
+              "ytd_prior": 77107000000,
+              "change": 1.3772,
+              "ttm": 226257000000
+            },
+            "revenue": {
+              "ytd": 293681000000,
+              "ytd_prior": 147811000000,
+              "change": 0.9869,
+              "ttm": 361808000000
+            },
+            "operating_cash_flow": {
+              "ytd": 122675000000,
+              "ytd_prior": 66530000000,
+              "change": 0.8439,
+              "ttm": 158863000000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
-  "watch_queue": [],
+  "watch_queue": [
+    "NVDA|new_report|0001045810-26-000101"
+  ],
   "last_watch_email": "2026-12-09",
   "last_watch_slot": "2026-12-09 16:30"
 }

@@ -17334,14 +17334,11 @@
       "week52_high": 243.37,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-07-26 (filed 2026-08-26): year to date revenue +96%, net income +161% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-25 (filed 2026-12-09): year to date revenue +99%, net income +138% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-07-26",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "ttm_net_income": 192880000000,
-        "ttm_revenue": 302970000000
+        "seen": "2026-12-09 16:46 EST",
+        "accession": "0001045810-26-000101",
+        "form": "10-Q"
       },
       "sic": 3674,
       "sic_description": "Semiconductors & Related Devices",
@@ -17408,7 +17405,8 @@
         "2024": 60853000000.0,
         "2025": 96676000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+      "valued_from": "10-Q filed 2026-12-09 16:46 EST"
     },
     {
       "ticker": "NVMI",
