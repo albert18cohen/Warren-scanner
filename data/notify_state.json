@@ -4861,7 +4861,7 @@
       "tier": "watch",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "emailed": null,
+      "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "CAMT",
         "name": "Camtek Ltd.",
@@ -4913,7 +4913,7 @@
       "tier": "watch",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "emailed": null,
+      "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "AOS",
         "name": "A. O. Smith Corporation",
@@ -4965,7 +4965,7 @@
       "tier": "watch",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "emailed": null,
+      "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "LOGI",
         "name": "Logitech international SA",
@@ -5017,7 +5017,7 @@
       "tier": "watch",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "emailed": null,
+      "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "QCOM",
         "name": "QUALCOMM Incorporated",
@@ -5069,7 +5069,7 @@
       "tier": "watch",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "emailed": null,
+      "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "ADBE",
         "name": "Adobe Inc",
@@ -5092,7 +5092,7 @@
       "tier": "watch",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "emailed": null,
+      "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "AVGO",
         "name": "Broadcom Inc",
@@ -5112,14 +5112,7 @@
       }
     }
   },
-  "watch_queue": [
-    "CAMT|down_1d",
-    "AOS|near_buy",
-    "LOGI|near_buy",
-    "QCOM|near_buy",
-    "ADBE|new_report|0000796343-26-000177",
-    "AVGO|new_report|0001730168-26-000089"
-  ],
+  "watch_queue": [],
   "last_watch_email": "2026-12-09",
-  "last_watch_slot": "2026-12-09 12:00"
+  "last_watch_slot": "2026-12-09 16:30"
 }
