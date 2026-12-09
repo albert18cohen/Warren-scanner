@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-08 19:13 EST
+Last updated: 2026-12-08 19:33 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -129,6 +129,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | VLO | Valero Energy Corp | $346.19 | $316.60 | $452.28 | +23.5% | Within reach of buy-below price | trading at $346.19, 9.3% above buy-below $316.60 | Daily watch email | intraday | 2026-12-08 16:17 EST |
 | ANF | Abercrombie & Fitch Co. | $180.21 | $164.16 | $234.52 | +23.2% | Within reach of buy-below price | closed at $180.21, 9.8% above buy-below $164.16 | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | WSM | Williams-Sonoma Inc | $188.98 | $155.54 | $222.20 | +14.9% | Down sharply over about a month | closed -25.6% vs $254.06 about a month earlier | Daily watch email | nightly | 2026-12-07 20:30 EST |
+| CCB | Coastal Financial Corp (EVERETT) | $36.06 | $27.19 | $38.85 | +7.2% | Insider bought shares after a drop | HOVDE STEVEN D (director, 10% owner) bought 3,313 shares on the open market at about $36.00, $119,268 in all, on 2026-12-07; the stock is 70% below its 52-week high of $120.05 | Daily watch email | filings | 2026-12-08 19:33 EST |
 | SNEX | StoneX Group Inc | $37.22 | $19.88 | $28.40 | -31.1% | Down sharply over about a month | closed -31.5% vs $54.31 about a month earlier | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | NVDA | NVIDIA Corporation | $130.87 | $38.06 | $54.37 | -140.7% | Down sharply over about a month | closed -29.9% vs $186.64 about a month earlier | Daily watch email | nightly | 2026-12-07 20:30 EST |
 | ROST | Ross Stores Inc | n/a | $65.23 | $93.18 | n/a | New report filed | 10-Q for the period ending 2026-08-01 (filed 2026-09-01): year to date revenue +17%, net income +52% vs a year earlier | Daily watch email | filings | 2026-12-07 17:49 EST |
@@ -163,6 +164,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-07 20:30 EST, prices from 2026-12-07, 315 stocks checked, 62 flagged
 - Market-hours check (Finnhub quotes): 2026-12-08 16:17 EST, 317 stocks checked, 55 flagged
   - Problem: Finnhub quote OAK-PA: Finnhub request to https://finnhub.io/api/v1/quote failed: HTTP 403
-- New reports (SEC EDGAR, last 3 days): 2026-12-08 19:13 EST, 319 stocks checked, 15 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-08 19:33 EST, 319 stocks checked, 16 flagged
 
 Quality list: 319 companies, graded 2026-12-07 16:23 EST.

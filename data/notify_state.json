@@ -4731,12 +4731,81 @@
         },
         "tier": "watch"
       }
+    },
+    "CCB|insider_buy_after_drop|0001019966-26-000012": {
+      "tier": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "emailed": null,
+      "flag": {
+        "ticker": "CCB",
+        "name": "Coastal Financial Corp (EVERETT)",
+        "cik": 1437958,
+        "price": 36.06,
+        "intrinsic_value": 38.85,
+        "buy_below": 27.19,
+        "vs_buy_below": 0.3262,
+        "discount_to_value": 0.0718,
+        "valuation_note": null,
+        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date net income -147% vs a year earlier",
+        "report_warnings": [
+          "net income turned to a loss (3 quarter(s) so far)"
+        ],
+        "quality": {
+          "years_of_data": 9,
+          "loss_years": 0,
+          "avg_roe_5y": 0.1302,
+          "negative_fcf_years": null,
+          "debt_to_earnings": null,
+          "growth_used": 0.05,
+          "rules": "financial (bank)",
+          "book_value_growth": 0.2633,
+          "equity_to_assets": 0.1035,
+          "moat": {
+            "score": 45,
+            "label": "weak",
+            "parts": {
+              "roe_level": 0.263,
+              "roe_consistency": 0.333,
+              "profit_steadiness": 1.0
+            },
+            "median_roe": 0.1063,
+            "gross_margin_spread": null,
+            "missing": [
+              "margin_stability"
+            ],
+            "financial_rules": true
+          }
+        },
+        "timestamp": "2026-12-08 19:33 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "HOVDE STEVEN D (director, 10% owner) bought 3,313 shares on the open market at about $36.00, $119,268 in all, on 2026-12-07; the stock is 70% below its 52-week high of $120.05",
+        "key_suffix": "0001019966-26-000012",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1437958/000101996626000012/0001019966-26-000012-index.htm",
+        "insider": {
+          "shares": 3313.0,
+          "value": 119268.0,
+          "avg_price": 36.0,
+          "first_date": "2026-12-07",
+          "last_date": "2026-12-07",
+          "owners": [
+            "HOVDE STEVEN D"
+          ],
+          "roles": [
+            "director",
+            "10% owner"
+          ]
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
     "ETD|insider_buy_after_drop|0001437749-26-039145",
     "WHD|insider_buy_after_drop|0001628280-26-077956",
-    "NTB|insider_buy_after_drop|0001653242-26-000186"
+    "NTB|insider_buy_after_drop|0001653242-26-000186",
+    "CCB|insider_buy_after_drop|0001019966-26-000012"
   ],
   "last_watch_email": "2026-12-08",
   "last_watch_slot": "2026-12-08 16:30"
