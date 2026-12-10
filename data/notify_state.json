@@ -165,28 +165,6 @@
         "tier": "act_now"
       }
     },
-    "AMP|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "AMP",
-        "name": "Ameriprise Financial Inc",
-        "price": 497.53,
-        "intrinsic_value": 1560.61,
-        "buy_below": 1092.42,
-        "discount_to_value": 0.6812,
-        "vs_buy_below": -0.5446,
-        "change_1d": -0.003,
-        "change_1m": -0.0567,
-        "reason": "below_buy",
-        "detail": "closed at $497.53, at or below buy-below $1,092.42",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "BCC|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -294,28 +272,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "BSVN|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "BSVN",
-        "name": "Bank7 Corp",
-        "price": 54.74,
-        "intrinsic_value": 103.21,
-        "buy_below": 72.25,
-        "discount_to_value": 0.4696,
-        "vs_buy_below": -0.2424,
-        "change_1d": -0.0011,
-        "change_1m": -0.082,
-        "reason": "below_buy",
-        "detail": "closed at $54.74, at or below buy-below $72.25",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "BYD|below_buy": {
@@ -427,50 +383,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "CBNK|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "CBNK",
-        "name": "Capital Bancorp Inc",
-        "price": 39.31,
-        "intrinsic_value": 66.12,
-        "buy_below": 46.28,
-        "discount_to_value": 0.4055,
-        "vs_buy_below": -0.1506,
-        "change_1d": -0.0015,
-        "change_1m": -0.1021,
-        "reason": "below_buy",
-        "detail": "closed at $39.31, at or below buy-below $46.28",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "CNO|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "CNO",
-        "name": "CNO Financial Group, Inc.",
-        "price": 55.68,
-        "intrinsic_value": 88.87,
-        "buy_below": 62.21,
-        "discount_to_value": 0.3735,
-        "vs_buy_below": -0.105,
-        "change_1d": -0.0005,
-        "change_1m": -0.0355,
-        "reason": "below_buy",
-        "detail": "closed at $55.68, at or below buy-below $62.21",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "CRUS|below_buy": {
@@ -803,50 +715,6 @@
         "tier": "act_now"
       }
     },
-    "FBP|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "FBP",
-        "name": "First BanCorp",
-        "price": 23.13,
-        "intrinsic_value": 55.14,
-        "buy_below": 38.6,
-        "discount_to_value": 0.5805,
-        "vs_buy_below": -0.4008,
-        "change_1d": 0.0009,
-        "change_1m": -0.1282,
-        "reason": "below_buy",
-        "detail": "closed at $23.13, at or below buy-below $38.60",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "FN|down_1d": {
-      "tier": "watch",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "FN",
-        "name": "Fabrinet",
-        "price": 323.13,
-        "intrinsic_value": 114.36,
-        "buy_below": 80.05,
-        "discount_to_value": -1.8256,
-        "vs_buy_below": 3.0366,
-        "change_1d": -0.1047,
-        "change_1m": -0.0542,
-        "reason": "down_1d",
-        "detail": "closed -10.5% vs previous close $360.91",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "G|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -953,116 +821,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "HIG|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "HIG",
-        "name": "The Hartford Insurance Group, Inc.",
-        "price": 134.47,
-        "intrinsic_value": 412.13,
-        "buy_below": 288.49,
-        "discount_to_value": 0.6737,
-        "vs_buy_below": -0.5339,
-        "change_1d": 0.0024,
-        "change_1m": -0.0264,
-        "reason": "below_buy",
-        "detail": "closed at $134.47, at or below buy-below $288.49",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "HVT|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "HVT",
-        "name": "Haverty Furniture Companies Inc",
-        "price": 23.19,
-        "intrinsic_value": 26.25,
-        "buy_below": 18.37,
-        "discount_to_value": 0.1166,
-        "vs_buy_below": 0.2624,
-        "change_1d": -0.0004,
-        "change_1m": -0.2096,
-        "reason": "down_1m",
-        "detail": "closed -21.0% vs $29.34 about a month earlier",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "IBKR|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "IBKR",
-        "name": "Interactive Brokers Group Inc",
-        "price": 75.04,
-        "intrinsic_value": 121.18,
-        "buy_below": 84.82,
-        "discount_to_value": 0.3808,
-        "vs_buy_below": -0.1153,
-        "change_1d": -0.0273,
-        "change_1m": -0.0365,
-        "reason": "below_buy",
-        "detail": "closed at $75.04, at or below buy-below $84.82",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "INMD|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "INMD",
-        "name": "InMode Ltd.",
-        "price": 12.67,
-        "intrinsic_value": 48.42,
-        "buy_below": 33.89,
-        "discount_to_value": 0.7383,
-        "vs_buy_below": -0.6261,
-        "change_1d": -0.0078,
-        "change_1m": -0.1077,
-        "reason": "below_buy",
-        "detail": "closed at $12.67, at or below buy-below $33.89",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "INTU|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "INTU",
-        "name": "Intuit Inc.",
-        "price": 276.65,
-        "intrinsic_value": 415.84,
-        "buy_below": 291.09,
-        "discount_to_value": 0.3347,
-        "vs_buy_below": -0.0496,
-        "change_1d": 0.0152,
-        "change_1m": -0.2243,
-        "reason": "down_1m",
-        "detail": "closed -22.4% vs $356.64 about a month earlier",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "INTU|below_buy": {
@@ -1176,28 +934,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "KNSL|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "KNSL",
-        "name": "Kinsale Capital Group Inc",
-        "price": 411.32,
-        "intrinsic_value": 881.79,
-        "buy_below": 617.26,
-        "discount_to_value": 0.5335,
-        "vs_buy_below": -0.3336,
-        "change_1d": 0.01,
-        "change_1m": 0.05,
-        "reason": "below_buy",
-        "detail": "closed at $411.32, at or below buy-below $617.26",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "LDOS|below_buy": {
@@ -1591,28 +1327,6 @@
         "tier": "act_now"
       }
     },
-    "MGY|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "MGY",
-        "name": "Magnolia Oil & Gas Corp",
-        "price": 22.94,
-        "intrinsic_value": 79.56,
-        "buy_below": 55.69,
-        "discount_to_value": 0.7117,
-        "vs_buy_below": -0.5881,
-        "change_1d": 0.0092,
-        "change_1m": -0.0184,
-        "reason": "below_buy",
-        "detail": "closed at $22.94, at or below buy-below $55.69",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "NEU|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -1719,28 +1433,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "NTB|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "NTB",
-        "name": "Bank of NT Butterfield & Son Ltd",
-        "price": 52.81,
-        "intrinsic_value": 107.79,
-        "buy_below": 75.45,
-        "discount_to_value": 0.5101,
-        "vs_buy_below": -0.3001,
-        "change_1d": 0.0027,
-        "change_1m": -0.0483,
-        "reason": "below_buy",
-        "detail": "closed at $52.81, at or below buy-below $75.45",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "NVDA|down_1m": {
@@ -1853,28 +1545,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "PGR|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "PGR",
-        "name": "The Progressive Corporation",
-        "price": 229.16,
-        "intrinsic_value": 519.79,
-        "buy_below": 363.86,
-        "discount_to_value": 0.5591,
-        "vs_buy_below": -0.3702,
-        "change_1d": 0.0035,
-        "change_1m": -0.0241,
-        "reason": "below_buy",
-        "detail": "closed at $229.16, at or below buy-below $363.86",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "PHM|below_buy": {
@@ -2098,28 +1768,6 @@
         "tier": "act_now"
       }
     },
-    "PRI|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "PRI",
-        "name": "Primerica, Inc.",
-        "price": 282.02,
-        "intrinsic_value": 566.48,
-        "buy_below": 396.53,
-        "discount_to_value": 0.5022,
-        "vs_buy_below": -0.2888,
-        "change_1d": -0.0053,
-        "change_1m": -0.0089,
-        "reason": "below_buy",
-        "detail": "closed at $282.02, at or below buy-below $396.53",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "PYPL|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -2173,72 +1821,6 @@
         "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "QFIN|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "QFIN",
-        "name": "Qfin Holdings, Inc.",
-        "price": 5.34,
-        "intrinsic_value": 109.61,
-        "buy_below": 76.73,
-        "discount_to_value": 0.9513,
-        "vs_buy_below": -0.9304,
-        "change_1d": 0.0329,
-        "change_1m": -0.03,
-        "reason": "below_buy",
-        "detail": "closed at $5.34, at or below buy-below $76.73",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "RLI|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "RLI",
-        "name": "RLI Corp",
-        "price": 66.64,
-        "intrinsic_value": 125.59,
-        "buy_below": 87.91,
-        "discount_to_value": 0.4694,
-        "vs_buy_below": -0.242,
-        "change_1d": 0.0079,
-        "change_1m": -0.0329,
-        "reason": "below_buy",
-        "detail": "closed at $66.64, at or below buy-below $87.91",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "SAMG|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "SAMG",
-        "name": "Silvercrest Asset Management Group Inc",
-        "price": 10.33,
-        "intrinsic_value": 17.27,
-        "buy_below": 12.09,
-        "discount_to_value": 0.4019,
-        "vs_buy_below": -0.1456,
-        "change_1d": 0.0098,
-        "change_1m": -0.0566,
-        "reason": "below_buy",
-        "detail": "closed at $10.33, at or below buy-below $12.09",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "SFM|below_buy": {
@@ -2407,28 +1989,6 @@
         "tier": "act_now"
       }
     },
-    "SNFCA|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "SNFCA",
-        "name": "Security National Financial Corp",
-        "price": 9.45,
-        "intrinsic_value": 39.28,
-        "buy_below": 27.49,
-        "discount_to_value": 0.7594,
-        "vs_buy_below": -0.6562,
-        "change_1d": 0.0172,
-        "change_1m": 0.0011,
-        "reason": "below_buy",
-        "detail": "closed at $9.45, at or below buy-below $27.49",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "TOL|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -2537,72 +2097,6 @@
         "tier": "act_now"
       }
     },
-    "UNB|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "UNB",
-        "name": "Union Bankshares Inc",
-        "price": 21.55,
-        "intrinsic_value": 34.81,
-        "buy_below": 24.36,
-        "discount_to_value": 0.3809,
-        "vs_buy_below": -0.1154,
-        "change_1d": 0.0023,
-        "change_1m": -0.0691,
-        "reason": "below_buy",
-        "detail": "closed at $21.55, at or below buy-below $24.36",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "UNTY|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "UNTY",
-        "name": "Unity Bancorp Inc",
-        "price": 55.5,
-        "intrinsic_value": 97.01,
-        "buy_below": 67.91,
-        "discount_to_value": 0.4279,
-        "vs_buy_below": -0.1827,
-        "change_1d": 0.002,
-        "change_1m": -0.0649,
-        "reason": "below_buy",
-        "detail": "closed at $55.50, at or below buy-below $67.91",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "VIPS|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "VIPS",
-        "name": "Vipshop Holdings Limited",
-        "price": 12.06,
-        "intrinsic_value": 250.19,
-        "buy_below": 175.13,
-        "discount_to_value": 0.9518,
-        "vs_buy_below": -0.9311,
-        "change_1d": -0.0274,
-        "change_1m": -0.1242,
-        "reason": "below_buy",
-        "detail": "closed at $12.06, at or below buy-below $175.13",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "WABC|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -2653,28 +2147,6 @@
         "timestamp": "2026-12-09 15:16 EST",
         "source": "intraday",
         "tier": "act_now"
-      }
-    },
-    "WRB|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "WRB",
-        "name": "W. R. Berkley Corporation",
-        "price": 76.89,
-        "intrinsic_value": 194.78,
-        "buy_below": 136.35,
-        "discount_to_value": 0.6052,
-        "vs_buy_below": -0.4361,
-        "change_1d": 0.0034,
-        "change_1m": 0.0023,
-        "reason": "below_buy",
-        "detail": "closed at $76.89, at or below buy-below $136.35",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
       }
     },
     "WSM|down_1m": {
@@ -2731,72 +2203,6 @@
         "tier": "watch"
       }
     },
-    "XYF|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "XYF",
-        "name": "X Financial",
-        "price": 5.14,
-        "intrinsic_value": 8.85,
-        "buy_below": 6.2,
-        "discount_to_value": 0.4192,
-        "vs_buy_below": -0.171,
-        "change_1d": 0.0078,
-        "change_1m": 0.0363,
-        "reason": "below_buy",
-        "detail": "closed at $5.14, at or below buy-below $6.20",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "YALA|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "YALA",
-        "name": "Yalla Group Limited",
-        "price": 5.77,
-        "intrinsic_value": 20.84,
-        "buy_below": 14.59,
-        "discount_to_value": 0.7231,
-        "vs_buy_below": -0.6045,
-        "change_1d": 0.0052,
-        "change_1m": 0.023,
-        "reason": "below_buy",
-        "detail": "closed at $5.77, at or below buy-below $14.59",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
-    "YETI|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "YETI",
-        "name": "YETI Holdings, Inc.",
-        "price": 37.02,
-        "intrinsic_value": 64.87,
-        "buy_below": 45.41,
-        "discount_to_value": 0.4293,
-        "vs_buy_below": -0.1848,
-        "change_1d": 0.0052,
-        "change_1m": -0.234,
-        "reason": "down_1m",
-        "detail": "closed -23.4% vs $48.33 about a month earlier",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "YETI|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -2851,32 +2257,10 @@
         "tier": "act_now"
       }
     },
-    "YRD|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "YRD",
-        "name": "Yiren Digital Ltd",
-        "price": 0.36,
-        "intrinsic_value": 13.56,
-        "buy_below": 9.49,
-        "discount_to_value": 0.9735,
-        "vs_buy_below": -0.9621,
-        "change_1d": 0.1026,
-        "change_1m": -0.087,
-        "reason": "below_buy",
-        "detail": "closed at $0.36, at or below buy-below $9.49",
-        "price_date": "2026-12-04",
-        "timestamp": "2026-12-07 15:30 EST",
-        "source": "nightly"
-      }
-    },
     "ROST|new_report|0000745732-26-000050": {
       "tier": "watch",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-07 17:50 EST",
       "flag": {
         "ticker": "ROST",
@@ -4104,7 +3488,7 @@
     "BRC|new_report|0000746598-26-000060": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 12:01 EST",
       "flag": {
         "ticker": "BRC",
@@ -4127,7 +3511,7 @@
     "BRC|new_report|0000746598-26-000062": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 12:01 EST",
       "flag": {
         "ticker": "BRC",
@@ -4179,7 +3563,7 @@
     "ASO|new_report|0001817358-26-000160": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 12:01 EST",
       "flag": {
         "ticker": "ASO",
@@ -4361,7 +3745,7 @@
     "LULU|new_report|0001397187-26-000150": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "LULU",
@@ -4413,7 +3797,7 @@
     "SHOE|new_report|0001193125-26-491007": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "SHOE",
@@ -4465,7 +3849,7 @@
     "ASO|new_report|0001817358-26-000162": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "ASO",
@@ -4517,7 +3901,7 @@
     "LULU|new_report|0001397187-26-000149": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "LULU",
@@ -4540,7 +3924,7 @@
     "DDS|insider_buy_after_drop|0000906131-26-000006": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "DDS",
@@ -4605,7 +3989,7 @@
     "BR|new_report|0001140361-26-047409": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "BR",
@@ -4628,7 +4012,7 @@
     "CASY|new_report|0000726958-26-000094": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "CASY",
@@ -4680,7 +4064,7 @@
     "CASY|new_report|0000726958-26-000093": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "CASY",
@@ -4703,7 +4087,7 @@
     "ETD|insider_buy_after_drop|0001437749-26-039145": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "ETD",
@@ -4771,7 +4155,7 @@
     "WHD|insider_buy_after_drop|0001628280-26-077956": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "WHD",
@@ -4837,7 +4221,7 @@
     "NTB|insider_buy_after_drop|0001653242-26-000186": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "NTB",
@@ -4902,7 +4286,7 @@
     "CCB|insider_buy_after_drop|0001019966-26-000012": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "CCB",
@@ -5180,7 +4564,7 @@
     "ADBE|new_report|0000796343-26-000177": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "ADBE",
@@ -5203,7 +4587,7 @@
     "AVGO|new_report|0001730168-26-000089": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "AVGO",
@@ -5226,7 +4610,7 @@
     "NVDA|new_report|0001045810-26-000101": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": null,
       "flag": {
         "ticker": "NVDA",
@@ -5278,7 +4662,7 @@
     "ETD|insider_buy_after_drop|0001437749-26-039265": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": null,
       "flag": {
         "ticker": "ETD",
@@ -5347,7 +4731,7 @@
     "VRTS|insider_buy_after_drop|0001385266-26-000010": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": null,
       "flag": {
         "ticker": "VRTS",
@@ -5415,7 +4799,7 @@
     "CPRT|new_report|0001193125-26-492197": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": null,
       "flag": {
         "ticker": "CPRT",
@@ -5467,7 +4851,7 @@
     "IESC|insider_buy_after_drop|0002039454-26-000007": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "emailed": null,
       "flag": {
         "ticker": "IESC",
