@@ -20268,14 +20268,11 @@
       "week52_high": 34.59,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-06-30 (filed 2026-08-06): year to date revenue +1%, net income +3% vs a year earlier",
+        "summary": "10-K for the period ending 2026-09-30 (filed 2026-12-10): full year revenue +2%, net income +1% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-06-30",
-        "filed": "2026-08-06",
-        "accession": "0001437749-26-026255",
-        "ttm_net_income": 47641000,
-        "ttm_revenue": 1343835000
+        "seen": "2026-12-10 16:23 EST",
+        "accession": "0001437749-26-039368",
+        "form": "10-K"
       },
       "sic": 5411,
       "sic_description": "Retail-Grocery Stores",
@@ -20371,7 +20368,8 @@
         "2024": 36219000.0,
         "2025": 24103000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547459&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547459&type=10-K",
+      "valued_from": "10-K filed 2026-12-10 16:23 EST"
     },
     {
       "ticker": "NKE",
