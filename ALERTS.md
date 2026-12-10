@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-10 10:47 EST
+Last updated: 2026-12-10 10:57 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -11,119 +11,118 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 
 | Ticker | Name | Price | Buy-below | Intrinsic value | Discount | Reason | Detail | Email | Source | Timestamp |
 |---|---|---|---|---|---|---|---|---|---|---|
-| KBH | KB Home | $44.04 | $135.61 | $193.74 | +77.3% | At or below buy-below price | trading at $44.04, at or below buy-below $135.61 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| KBH | KB Home | $44.08 | $135.61 | $193.74 | +77.2% | At or below buy-below price | trading at $44.08, at or below buy-below $135.61 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | KBH | KB Home | $46.30 | $135.61 | $193.74 | +76.1% | At or below buy-below price | closed at $46.30, at or below buy-below $135.61 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| LKQ | LKQ Corp | $18.61 | $52.28 | $74.69 | +75.1% | At or below buy-below price | trading at $18.61, at or below buy-below $52.28 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| LKQ | LKQ Corp | $18.65 | $52.28 | $74.69 | +75.0% | At or below buy-below price | trading at $18.65, at or below buy-below $52.28 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.26 | $39.14 | $55.91 | +74.5% | Insider bought shares after a drop | Treanor Adam (director) bought 3,500 shares on the open market at about $14.33, $50,155 in all, on 2026-12-08 to 2026-12-09; the stock is 44% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-09 16:56 EST |
 | LKQ | LKQ Corp | $19.10 | $52.28 | $74.69 | +74.4% | At or below buy-below price | closed at $19.10, at or below buy-below $52.28 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| ETD | Ethan Allen Interiors Inc. | $14.37 | $39.14 | $55.91 | +74.3% | At or below buy-below price | trading at $14.37, at or below buy-below $39.14 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| ETD | Ethan Allen Interiors Inc. | $14.31 | $39.14 | $55.91 | +74.4% | At or below buy-below price | trading at $14.31, at or below buy-below $39.14 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.52 | $39.14 | $55.91 | +74.0% | Insider bought shares after a drop | OReilly Lindsay (director) bought 5,000 shares on the open market at about $14.39, $71,975 in all, on 2026-12-08; the stock is 43% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-08 16:47 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.78 | $39.14 | $55.91 | +73.6% | Down sharply over about a month | closed -27.3% vs $20.34 about a month earlier | Sunday digest | nightly | 2026-12-09 20:21 EST |
 | ETD | Ethan Allen Interiors Inc. | $14.78 | $39.14 | $55.91 | +73.6% | At or below buy-below price | closed at $14.78, at or below buy-below $39.14 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| SHOE | Shoe Station Group Inc | $9.75 | $21.01 | $30.01 | +67.5% | At or below buy-below price | trading at $9.75, at or below buy-below $21.01 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| SHOE | Shoe Station Group Inc | $9.76 | $21.01 | $30.01 | +67.5% | At or below buy-below price | trading at $9.76, at or below buy-below $21.01 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | SHOE | Shoe Station Group Inc | $10.04 | $21.01 | $30.01 | +66.5% | Down sharply over about a month | closed -35.0% vs $15.44 about a month earlier | Sunday digest | nightly | 2026-12-09 20:21 EST |
 | SHOE | Shoe Station Group Inc | $10.04 | $21.01 | $30.01 | +66.5% | At or below buy-below price | closed at $10.04, at or below buy-below $21.01 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | PPC | Pilgrims Pride Corp | $28.66 | $57.79 | $82.55 | +65.3% | At or below buy-below price | closed at $28.66, at or below buy-below $57.79 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| LEN | Lennar Corporation | $76.25 | $153.34 | $219.06 | +65.2% | At or below buy-below price | trading at $76.25, at or below buy-below $153.34 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| PPC | Pilgrims Pride Corp | $28.85 | $57.79 | $82.55 | +65.0% | At or below buy-below price | trading at $28.85, at or below buy-below $57.79 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| LULU | lululemon athletica inc. | $94.51 | $186.28 | $266.11 | +64.5% | At or below buy-below price | trading at $94.51, at or below buy-below $186.28 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| LEN | Lennar Corporation | $76.11 | $153.34 | $219.06 | +65.3% | At or below buy-below price | trading at $76.11, at or below buy-below $153.34 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| PPC | Pilgrims Pride Corp | $28.73 | $57.79 | $82.55 | +65.2% | At or below buy-below price | trading at $28.73, at or below buy-below $57.79 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| LULU | lululemon athletica inc. | $93.82 | $186.28 | $266.11 | +64.7% | At or below buy-below price | trading at $93.82, at or below buy-below $186.28 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | LEN | Lennar Corporation | $79.22 | $153.34 | $219.06 | +63.8% | At or below buy-below price | closed at $79.22, at or below buy-below $153.34 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | LULU | lululemon athletica inc. | $99.64 | $186.28 | $266.11 | +62.6% | At or below buy-below price | closed at $99.64, at or below buy-below $186.28 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| PYPL | PayPal Holdings, Inc. | $54.83 | $99.03 | $141.47 | +61.2% | At or below buy-below price | trading at $54.83, at or below buy-below $99.03 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| PYPL | PayPal Holdings, Inc. | $54.58 | $99.03 | $141.47 | +61.4% | At or below buy-below price | trading at $54.58, at or below buy-below $99.03 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | VRTS | Virtus Investment Partners, Inc. | $109.73 | $196.53 | $280.76 | +60.9% | Insider bought shares after a drop | MORRIS W HOWARD (director) bought 2,037 shares on the open market at about $110.95, $226,000 in all, on 2026-12-07; the stock is 38% below its 52-week high of $175.66 | Daily watch email | filings | 2026-12-09 17:06 EST |
-| GEF | Greif Inc | $63.99 | $114.55 | $163.64 | +60.9% | At or below buy-below price | trading at $63.99, at or below buy-below $114.55 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| GEF | Greif Inc | $64.02 | $114.55 | $163.64 | +60.9% | At or below buy-below price | trading at $64.02, at or below buy-below $114.55 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| VRTS | Virtus Investment Partners, Inc. | $111.83 | $196.53 | $280.76 | +60.2% | At or below buy-below price | trading at $111.83, at or below buy-below $196.53 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | VRTS | Virtus Investment Partners, Inc. | $112.41 | $196.53 | $280.76 | +60.0% | At or below buy-below price | closed at $112.41, at or below buy-below $196.53 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | GEF | Greif Inc | $65.58 | $114.55 | $163.64 | +59.9% | At or below buy-below price | closed at $65.58, at or below buy-below $114.55 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| VRTS | Virtus Investment Partners, Inc. | $112.67 | $196.53 | $280.76 | +59.9% | At or below buy-below price | trading at $112.67, at or below buy-below $196.53 | Emailed right away | intraday | 2026-12-10 10:42 EST |
 | PYPL | PayPal Holdings, Inc. | $56.81 | $99.03 | $141.47 | +59.8% | At or below buy-below price | closed at $56.81, at or below buy-below $99.03 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | LFVN | LifeVantage Corp | $3.81 | $6.63 | $9.47 | +59.8% | Down sharply over about a month | closed -28.0% vs $5.29 about a month earlier | Sunday digest | nightly | 2026-12-09 20:21 EST |
 | LFVN | LifeVantage Corp | $3.81 | $6.63 | $9.47 | +59.8% | At or below buy-below price | closed at $3.81, at or below buy-below $6.63 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| LFVN | LifeVantage Corp | $3.84 | $6.63 | $9.47 | +59.5% | At or below buy-below price | trading at $3.84, at or below buy-below $6.63 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| UFPI | UFP Industries, Inc. | $77.87 | $132.10 | $188.72 | +58.7% | At or below buy-below price | trading at $77.87, at or below buy-below $132.10 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| LFVN | LifeVantage Corp | $3.84 | $6.63 | $9.47 | +59.5% | At or below buy-below price | trading at $3.84, at or below buy-below $6.63 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| UFPI | UFP Industries, Inc. | $77.91 | $132.10 | $188.72 | +58.7% | At or below buy-below price | trading at $77.91, at or below buy-below $132.10 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | UFPI | UFP Industries, Inc. | $80.16 | $132.10 | $188.72 | +57.5% | At or below buy-below price | closed at $80.16, at or below buy-below $132.10 | Emailed right away | nightly | 2026-12-09 20:21 EST |
+| PNRG | Primeenergy Resources Corp | $243.15 | $397.81 | $568.30 | +57.2% | At or below buy-below price | trading at $243.15, at or below buy-below $397.81 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | PNRG | Primeenergy Resources Corp | $248.25 | $397.81 | $568.30 | +56.3% | At or below buy-below price | closed at $248.25, at or below buy-below $397.81 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| PNRG | Primeenergy Resources Corp | $249.00 | $397.81 | $568.30 | +56.2% | At or below buy-below price | trading at $249.00, at or below buy-below $397.81 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| BCC | Boise Cascade Co | $61.85 | $98.79 | $141.12 | +56.2% | At or below buy-below price | trading at $61.85, at or below buy-below $98.79 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| ADBE | Adobe Inc | $201.03 | $314.99 | $449.99 | +55.3% | At or below buy-below price | trading at $201.03, at or below buy-below $314.99 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| BCC | Boise Cascade Co | $62.25 | $98.79 | $141.12 | +55.9% | At or below buy-below price | trading at $62.25, at or below buy-below $98.79 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| ADBE | Adobe Inc | $203.73 | $314.99 | $449.99 | +54.7% | At or below buy-below price | trading at $203.73, at or below buy-below $314.99 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | BCC | Boise Cascade Co | $64.36 | $98.79 | $141.12 | +54.4% | At or below buy-below price | closed at $64.36, at or below buy-below $98.79 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | ADBE | Adobe Inc | $208.10 | $314.99 | $449.99 | +53.8% | At or below buy-below price | closed at $208.10, at or below buy-below $314.99 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| DECK | Deckers Outdoor Corporation | $74.53 | $111.68 | $159.55 | +53.3% | At or below buy-below price | trading at $74.53, at or below buy-below $111.68 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| BKE | The Buckle, Inc. | $40.68 | $60.10 | $85.86 | +52.6% | At or below buy-below price | trading at $40.68, at or below buy-below $60.10 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| DECK | Deckers Outdoor Corporation | $74.68 | $111.68 | $159.55 | +53.2% | At or below buy-below price | trading at $74.68, at or below buy-below $111.68 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| BKE | The Buckle, Inc. | $40.74 | $60.10 | $85.86 | +52.5% | At or below buy-below price | trading at $40.74, at or below buy-below $60.10 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | BKE | The Buckle, Inc. | $41.56 | $60.10 | $85.86 | +51.6% | At or below buy-below price | closed at $41.56, at or below buy-below $60.10 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | DECK | Deckers Outdoor Corporation | $78.42 | $111.68 | $159.55 | +50.8% | At or below buy-below price | closed at $78.42, at or below buy-below $111.68 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| CRUS | Cirrus Logic, Inc. | $102.93 | $143.02 | $204.31 | +49.6% | At or below buy-below price | trading at $102.93, at or below buy-below $143.02 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| BYD | Boyd Gaming Corporation | $75.25 | $104.49 | $149.27 | +49.6% | At or below buy-below price | trading at $75.25, at or below buy-below $104.49 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| NVR | NVR, Inc. | $5,359.52 | $7,370.68 | $10,529.55 | +49.1% | At or below buy-below price | trading at $5,359.52, at or below buy-below $7,370.68 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| CRUS | Cirrus Logic, Inc. | $102.94 | $143.02 | $204.31 | +49.6% | At or below buy-below price | trading at $102.94, at or below buy-below $143.02 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| BYD | Boyd Gaming Corporation | $75.27 | $104.49 | $149.27 | +49.6% | At or below buy-below price | trading at $75.27, at or below buy-below $104.49 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| NVR | NVR, Inc. | $5,322.02 | $7,370.68 | $10,529.55 | +49.5% | At or below buy-below price | trading at $5,322.02, at or below buy-below $7,370.68 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | BYD | Boyd Gaming Corporation | $76.07 | $104.49 | $149.27 | +49.0% | At or below buy-below price | closed at $76.07, at or below buy-below $104.49 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | CRUS | Cirrus Logic, Inc. | $105.78 | $143.02 | $204.31 | +48.2% | At or below buy-below price | closed at $105.78, at or below buy-below $143.02 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | NVR | NVR, Inc. | $5,565.15 | $7,370.68 | $10,529.55 | +47.1% | At or below buy-below price | closed at $5,565.15, at or below buy-below $7,370.68 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| YETI | YETI Holdings, Inc. | $35.83 | $45.41 | $64.87 | +44.8% | At or below buy-below price | trading at $35.83, at or below buy-below $45.41 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| MTG | MGIC Investment Corporation | $26.32 | $33.10 | $47.28 | +44.3% | At or below buy-below price | trading at $26.32, at or below buy-below $33.10 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| DDS | Dillard's, Inc. | $503.35 | $631.23 | $901.76 | +44.2% | At or below buy-below price | trading at $503.35, at or below buy-below $631.23 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| YETI | YETI Holdings, Inc. | $35.55 | $45.41 | $64.87 | +45.2% | At or below buy-below price | trading at $35.55, at or below buy-below $45.41 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| MTG | MGIC Investment Corporation | $26.29 | $33.10 | $47.28 | +44.4% | At or below buy-below price | trading at $26.29, at or below buy-below $33.10 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | DDS | Dillard's, Inc. | $504.49 | $631.23 | $901.76 | +44.0% | Insider bought shares after a drop | CONNOR ROBERT C (director) bought 1,000 shares on the open market at about $515.00, $515,000 in all, on 2026-12-07; the stock is 32% below its 52-week high of $741.98 | Daily watch email | filings | 2026-12-08 16:13 EST |
 | MTG | MGIC Investment Corporation | $26.54 | $33.10 | $47.28 | +43.9% | At or below buy-below price | closed at $26.54, at or below buy-below $33.10 | Emailed right away | nightly | 2026-12-09 20:21 EST |
+| DDS | Dillard's, Inc. | $506.32 | $631.23 | $901.76 | +43.9% | At or below buy-below price | trading at $506.32, at or below buy-below $631.23 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | YETI | YETI Holdings, Inc. | $36.89 | $45.41 | $64.87 | +43.1% | At or below buy-below price | closed at $36.89, at or below buy-below $45.41 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| TOL | Toll Brothers Inc | $139.61 | $170.23 | $243.18 | +42.6% | At or below buy-below price | trading at $139.61, at or below buy-below $170.23 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| AGCO | AGCO Corporation | $96.27 | $116.90 | $167.00 | +42.4% | At or below buy-below price | trading at $96.27, at or below buy-below $116.90 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| TOL | Toll Brothers Inc | $139.60 | $170.23 | $243.18 | +42.6% | At or below buy-below price | trading at $139.60, at or below buy-below $170.23 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| AGCO | AGCO Corporation | $96.27 | $116.90 | $167.00 | +42.4% | At or below buy-below price | trading at $96.27, at or below buy-below $116.90 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | MBIN | Merchants Bancorp | $46.39 | $55.89 | $79.84 | +41.9% | At or below buy-below price | closed at $46.39, at or below buy-below $55.89 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| ACGL | Arch Capital Group Ltd. | $103.36 | $123.92 | $177.03 | +41.6% | At or below buy-below price | trading at $103.36, at or below buy-below $123.92 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| ACGL | Arch Capital Group Ltd. | $103.01 | $123.92 | $177.03 | +41.8% | At or below buy-below price | trading at $103.01, at or below buy-below $123.92 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | DDS | Dillard's, Inc. | $526.61 | $631.23 | $901.76 | +41.6% | At or below buy-below price | closed at $526.61, at or below buy-below $631.23 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | ACGL | Arch Capital Group Ltd. | $103.64 | $123.92 | $177.03 | +41.5% | At or below buy-below price | closed at $103.64, at or below buy-below $123.92 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| CASH | Pathward Financial Inc | $67.97 | $81.19 | $115.98 | +41.4% | At or below buy-below price | trading at $67.97, at or below buy-below $81.19 | Emailed right away | intraday | 2026-12-10 10:42 EST |
 | TOL | Toll Brothers Inc | $142.69 | $170.23 | $243.18 | +41.3% | At or below buy-below price | closed at $142.69, at or below buy-below $170.23 | Emailed right away | nightly | 2026-12-09 20:21 EST |
+| CASH | Pathward Financial Inc | $68.14 | $81.19 | $115.98 | +41.2% | At or below buy-below price | trading at $68.14, at or below buy-below $81.19 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | CASH | Pathward Financial Inc | $68.83 | $81.19 | $115.98 | +40.6% | At or below buy-below price | closed at $68.83, at or below buy-below $81.19 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | NMIH | NMI Holdings, Inc. | $37.33 | $44.02 | $62.88 | +40.6% | At or below buy-below price | closed at $37.33, at or below buy-below $44.02 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | AGCO | AGCO Corporation | $99.53 | $116.90 | $167.00 | +40.4% | At or below buy-below price | closed at $99.53, at or below buy-below $116.90 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| SFM | Sprouts Farmers Market Inc | $51.61 | $60.48 | $86.40 | +40.3% | At or below buy-below price | trading at $51.61, at or below buy-below $60.48 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| SFM | Sprouts Farmers Market Inc | $51.66 | $60.48 | $86.40 | +40.2% | At or below buy-below price | trading at $51.66, at or below buy-below $60.48 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | SFM | Sprouts Farmers Market Inc | $51.69 | $60.48 | $86.40 | +40.2% | At or below buy-below price | closed at $51.69, at or below buy-below $60.48 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | DHI | D.R. Horton, Inc. | $148.31 | $173.28 | $247.54 | +40.1% | At or below buy-below price | closed at $148.31, at or below buy-below $173.28 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| NEU | NewMarket Corporation | $692.34 | $800.68 | $1,143.83 | +39.5% | At or below buy-below price | trading at $692.34, at or below buy-below $800.68 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| RDN | Radian Group Inc. | $36.30 | $41.92 | $59.88 | +39.4% | At or below buy-below price | trading at $36.30, at or below buy-below $41.92 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| RDN | Radian Group Inc. | $36.25 | $41.92 | $59.88 | +39.5% | At or below buy-below price | trading at $36.25, at or below buy-below $41.92 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| NEU | NewMarket Corporation | $694.00 | $800.68 | $1,143.83 | +39.3% | At or below buy-below price | trading at $694.00, at or below buy-below $800.68 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | RDN | Radian Group Inc. | $36.47 | $41.92 | $59.88 | +39.1% | At or below buy-below price | closed at $36.47, at or below buy-below $41.92 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | PHM | PulteGroup, Inc. | $128.05 | $146.20 | $208.86 | +38.7% | At or below buy-below price | closed at $128.05, at or below buy-below $146.20 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| POOL | Pool Corporation | $212.36 | $241.73 | $345.33 | +38.5% | At or below buy-below price | trading at $212.36, at or below buy-below $241.73 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| G | Genpact Limited | $44.42 | $50.60 | $72.29 | +38.6% | At or below buy-below price | trading at $44.42, at or below buy-below $50.60 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | NEU | NewMarket Corporation | $703.62 | $800.68 | $1,143.83 | +38.5% | At or below buy-below price | closed at $703.62, at or below buy-below $800.68 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| G | Genpact Limited | $44.47 | $50.60 | $72.29 | +38.5% | At or below buy-below price | trading at $44.47, at or below buy-below $50.60 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| ESNT | Essent Group Ltd. | $62.93 | $71.24 | $101.77 | +38.2% | At or below buy-below price | trading at $62.93, at or below buy-below $71.24 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| POOL | Pool Corporation | $212.67 | $241.73 | $345.33 | +38.4% | At or below buy-below price | trading at $212.67, at or below buy-below $241.73 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| ESNT | Essent Group Ltd. | $62.93 | $71.24 | $101.77 | +38.2% | At or below buy-below price | trading at $62.93, at or below buy-below $71.24 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | ESNT | Essent Group Ltd. | $63.31 | $71.24 | $101.77 | +37.8% | At or below buy-below price | closed at $63.31, at or below buy-below $71.24 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | G | Genpact Limited | $45.36 | $50.60 | $72.29 | +37.2% | At or below buy-below price | closed at $45.36, at or below buy-below $50.60 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| MCFT | Mastercraft Boat Holdings Inc | $21.56 | $24.02 | $34.31 | +37.2% | At or below buy-below price | trading at $21.56, at or below buy-below $24.02 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| MCFT | Mastercraft Boat Holdings Inc | $21.63 | $24.02 | $34.31 | +37.0% | At or below buy-below price | trading at $21.63, at or below buy-below $24.02 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | POOL | Pool Corporation | $218.27 | $241.73 | $345.33 | +36.8% | At or below buy-below price | closed at $218.27, at or below buy-below $241.73 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| RM | Regional Management Corp | $31.07 | $34.12 | $48.75 | +36.3% | At or below buy-below price | trading at $31.07, at or below buy-below $34.12 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| RM | Regional Management Corp | $31.07 | $34.12 | $48.75 | +36.3% | At or below buy-below price | trading at $31.07, at or below buy-below $34.12 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | MCFT | Mastercraft Boat Holdings Inc | $22.01 | $24.02 | $34.31 | +35.9% | At or below buy-below price | closed at $22.01, at or below buy-below $24.02 | Emailed right away | nightly | 2026-12-09 20:21 EST |
 | LDOS | Leidos Holdings, Inc. | $142.39 | $154.10 | $220.15 | +35.3% | At or below buy-below price | closed at $142.39, at or below buy-below $154.10 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| LDOS | Leidos Holdings, Inc. | $142.76 | $154.10 | $220.15 | +35.1% | At or below buy-below price | trading at $142.76, at or below buy-below $154.10 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| LDOS | Leidos Holdings, Inc. | $142.90 | $154.10 | $220.15 | +35.1% | At or below buy-below price | trading at $142.90, at or below buy-below $154.10 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | RM | Regional Management Corp | $31.66 | $34.12 | $48.75 | +35.1% | At or below buy-below price | closed at $31.66, at or below buy-below $34.12 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| INTU | Intuit Inc. | $276.65 | $291.09 | $415.84 | +33.5% | At or below buy-below price | trading at $276.65, at or below buy-below $291.09 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| FCNCA | First Citizens BancShares, Inc. | $2,007.20 | $2,106.73 | $3,009.62 | +33.3% | At or below buy-below price | trading at $2,007.20, at or below buy-below $2,106.73 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| INTU | Intuit Inc. | $276.22 | $291.09 | $415.84 | +33.6% | At or below buy-below price | trading at $276.22, at or below buy-below $291.09 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| FCNCA | First Citizens BancShares, Inc. | $2,008.40 | $2,106.73 | $3,009.62 | +33.3% | At or below buy-below price | trading at $2,008.40, at or below buy-below $2,106.73 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | FCNCA | First Citizens BancShares, Inc. | $2,019.26 | $2,106.73 | $3,009.62 | +32.9% | At or below buy-below price | closed at $2,019.26, at or below buy-below $2,106.73 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| QCOM | QUALCOMM Incorporated | $155.98 | $160.13 | $228.76 | +31.8% | At or below buy-below price | trading at $155.98, at or below buy-below $160.13 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| QCOM | QUALCOMM Incorporated | $155.24 | $160.13 | $228.76 | +32.1% | At or below buy-below price | trading at $155.24, at or below buy-below $160.13 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | INTU | Intuit Inc. | $284.44 | $291.09 | $415.84 | +31.6% | At or below buy-below price | closed at $284.44, at or below buy-below $291.09 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| IBOC | International Bancshares Corp | $60.20 | $60.88 | $86.97 | +30.8% | At or below buy-below price | trading at $60.20, at or below buy-below $60.88 | Emailed right away | intraday | 2026-12-10 10:42 EST |
-| KFRC | Kforce Inc. | $52.50 | $52.78 | $75.40 | +30.4% | At or below buy-below price | trading at $52.50, at or below buy-below $52.78 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| IBOC | International Bancshares Corp | $60.27 | $60.88 | $86.97 | +30.7% | At or below buy-below price | trading at $60.27, at or below buy-below $60.88 | Emailed right away | intraday | 2026-12-10 10:52 EST |
+| KFRC | Kforce Inc. | $52.25 | $52.78 | $75.40 | +30.7% | At or below buy-below price | trading at $52.25, at or below buy-below $52.78 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | IBOC | International Bancshares Corp | $60.57 | $60.88 | $86.97 | +30.4% | At or below buy-below price | closed at $60.57, at or below buy-below $60.88 | Emailed right away | nightly | 2026-12-09 20:21 EST |
-| WABC | Westamerica Bancorp | $55.18 | $55.23 | $78.90 | +30.1% | At or below buy-below price | trading at $55.18, at or below buy-below $55.23 | Emailed right away | intraday | 2026-12-10 10:42 EST |
+| WABC | Westamerica Bancorp | $55.20 | $55.23 | $78.90 | +30.0% | At or below buy-below price | trading at $55.20, at or below buy-below $55.23 | Emailed right away | intraday | 2026-12-10 10:52 EST |
 | QCOM | QUALCOMM Incorporated | $160.97 | $160.13 | $228.76 | +29.6% | Within reach of buy-below price | closed at $160.97, 0.5% above buy-below $160.13 | Daily watch email | nightly | 2026-12-09 20:21 EST |
 | WABC | Westamerica Bancorp | $55.54 | $55.23 | $78.90 | +29.6% | Within reach of buy-below price | closed at $55.54, 0.6% above buy-below $55.23 | Daily watch email | nightly | 2026-12-09 20:21 EST |
-| ACN | Accenture PLC | $241.38 | $239.65 | $342.36 | +29.5% | Within reach of buy-below price | trading at $241.38, 0.7% above buy-below $239.65 | Daily watch email | intraday | 2026-12-10 10:42 EST |
+| ACN | Accenture PLC | $241.49 | $239.65 | $342.36 | +29.5% | Within reach of buy-below price | trading at $241.49, 0.8% above buy-below $239.65 | Daily watch email | intraday | 2026-12-10 10:52 EST |
 | ACN | Accenture PLC | $243.70 | $239.65 | $342.36 | +28.8% | Within reach of buy-below price | closed at $243.70, 1.7% above buy-below $239.65 | Daily watch email | nightly | 2026-12-09 20:21 EST |
 | KFRC | Kforce Inc. | $53.79 | $52.78 | $75.40 | +28.7% | Within reach of buy-below price | closed at $53.79, 1.9% above buy-below $52.78 | Daily watch email | nightly | 2026-12-09 20:21 EST |
-| SNA | Snap-On Inc | $350.28 | $332.76 | $475.37 | +26.3% | Within reach of buy-below price | trading at $350.28, 5.3% above buy-below $332.76 | Daily watch email | intraday | 2026-12-10 10:42 EST |
+| SNA | Snap-On Inc | $350.12 | $332.76 | $475.37 | +26.4% | Within reach of buy-below price | trading at $350.12, 5.2% above buy-below $332.76 | Daily watch email | intraday | 2026-12-10 10:52 EST |
 | CARG | CarGurus, Inc. | $33.44 | $31.76 | $45.37 | +26.3% | Within reach of buy-below price | closed at $33.44, 5.3% above buy-below $31.76 | Daily watch email | nightly | 2026-12-09 20:21 EST |
+| ANF | Abercrombie & Fitch Co. | $174.37 | $164.16 | $234.52 | +25.7% | Within reach of buy-below price | trading at $174.37, 6.2% above buy-below $164.16 | Daily watch email | intraday | 2026-12-10 10:52 EST |
 | ANF | Abercrombie & Fitch Co. | $174.53 | $164.16 | $234.52 | +25.6% | Within reach of buy-below price | closed at $174.53, 6.3% above buy-below $164.16 | Daily watch email | nightly | 2026-12-09 20:21 EST |
-| ANF | Abercrombie & Fitch Co. | $174.65 | $164.16 | $234.52 | +25.5% | Within reach of buy-below price | trading at $174.65, 6.4% above buy-below $164.16 | Daily watch email | intraday | 2026-12-10 10:42 EST |
 | SNA | Snap-On Inc | $354.74 | $332.76 | $475.37 | +25.4% | Within reach of buy-below price | closed at $354.74, 6.6% above buy-below $332.76 | Daily watch email | nightly | 2026-12-09 20:21 EST |
-| CSL | Carlisle Companies Incorporated | $407.13 | $378.92 | $541.31 | +24.8% | Within reach of buy-below price | trading at $407.13, 7.4% above buy-below $378.92 | Daily watch email | intraday | 2026-12-10 10:42 EST |
-| VLO | Valero Energy Corp | $341.34 | $316.60 | $452.28 | +24.5% | Within reach of buy-below price | trading at $341.34, 7.8% above buy-below $316.60 | Daily watch email | intraday | 2026-12-10 10:42 EST |
-| LOGI | Logitech international SA | $97.89 | $90.75 | $129.65 | +24.5% | Within reach of buy-below price | trading at $97.89, 7.9% above buy-below $90.75 | Daily watch email | intraday | 2026-12-10 10:42 EST |
-| ALV | Autoliv, Inc. | $119.72 | $110.78 | $158.25 | +24.3% | Within reach of buy-below price | trading at $119.72, 8.1% above buy-below $110.78 | Daily watch email | intraday | 2026-12-10 10:42 EST |
+| CSL | Carlisle Companies Incorporated | $407.22 | $378.92 | $541.31 | +24.8% | Within reach of buy-below price | trading at $407.22, 7.5% above buy-below $378.92 | Daily watch email | intraday | 2026-12-10 10:52 EST |
+| LOGI | Logitech international SA | $97.53 | $90.75 | $129.65 | +24.8% | Within reach of buy-below price | trading at $97.53, 7.5% above buy-below $90.75 | Daily watch email | intraday | 2026-12-10 10:52 EST |
+| ALV | Autoliv, Inc. | $119.55 | $110.78 | $158.25 | +24.4% | Within reach of buy-below price | trading at $119.55, 7.9% above buy-below $110.78 | Daily watch email | intraday | 2026-12-10 10:52 EST |
+| VLO | Valero Energy Corp | $342.19 | $316.60 | $452.28 | +24.3% | Within reach of buy-below price | trading at $342.19, 8.1% above buy-below $316.60 | Daily watch email | intraday | 2026-12-10 10:52 EST |
 | CSL | Carlisle Companies Incorporated | $410.93 | $378.92 | $541.31 | +24.1% | Within reach of buy-below price | closed at $410.93, 8.4% above buy-below $378.92 | Daily watch email | nightly | 2026-12-09 20:21 EST |
-| ZTS | Zoetis Inc | $81.00 | $74.60 | $106.56 | +24.0% | Within reach of buy-below price | trading at $81.00, 8.6% above buy-below $74.60 | Daily watch email | intraday | 2026-12-10 10:42 EST |
-| MGRC | McGrath RentCorp | $125.47 | $115.42 | $164.89 | +23.9% | Within reach of buy-below price | trading at $125.47, 8.7% above buy-below $115.42 | Daily watch email | intraday | 2026-12-10 10:42 EST |
+| MGRC | McGrath RentCorp | $125.23 | $115.42 | $164.89 | +24.1% | Within reach of buy-below price | trading at $125.23, 8.5% above buy-below $115.42 | Daily watch email | intraday | 2026-12-10 10:52 EST |
+| ZTS | Zoetis Inc | $81.07 | $74.60 | $106.56 | +23.9% | Within reach of buy-below price | trading at $81.07, 8.7% above buy-below $74.60 | Daily watch email | intraday | 2026-12-10 10:52 EST |
 | WHD | Cactus, Inc. | $61.79 | $56.71 | $81.01 | +23.7% | Insider bought shares after a drop | Rosenthal Gary L (director) bought 13,299 shares on the open market at about $61.78, $821,612 in all, on 2026-12-08; the stock is 17% below its 52-week high of $74.07 | Daily watch email | filings | 2026-12-08 16:57 EST |
+| CF | CF Industries Holdings Inc | $115.77 | $105.91 | $151.30 | +23.5% | Within reach of buy-below price | trading at $115.77, 9.3% above buy-below $105.91 | Daily watch email | intraday | 2026-12-10 10:52 EST |
 | ALV | Autoliv, Inc. | $121.37 | $110.78 | $158.25 | +23.3% | Within reach of buy-below price | closed at $121.37, 9.6% above buy-below $110.78 | Daily watch email | nightly | 2026-12-09 20:21 EST |
-| CF | CF Industries Holdings Inc | $116.16 | $105.91 | $151.30 | +23.2% | Within reach of buy-below price | trading at $116.16, 9.7% above buy-below $105.91 | Daily watch email | intraday | 2026-12-10 10:42 EST |
-| AEO | American Eagle Outfitters, Inc. | $19.22 | $17.52 | $25.02 | +23.2% | Within reach of buy-below price | trading at $19.22, 9.7% above buy-below $17.52 | Daily watch email | intraday | 2026-12-10 10:42 EST |
 | VLO | Valero Energy Corp | $347.56 | $316.60 | $452.28 | +23.2% | Within reach of buy-below price | closed at $347.56, 9.8% above buy-below $316.60 | Daily watch email | nightly | 2026-12-09 20:21 EST |
 | WSM | Williams-Sonoma Inc | $189.40 | $155.54 | $222.20 | +14.8% | Down sharply over about a month | closed -27.6% vs $261.68 about a month earlier | Daily watch email | nightly | 2026-12-09 20:21 EST |
 | CCB | Coastal Financial Corp (EVERETT) | $36.06 | $27.19 | $38.85 | +7.2% | Insider bought shares after a drop | HOVDE STEVEN D (director, 10% owner) bought 3,313 shares on the open market at about $36.00, $119,268 in all, on 2026-12-07; the stock is 70% below its 52-week high of $120.05 | Daily watch email | filings | 2026-12-08 19:33 EST |
@@ -165,7 +164,7 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 ## Last runs
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-09 20:21 EST, prices from 2026-12-09, 315 stocks checked, 60 flagged
-- Market-hours check (Finnhub quotes): 2026-12-10 10:42 EST, 285 stocks checked, 53 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-10 10:47 EST, 286 stocks checked, 23 flagged
+- Market-hours check (Finnhub quotes): 2026-12-10 10:52 EST, 285 stocks checked, 52 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-10 10:57 EST, 286 stocks checked, 23 flagged
 
 Quality list: 286 companies, graded 2026-12-09 23:56 EST.
