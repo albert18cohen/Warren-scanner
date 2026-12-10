@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-10 16:38 EST
+Last updated: 2026-12-10 17:18 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -153,6 +153,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | IDT | IDT Corporation | n/a | $39.20 | $56.00 | n/a | New report filed | 10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +8%, net income +24% vs a year earlier | Daily watch email | filings | 2026-12-10 16:03 EST |
 | NGVC | Natural Grocers by Vitamin Cottage Inc | n/a | $19.05 | $27.22 | n/a | New report filed | 10-K for the period ending 2026-09-30 (filed 2026-12-10): full year revenue +2%, net income +1% vs a year earlier | Daily watch email | filings | 2026-12-10 16:23 EST |
 | COST | Costco Wholesale Corp | n/a | $237.90 | $339.85 | n/a | New report filed | earnings press release (8-K) filed 2026-12-10 16:20; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-10 16:23 EST |
+| FIZZ | National Beverage Corp. | n/a | $22.97 | $32.81 | n/a | New report filed | 10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income -21% vs a year earlier | Daily watch email | filings | 2026-12-10 17:18 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -172,6 +173,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-09 20:21 EST, prices from 2026-12-09, 315 stocks checked, 60 flagged
 - Market-hours check (Finnhub quotes): 2026-12-10 16:18 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-10 16:38 EST, 286 stocks checked, 27 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-10 17:18 EST, 286 stocks checked, 28 flagged
 
 Quality list: 286 companies, graded 2026-12-09 23:56 EST.

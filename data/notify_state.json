@@ -5459,9 +5459,63 @@
         "detail": "earnings press release (8-K) filed 2026-12-10 16:20; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
+    },
+    "FIZZ|new_report|0001437749-26-039390": {
+      "tier": "watch",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "emailed": null,
+      "flag": {
+        "ticker": "FIZZ",
+        "name": "National Beverage Corp.",
+        "cik": 69891,
+        "price": null,
+        "intrinsic_value": 32.81,
+        "buy_below": 22.97,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-10 17:18 EST",
+        "source": "filings",
+        "key_suffix": "0001437749-26-039390",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039390/0001437749-26-039390-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income -21% vs a year earlier",
+        "quarterly": {
+          "form": "10-Q",
+          "fiscal_year": 2027,
+          "fiscal_period": "Q2",
+          "period_end": "2026-10-31",
+          "filed": "2026-12-10",
+          "accession": "0001437749-26-039390",
+          "ytd_days": 181,
+          "metrics": {
+            "net_income": {
+              "ytd": 80589000,
+              "ytd_prior": 102124000,
+              "change": -0.2109,
+              "ttm": 162113000
+            },
+            "revenue": {
+              "ytd": 641541000,
+              "ytd_prior": 618846000,
+              "change": 0.0367,
+              "ttm": 1203247000
+            },
+            "operating_cash_flow": {
+              "ytd": 91116000,
+              "ytd_prior": 84801000,
+              "change": 0.0745,
+              "ttm": 187569000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
-  "watch_queue": [],
+  "watch_queue": [
+    "FIZZ|new_report|0001437749-26-039390"
+  ],
   "last_watch_email": "2026-12-10",
   "last_watch_slot": "2026-12-10 16:30"
 }
