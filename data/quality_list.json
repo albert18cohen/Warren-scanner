@@ -13774,14 +13774,11 @@
       "week52_high": 84.56,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-K for the period ending 2026-07-31 (filed 2026-09-29): full year revenue +5%, net income +14% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +8%, net income +24% vs a year earlier",
         "warnings": [],
-        "form": "10-K",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-29",
-        "accession": "0001437749-26-031469",
-        "ttm_net_income": 86633000,
-        "ttm_revenue": 1297960000
+        "seen": "2026-12-10 16:03 EST",
+        "accession": "0001437749-26-039359",
+        "form": "10-Q"
       },
       "sic": 4813,
       "sic_description": "Telephone Communications (No Radiotelephone)",
@@ -13877,7 +13874,8 @@
         "2024": 59269000.0,
         "2025": 106291000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005731&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005731&type=10-K",
+      "valued_from": "10-Q filed 2026-12-10 16:03 EST"
     },
     {
       "ticker": "IDXX",
