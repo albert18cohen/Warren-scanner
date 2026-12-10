@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import alerts, digest, financials, flags, grading, moat, valuation
+from . import alerts, describe, digest, financials, flags, grading, moat, valuation
 from .finnhub import symbol_for
 from .http import HttpError
 from .log import Problems, get_logger
@@ -35,7 +35,7 @@ def latest_complete_fiscal_year(now: datetime) -> int:
 # Quality grading. It runs every night (the name "weekly" is kept so existing settings,
 # buttons and saved state keep working); the Sunday-night run also writes the digest.
 def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, now: datetime,
-               problems: Problems) -> dict:
+               problems: Problems, massive=None) -> dict:
     from . import sec   # local import keeps the pure modules import-light for tests
 
     q, v = settings["quality"], settings["valuation"]
@@ -252,6 +252,10 @@ def run_weekly(settings: dict, data_dir: Path, root: Path, sec_client, finnhub, 
     write_json(data_dir / "near_misses.json",
                {"generated_at": stamp, "note": "Companies that failed exactly one quality test.",
                 "count": len(near_misses), "stocks": sorted(near_misses, key=lambda s: s["ticker"])})
+    try:   # a plain sentence on what each business does, for the emails (never stops the job)
+        describe.refresh(data_dir, stocks, massive, settings, problems, now.astimezone(NY).date())
+    except Exception as exc:  # noqa: BLE001
+        problems.add(f"Business descriptions: {exc}")
     digest.write_and_send(root, data_dir, out, previous, now, settings)
     return out
 

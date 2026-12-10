@@ -219,6 +219,22 @@ nightly_after = "20:20"
 # Save results to the repository at least this often (and whenever flags change).
 save_every_minutes = 60
 
+[descriptions]
+# Every stock in the emails, the Sunday digest and ALERTS.md gets one plain sentence
+# on what the business does. The hand-written lines in descriptions.toml come first
+# (edit or add lines there). For a company that isn't in that file, the nightly
+# grading asks Massive (the same free key as the nightly prices) for its company
+# profile and keeps the first sentence; if Massive has nothing, it uses SEC's
+# industry name. Each company is looked up once and remembered in data/descriptions.json.
+#
+# Massive lookups per night at most (its free plan allows 5 a minute; the rest wait
+# for the next night and show SEC's industry name meanwhile).
+max_fetch_per_run = 20
+# Massive's sentence is cut to about this many words.
+max_words = 30
+# If Massive had no profile for a company, ask again after this many days.
+retry_after_days = 30
+
 [alerts]
 # HOW EMAILS WORK (each email is a GitHub Issue, which GitHub emails to you):
 #  1. Act now - one email per run, only when something NEW is at or below its

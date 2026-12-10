@@ -20,7 +20,7 @@ import os
 from datetime import date, datetime
 from pathlib import Path
 
-from . import github_issues, moat
+from . import describe, github_issues, moat
 from .flags import REASON_TEXT
 from .log import get_logger
 from .market_calendar import NY, is_trading_day, previous_trading_day
@@ -156,9 +156,9 @@ def _why(f: dict) -> str:
     return text[0].upper() + text[1:] + "."
 
 
-def _block(f: dict, also: list[dict] = ()) -> list[str]:
+def _block(f: dict, also: list[dict] = (), what: str = "") -> list[str]:
     """One short, plain block per stock. GitHub joins plain lines into one paragraph,
-    so the facts go in a bulleted list."""
+    so the facts go in a bulleted list. `what` = one plain sentence on what the business does."""
     name = f.get("name") or ""
     lines = [f"### {f['ticker']}" + (f", {name}" if name else ""), ""]
     price, bb, iv, vs = f.get("price"), f.get("buy_below"), f.get("intrinsic_value"), f.get("vs_buy_below")
@@ -171,7 +171,8 @@ def _block(f: dict, also: list[dict] = ()) -> list[str]:
         lines += [f"**{_money(price)}**{where}{value}.", ""]
     elif bb:
         lines += [f"Buy-below price before this report: **{_money(bb)}**{value}.", ""]
-    facts = [f"- **Why:** {_why(f)}"] + [f"- **Also:** {_why(o)}" for o in also]
+    facts = ([f"- **What it does:** {what}"] if what else []) + \
+        [f"- **Why:** {_why(f)}"] + [f"- **Also:** {_why(o)}" for o in also]
     if not bb and f.get("valuation_note"):
         facts.append(f"- **No buy-below price:** {f['valuation_note']}.")
     q = _quality_line(f.get("quality"))
@@ -197,15 +198,15 @@ SOURCE_TEXT = {"nightly": "closing price, Massive", "intraday": "live quote, Fin
                "filings": "SEC EDGAR"}
 
 
-def _blocks(rows: list[dict]) -> list[str]:
+def _blocks(rows: list[dict], descriptions: dict | None = None) -> list[str]:
     """One block per stock, in the order given; a second reason for the same stock is
     added to its block instead of repeating it."""
     groups: dict[str, list[dict]] = {}
     for f in rows:
         groups.setdefault(f["ticker"], []).append(f)
     out = []
-    for fl in groups.values():
-        out += _block(fl[0], fl[1:])
+    for t, fl in groups.items():
+        out += _block(fl[0], fl[1:], (descriptions or {}).get(t, ""))
     return out
 
 
@@ -291,7 +292,7 @@ def process_run(data_dir: Path, flags: list[dict], now: datetime, settings: dict
                 intro += ("\n\n**That's unusually many at once.** With Buffett's approach this should be rare, "
                           "so it may mean bad data or a market-wide drop. Check each one before acting.")
                 log.warning("Unusually many act-now items in one run: %d", len(rows))
-        body = "\n".join([intro, ""] + _blocks(rows) + _footer(_owner(settings)))
+        body = "\n".join([intro, ""] + _blocks(rows, describe.load(data_dir)) + _footer(_owner(settings)))
         result = _send(title, body, settings)
         if result is not False:
             mark = stamp if result else "off"
@@ -336,7 +337,7 @@ def send_watch_email(data_dir: Path, now: datetime, settings: dict, extra=frozen
     title = f"Watch list {when}: {_plural(len({f['ticker'] for f in rows}), 'stock')} {what}: {_names(rows)}"
     intro = ("Not at buy-below yet, but worth knowing about: new since the last watch email, "
              "closest to buy-below first.")
-    body = "\n".join([intro, ""] + _blocks(rows) + _footer(_owner(settings)))
+    body = "\n".join([intro, ""] + _blocks(rows, describe.load(data_dir)) + _footer(_owner(settings)))
     result = _send(title, body, settings)
     if result is False:
         save_state(data_dir, st)

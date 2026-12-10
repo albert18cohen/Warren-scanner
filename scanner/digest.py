@@ -6,7 +6,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import notify
+from . import describe, notify
 from .flags import REASON_TEXT
 from .market_calendar import NY
 from .storage import read_json, write_json
@@ -23,6 +23,7 @@ def build(data_dir: Path, quality: dict, previous: dict, now: datetime, settings
     local = now.astimezone(NY)
     stamp = local.strftime("%Y-%m-%d %H:%M %Z")
     stocks = {s["ticker"]: s for s in quality.get("stocks", [])}
+    what = describe.load(data_dir)       # one plain sentence on what each business does
     before = {s["ticker"]: s for s in previous.get("stocks", [])}
     joined = sorted(set(stocks) - set(before)) if before else []
     left = sorted(set(before) - set(stocks)) if before else []
@@ -47,31 +48,34 @@ def build(data_dir: Path, quality: dict, previous: dict, now: datetime, settings
           f"{quality.get('count', 0)} companies passed out of {quality.get('companies_graded', 0)} graded "
           f"(fiscal years {quality.get('fiscal_years', ['?', '?'])[0]}-{quality.get('fiscal_years', ['?', '?'])[-1]})."]
     if before:
-        md.append(f"Joined this week ({len(joined)}): {', '.join(joined) if joined else 'none'}.")
-        md.append(f"Left this week ({len(left)}): {', '.join(left) if left else 'none'}.")
+        for label, group in (("Joined", joined), ("Left", left)):
+            md.append(f"{label} this week ({len(group)}): {', '.join(group) if group else 'none'}.")
+            if group:
+                md += [""] + [f"- **{t}**" + (f", {stocks.get(t, {}).get('name')}" if stocks.get(t, {}).get("name") else "")
+                              + (f": {what[t]}" if what.get(t) else "") for t in group] + [""]
     else:
         md.append("This is the first list, so there's nothing to compare with yet.")
     when = f"closing prices from {prices.get('date')}" if prices.get("date") else "no closing prices yet"
     md += ["", f"## At or below buy-below ({when})", ""]
     if at_or_below:
-        md += ["| Ticker | Name | Close | Buy-below | vs buy-below |", "|---|---|---|---|---|"]
-        md += [f"| {t} | {(s.get('name') or '').replace('|', '/')} | {_money(c)} | {_money(s['buy_below'])} | {g:+.1%} |"
+        md += ["| Ticker | Name | What it does | Close | Buy-below | vs buy-below |", "|---|---|---|---|---|---|"]
+        md += [f"| {t} | {(s.get('name') or '').replace('|', '/')} | {describe.cell(what.get(t))} | {_money(c)} | {_money(s['buy_below'])} | {g:+.1%} |"
                for g, t, s, c in at_or_below]
     else:
         md.append("None.")
     md += ["", "## Closest to buy-below", ""]
     if closest:
-        md += ["| Ticker | Name | Close | Buy-below | Above buy-below by |", "|---|---|---|---|---|"]
-        md += [f"| {t} | {(s.get('name') or '').replace('|', '/')} | {_money(c)} | {_money(s['buy_below'])} | {g:.1%} |"
+        md += ["| Ticker | Name | What it does | Close | Buy-below | Above buy-below by |", "|---|---|---|---|---|---|"]
+        md += [f"| {t} | {(s.get('name') or '').replace('|', '/')} | {describe.cell(what.get(t))} | {_money(c)} | {_money(s['buy_below'])} | {g:.1%} |"
                for g, t, s, c in closest]
     else:
         md.append("No prices yet.")
     md += ["", "## Everything currently flagged", ""]
     if active:
-        md += ["| Ticker | Why | Email | First seen | Last seen |", "|---|---|---|---|---|"]
+        md += ["| Ticker | What it does | Why | Email | First seen | Last seen |", "|---|---|---|---|---|---|"]
         for e in active:
             f = e["flag"]
-            md.append(f"| {f['ticker']} | {REASON_TEXT.get(f['reason'], f['reason'])}: {f.get('detail', '')} | "
+            md.append(f"| {f['ticker']} | {describe.cell(what.get(f['ticker']))} | {REASON_TEXT.get(f['reason'], f['reason'])}: {f.get('detail', '')} | "
                       f"{notify.TIER_TEXT.get(e['tier'], 'Emailed right away')} | {e['first_seen']} | {e['last_seen']} |")
     else:
         md.append("Nothing.")

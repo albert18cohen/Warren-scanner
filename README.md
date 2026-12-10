@@ -152,6 +152,11 @@ so each run stops itself in time and the next scheduled one carries on.
   gross- and operating-margin steadiness, how rarely profits fall hard, steady free cash
   flow, light capital spending).
   It hints at a moat; judging the real moat is Warren's job.
+- **What it does** (in each email, the digest and ALERTS.md): one plain sentence on what
+  the business does. The lines are hand-written in `descriptions.toml` (edit them freely).
+  A company that joins the list later gets the first sentence of its Massive company
+  profile, looked up once by the nightly grading and kept in `data/descriptions.json`;
+  if Massive has none, SEC's industry name.
 
 ## Changing settings
 
@@ -233,6 +238,7 @@ fails, the run logs it and carries on with the rest.
 | File | What it is |
 |---|---|
 | `settings.toml` | every threshold, with notes |
+| `descriptions.toml` | one plain sentence on what each company does, shown in every email |
 | `run.py` | starts a job: `python run.py weekly`, `nightly`, `watch`, `intraday`, `filings` or `notify` |
 | `scanner/` | the code (grading, valuation, flags, data sources) |
 | `tests/` | checks of the math using made-up sample data |

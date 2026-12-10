@@ -4,7 +4,7 @@ from __future__ import annotations
 from datetime import datetime
 from pathlib import Path
 
-from . import notify
+from . import describe, notify
 from .flags import REASON_TEXT
 from .log import Problems, get_logger
 from .market_calendar import NY
@@ -27,7 +27,8 @@ def _pct(v) -> str:
     return "n/a" if v is None else f"{v:+.1%}"
 
 
-def render_markdown(alerts: dict, berkshire_state: dict | None = None) -> str:
+def render_markdown(alerts: dict, berkshire_state: dict | None = None,
+                    descriptions: dict | None = None) -> str:
     updated = alerts.get("updated_at", "never")
     lines = [
         "# Warren scanner alerts",
@@ -51,13 +52,13 @@ def render_markdown(alerts: dict, berkshire_state: dict | None = None) -> str:
                   "or reached its buy-below price.", ""]
     else:
         lines += ["## Current flags", "",
-                  "| Ticker | Name | Price | Buy-below | Intrinsic value | Discount | Reason | Detail | Email | Source | Timestamp |",
-                  "|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Ticker | Name | What it does | Price | Buy-below | Intrinsic value | Discount | Reason | Detail | Email | Source | Timestamp |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|---|"]
         all_flags.sort(key=lambda t: -(t[2].get("discount_to_value") or -9))
         for key, run_at, f in all_flags:
             name = (f.get("name") or "").replace("|", "/")
             lines.append(
-                f"| {f['ticker']} | {name} | {_money(f['price'])} | {_money(f.get('buy_below'))} | "
+                f"| {f['ticker']} | {name} | {describe.cell((descriptions or {}).get(f['ticker']))} | {_money(f['price'])} | {_money(f.get('buy_below'))} | "
                 f"{_money(f.get('intrinsic_value'))} | {_pct(f.get('discount_to_value'))} | "
                 f"{REASON_TEXT[f['reason']]} | {f.get('detail', '')} | "
                 f"{notify.TIER_TEXT.get(f.get('tier') or notify.tier(f), '')} | {key} | {f.get('timestamp', run_at)} |")
@@ -120,7 +121,8 @@ def record_run(data_dir: Path, root: Path, source: str, flags: list[dict], *, ch
 
     result = notify.process_run(data_dir, flags, now, settings, extra_closed)
     write_json(alerts_path, alerts)
-    (root / "ALERTS.md").write_text(render_markdown(alerts, read_json(data_dir / "berkshire.json", {})),
+    (root / "ALERTS.md").write_text(render_markdown(alerts, read_json(data_dir / "berkshire.json", {}),
+                                                         describe.load(data_dir)),
                                     encoding="utf-8")
     log.info("%s: %d flags, %d emailed now, %d queued for the next watch email%s; %d stocks checked",
              source, len(flags), len(result["emailed"]), len(result["queued"]),

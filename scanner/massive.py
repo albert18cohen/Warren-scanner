@@ -7,6 +7,7 @@ from .http import Client, HttpError, RateLimiter
 
 BASE = "https://api.massive.com"
 GROUPED_PATH = "/v2/aggs/grouped/locale/us/market/stocks/{day}"
+DETAILS_PATH = "/v3/reference/tickers/{ticker}"
 
 
 def make_client(api_key: str, settings: dict) -> "Massive":
@@ -36,6 +37,13 @@ class Massive:
                 raise NotAvailableYet(str(exc)) from exc
             raise
         return parse_grouped(payload)
+
+    def ticker_description(self, ticker: str) -> str | None:
+        """The company profile's description (a paragraph), or None if Massive has none."""
+        url = BASE + DETAILS_PATH.format(ticker=ticker.replace("-", "."))
+        payload = self.client.get_json(url, params={"apiKey": self.api_key}) or {}
+        text = ((payload.get("results") or {}).get("description") or "").strip()
+        return text or None
 
 
 def parse_grouped(payload: dict) -> dict[str, float]:

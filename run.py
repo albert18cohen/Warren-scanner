@@ -55,9 +55,11 @@ def main(argv=None) -> int:
             if not fh_key:
                 problems.add("FINNHUB_API_KEY is missing: no industry or 52-week high, "
                              "share counts from SEC instead")
+            mkey = secret("MASSIVE_API_KEY")
             result = jobs.run_weekly(settings, data_dir, ROOT, sec.make_client(ua, settings),
                                      finnhub_mod.make_client(fh_key, settings) if fh_key else None,
-                                     now, problems)
+                                     now, problems,
+                                     massive=massive_mod.make_client(mkey, settings) if mkey else None)
             nt = result.get("newer_tests") or {}
             headline = (f"Quality grading done: {result['count']} quality companies out of "
                         f"{result['companies_graded']} graded ({nt.get('kept_off_list', 0)} more would pass "
