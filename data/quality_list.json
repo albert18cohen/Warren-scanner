@@ -3210,14 +3210,11 @@
       "week52_high": 58.52,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-08-01 (filed 2026-09-10): year to date revenue +5%, net income +14% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income +8% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-08-01",
-        "filed": "2026-09-10",
-        "accession": "0000885245-26-000037",
-        "ttm_net_income": 220837000,
-        "ttm_revenue": 1328528000
+        "seen": "2026-12-10 14:43 EST",
+        "accession": "0000885245-26-000048",
+        "form": "10-Q"
       },
       "sic": 5651,
       "sic_description": "Retail-Family Clothing Stores",
@@ -3313,7 +3310,8 @@
         "2024": 199739000.0,
         "2025": 205779000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885245&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885245&type=10-K",
+      "valued_from": "10-Q filed 2026-12-10 14:43 EST"
     },
     {
       "ticker": "BMI",
