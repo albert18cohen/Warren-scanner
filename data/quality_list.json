@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09 23:56 EST",
+  "generated_at": "2026-12-10 23:48 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5878,
+  "companies_with_ticker": 5879,
   "companies_graded": 3562,
   "count": 286,
   "newer_tests": {
@@ -3212,9 +3212,12 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income +8% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-10 14:43 EST",
+        "form": "10-Q",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-10",
         "accession": "0000885245-26-000048",
-        "form": "10-Q"
+        "ttm_net_income": 220174000,
+        "ttm_revenue": 1336893000
       },
       "sic": 5651,
       "sic_description": "Retail-Family Clothing Stores",
@@ -3310,8 +3313,7 @@
         "2024": 199739000.0,
         "2025": 205779000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885245&type=10-K",
-      "valued_from": "10-Q filed 2026-12-10 14:43 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885245&type=10-K"
     },
     {
       "ticker": "BMI",
@@ -8811,7 +8813,7 @@
       "cik": 922621,
       "intrinsic_value": 140.5,
       "buy_below": 98.35,
-      "week52_high": 295.44,
+      "week52_high": 294.07,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +2%, net income +3% vs a year earlier",
@@ -11122,9 +11124,12 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income -21% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-10 17:18 EST",
+        "form": "10-Q",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-10",
         "accession": "0001437749-26-039390",
-        "form": "10-Q"
+        "ttm_net_income": 162113000,
+        "ttm_revenue": 1203247000
       },
       "sic": 2086,
       "sic_description": "Bottled & Canned Soft Drinks & Carbonated Waters",
@@ -11220,8 +11225,7 @@
         "2024": 170415000.0,
         "2025": 156112000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000069891&type=10-K",
-      "valued_from": "10-Q filed 2026-12-10 17:18 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000069891&type=10-K"
     },
     {
       "ticker": "FMCB",
@@ -13774,9 +13778,12 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +8%, net income +24% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-10 16:03 EST",
+        "form": "10-Q",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-10",
         "accession": "0001437749-26-039359",
-        "form": "10-Q"
+        "ttm_net_income": 91987000,
+        "ttm_revenue": 1322847000
       },
       "sic": 4813,
       "sic_description": "Telephone Communications (No Radiotelephone)",
@@ -13872,8 +13879,7 @@
         "2024": 59269000.0,
         "2025": 106291000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005731&type=10-K",
-      "valued_from": "10-Q filed 2026-12-10 16:03 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005731&type=10-K"
     },
     {
       "ticker": "IDXX",
@@ -17733,7 +17739,7 @@
       "cik": 1056696,
       "intrinsic_value": 110.28,
       "buy_below": 77.2,
-      "week52_high": 263.828,
+      "week52_high": 264.0,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +9%, net income -4% vs a year earlier",
@@ -19869,14 +19875,14 @@
       "metrics": {
         "years_of_data": 10,
         "loss_years": 0,
-        "avg_roe_5y": 0.2017,
+        "avg_roe_5y": 0.2012,
         "negative_fcf_years": 0,
         "latest_fiscal_year": 2025,
-        "latest_net_income": 199328000.0,
+        "latest_net_income": 197836000.0,
         "latest_revenue": 3769521000.0,
         "long_term_debt": 214095000.0,
         "debt_reported": true,
-        "debt_to_earnings": 1.07,
+        "debt_to_earnings": 1.08,
         "owner_earnings": 386418667,
         "historical_growth": 0.0529,
         "growth_used": 0.0529,
@@ -19903,8 +19909,8 @@
         },
         "dollar_test": {
           "status": "warn",
-          "value": 0.96,
-          "text": "each $1 retained in 2021-2025 added $0.96 of market value (public float, need $1.00)"
+          "value": 0.97,
+          "text": "each $1 retained in 2021-2025 added $0.97 of market value (public float, need $1.00)"
         },
         "steady_margins": {
           "status": "pass",
@@ -19919,10 +19925,10 @@
         "2019": 288865000.0,
         "2020": 251117000.0,
         "2021": 216907000.0,
-        "2022": 339786000.0,
-        "2023": 343233000.0,
-        "2024": 258594000.0,
-        "2025": 199328000.0
+        "2022": 340482000.0,
+        "2023": 343107000.0,
+        "2024": 255957000.0,
+        "2025": 197836000.0
       },
       "fcf_by_year": {
         "2016": 313173000.0,
@@ -20047,7 +20053,7 @@
       "cik": 1120193,
       "intrinsic_value": 26.44,
       "buy_below": 18.51,
-      "week52_high": 117.125,
+      "week52_high": 117.92,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-22): year to date revenue +14%, net income +23% vs a year earlier",
@@ -20268,9 +20274,12 @@
       "latest_report": {
         "summary": "10-K for the period ending 2026-09-30 (filed 2026-12-10): full year revenue +2%, net income +1% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-10 16:23 EST",
+        "form": "10-K",
+        "period_end": "2026-09-30",
+        "filed": "2026-12-10",
         "accession": "0001437749-26-039368",
-        "form": "10-K"
+        "ttm_net_income": 47132000,
+        "ttm_revenue": 1355228000
       },
       "sic": 5411,
       "sic_description": "Retail-Grocery Stores",
@@ -20366,8 +20375,7 @@
         "2024": 36219000.0,
         "2025": 24103000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547459&type=10-K",
-      "valued_from": "10-K filed 2026-12-10 16:23 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547459&type=10-K"
     },
     {
       "ticker": "NKE",
@@ -24024,7 +24032,7 @@
       "cik": 872589,
       "intrinsic_value": 797.55,
       "buy_below": 558.28,
-      "week52_high": 1060.48,
+      "week52_high": 1068.0,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +24%, net income +9% vs a year earlier",
@@ -29607,7 +29615,7 @@
       "cik": 1529192,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 20.49,
+      "week52_high": 20.39,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 5961,
@@ -31703,7 +31711,7 @@
       "cik": 1631761,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 4.51,
+      "week52_high": 4.45,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 6199,
