@@ -3378,13 +3378,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-10 21:33 EST",
+  "updated_at": "2026-12-10 21:53 EST",
   "quality_list": {
     "generated_at": "2026-12-09 23:56 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-10 21:33 EST",
+    "run_at": "2026-12-10 21:53 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
