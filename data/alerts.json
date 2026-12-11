@@ -3378,13 +3378,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-11 17:02 EST",
+  "updated_at": "2026-12-11 17:12 EST",
   "quality_list": {
     "generated_at": "2026-12-10 23:48 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-11 17:02 EST",
+    "run_at": "2026-12-11 17:12 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -4638,6 +4638,73 @@
         "valuation_note": null,
         "reason": "new_report",
         "detail": "earnings press release (8-K) filed 2026-12-11 17:00; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      },
+      {
+        "ticker": "ETD",
+        "name": "Ethan Allen Interiors Inc.",
+        "cik": 896156,
+        "price": 14.09,
+        "intrinsic_value": 55.91,
+        "buy_below": 39.14,
+        "vs_buy_below": -0.64,
+        "discount_to_value": 0.748,
+        "valuation_note": null,
+        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -12%, net income -84% vs a year earlier",
+        "report_warnings": [
+          "net income down 84% vs a year earlier (1 quarter(s) so far)",
+          "revenue down 12% vs a year earlier (1 quarter(s) so far)"
+        ],
+        "quality": {
+          "years_of_data": 10,
+          "loss_years": 0,
+          "avg_roe_5y": 0.1731,
+          "negative_fcf_years": 0,
+          "debt_to_earnings": 0.0,
+          "growth_used": 0.0738,
+          "rules": "ordinary",
+          "book_value_growth": null,
+          "equity_to_assets": null,
+          "moat": {
+            "score": 55,
+            "label": "moderate",
+            "parts": {
+              "roe_level": 0.137,
+              "roe_consistency": 0.3,
+              "margin_stability": 0.821,
+              "profit_steadiness": 0.556,
+              "fcf_steadiness": 1.0,
+              "op_margin_stability": 0.597,
+              "light_capex": 1.0
+            },
+            "median_roe": 0.1206,
+            "gross_margin_spread": 0.0261,
+            "missing": [],
+            "financial_rules": false
+          },
+          "buffett_warnings": [
+            "each $1 retained in 2021-2025 added $0.51 of market value (public float, need $1.00)"
+          ]
+        },
+        "timestamp": "2026-12-11 17:12 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "Oblak Steve (director) bought 5,000 shares on the open market at about $14.16, $70,780 in all, on 2026-12-10; the stock is 44% below its 52-week high of $25.26",
+        "key_suffix": "0001437749-26-039531",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/896156/000143774926039531/0001437749-26-039531-index.htm",
+        "insider": {
+          "shares": 5000.0,
+          "value": 70780.5,
+          "avg_price": 14.16,
+          "first_date": "2026-12-10",
+          "last_date": "2026-12-10",
+          "owners": [
+            "Oblak Steve"
+          ],
+          "roles": [
+            "director"
+          ]
+        },
         "tier": "watch"
       }
     ],

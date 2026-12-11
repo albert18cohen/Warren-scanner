@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-11 17:02 EST
+Last updated: 2026-12-11 17:12 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -17,6 +17,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.02 | $39.14 | $55.91 | +74.9% | At or below buy-below price | trading at $14.02, at or below buy-below $39.14 | Emailed right away | intraday | 2026-12-11 16:12 EST |
 | ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.09 | $39.14 | $55.91 | +74.8% | Down sharply over about a month | closed -21.9% vs $18.03 about a month earlier | Sunday digest | nightly | 2026-12-10 20:23 EST |
 | ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.09 | $39.14 | $55.91 | +74.8% | At or below buy-below price | closed at $14.09, at or below buy-below $39.14 | Emailed right away | nightly | 2026-12-10 20:23 EST |
+| ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.09 | $39.14 | $55.91 | +74.8% | Insider bought shares after a drop | Oblak Steve (director) bought 5,000 shares on the open market at about $14.16, $70,780 in all, on 2026-12-10; the stock is 44% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-11 17:12 EST |
 | LKQ | LKQ Corp | Sells used, rebuilt and aftermarket car parts to repair shops. | $18.90 | $52.28 | $74.69 | +74.7% | At or below buy-below price | trading at $18.90, at or below buy-below $52.28 | Emailed right away | intraday | 2026-12-11 16:12 EST |
 | ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.26 | $39.14 | $55.91 | +74.5% | Insider bought shares after a drop | Treanor Adam (director) bought 3,500 shares on the open market at about $14.33, $50,155 in all, on 2026-12-08 to 2026-12-09; the stock is 44% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-09 16:56 EST |
 | ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.52 | $39.14 | $55.91 | +74.0% | Insider bought shares after a drop | OReilly Lindsay (director) bought 5,000 shares on the open market at about $14.39, $71,975 in all, on 2026-12-08; the stock is 43% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-08 16:47 EST |
@@ -182,6 +183,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-10 20:23 EST, prices from 2026-12-10, 283 stocks checked, 66 flagged
 - Market-hours check (Finnhub quotes): 2026-12-11 16:12 EST, 285 stocks checked, 56 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-11 17:02 EST, 286 stocks checked, 30 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-11 17:12 EST, 286 stocks checked, 31 flagged
 
 Quality list: 286 companies, graded 2026-12-10 23:48 EST.
