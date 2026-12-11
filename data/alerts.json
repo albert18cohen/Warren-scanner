@@ -3378,13 +3378,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-11 16:32 EST",
+  "updated_at": "2026-12-11 17:02 EST",
   "quality_list": {
     "generated_at": "2026-12-10 23:48 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-11 16:32 EST",
+    "run_at": "2026-12-11 17:02 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -4621,6 +4621,23 @@
             }
           }
         },
+        "tier": "watch"
+      },
+      {
+        "ticker": "FIZZ",
+        "name": "National Beverage Corp.",
+        "cik": 69891,
+        "price": null,
+        "intrinsic_value": 32.81,
+        "buy_below": 22.97,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-11 17:02 EST",
+        "source": "filings",
+        "key_suffix": "0001437749-26-039529",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-11 17:00; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],
