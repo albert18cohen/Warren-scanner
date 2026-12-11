@@ -48,7 +48,7 @@
         "change_1d": -0.0211,
         "reason": "below_buy",
         "detail": "trading at $100.17, at or below buy-below $123.92",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -102,7 +102,7 @@
         "change_1d": 0.019,
         "reason": "below_buy",
         "detail": "trading at $207.89, at or below buy-below $314.99",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -158,7 +158,7 @@
         "change_1d": 0.0135,
         "reason": "below_buy",
         "detail": "trading at $97.30, at or below buy-below $116.90",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -213,7 +213,7 @@
         "change_1d": 0.0023,
         "reason": "below_buy",
         "detail": "trading at $60.85, at or below buy-below $98.79",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -267,7 +267,7 @@
         "change_1d": -0.01,
         "reason": "below_buy",
         "detail": "trading at $39.78, at or below buy-below $60.10",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -326,7 +326,7 @@
         "change_1d": 0.0175,
         "reason": "below_buy",
         "detail": "trading at $77.42, at or below buy-below $104.49",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -378,7 +378,7 @@
         "change_1d": -0.0083,
         "reason": "below_buy",
         "detail": "trading at $66.72, at or below buy-below $81.19",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -432,7 +432,7 @@
         "change_1d": 0.0348,
         "reason": "below_buy",
         "detail": "trading at $106.61, at or below buy-below $143.02",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -486,7 +486,7 @@
         "change_1d": -0.0793,
         "reason": "below_buy",
         "detail": "trading at $466.00, at or below buy-below $631.23",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -542,7 +542,7 @@
         "change_1d": 0.0138,
         "reason": "below_buy",
         "detail": "trading at $75.66, at or below buy-below $111.68",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -716,7 +716,7 @@
         "change_1d": -0.005,
         "reason": "below_buy",
         "detail": "trading at $14.02, at or below buy-below $39.14",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -772,7 +772,7 @@
         "change_1d": -0.0081,
         "reason": "below_buy",
         "detail": "trading at $43.99, at or below buy-below $50.60",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -826,7 +826,7 @@
         "change_1d": -0.0014,
         "reason": "below_buy",
         "detail": "trading at $62.60, at or below buy-below $114.55",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -881,7 +881,7 @@
         "change_1d": -0.0065,
         "reason": "below_buy",
         "detail": "trading at $277.49, at or below buy-below $291.09",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -941,7 +941,7 @@
         "change_1d": 0.006,
         "reason": "below_buy",
         "detail": "trading at $43.89, at or below buy-below $135.61",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -995,7 +995,7 @@
         "change_1d": -0.012,
         "reason": "below_buy",
         "detail": "trading at $141.58, at or below buy-below $154.10",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1054,7 +1054,7 @@
         "change_1d": 0.0009,
         "reason": "below_buy",
         "detail": "trading at $75.91, at or below buy-below $153.34",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1170,7 +1170,7 @@
         "change_1d": -0.0604,
         "reason": "below_buy",
         "detail": "trading at $3.58, at or below buy-below $6.63",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1226,7 +1226,7 @@
         "change_1d": 0.0178,
         "reason": "below_buy",
         "detail": "trading at $18.90, at or below buy-below $52.28",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1284,7 +1284,7 @@
         "change_1d": 0.0159,
         "reason": "below_buy",
         "detail": "trading at $95.68, at or below buy-below $186.28",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1341,7 +1341,7 @@
         "change_1d": 0.0165,
         "reason": "below_buy",
         "detail": "trading at $21.56, at or below buy-below $24.02",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1395,7 +1395,7 @@
         "change_1d": 0.0006,
         "reason": "below_buy",
         "detail": "trading at $693.14, at or below buy-below $800.68",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1565,7 +1565,7 @@
         "change_1d": -0.0066,
         "reason": "below_buy",
         "detail": "trading at $5,318.78, at or below buy-below $7,370.68",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1679,7 +1679,7 @@
         "change_1d": -0.0538,
         "reason": "below_buy",
         "detail": "trading at $232.42, at or below buy-below $397.81",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1735,7 +1735,7 @@
         "change_1d": -0.0136,
         "reason": "below_buy",
         "detail": "trading at $212.08, at or below buy-below $241.73",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1793,7 +1793,7 @@
         "change_1d": -0.0431,
         "reason": "below_buy",
         "detail": "trading at $27.51, at or below buy-below $57.79",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1848,7 +1848,7 @@
         "change_1d": 0.017,
         "reason": "below_buy",
         "detail": "trading at $55.49, at or below buy-below $99.03",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1902,7 +1902,7 @@
         "change_1d": -0.0247,
         "reason": "below_buy",
         "detail": "trading at $49.04, at or below buy-below $60.48",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2020,7 +2020,7 @@
         "change_1d": 0.0628,
         "reason": "below_buy",
         "detail": "trading at $10.16, at or below buy-below $21.01",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2074,7 +2074,7 @@
         "change_1d": -0.0054,
         "reason": "below_buy",
         "detail": "trading at $137.76, at or below buy-below $170.23",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2128,7 +2128,7 @@
         "change_1d": 0.0118,
         "reason": "below_buy",
         "detail": "trading at $77.35, at or below buy-below $132.10",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2182,7 +2182,7 @@
         "change_1d": -0.0103,
         "reason": "below_buy",
         "detail": "trading at $54.51, at or below buy-below $55.23",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2294,7 +2294,7 @@
         "change_1d": -0.0103,
         "reason": "below_buy",
         "detail": "trading at $34.43, at or below buy-below $45.41",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2467,11 +2467,11 @@
       "flag": {
         "ticker": "ANF",
         "name": "Abercrombie & Fitch Co.",
-        "price": 178.51,
+        "price": 178.66,
         "intrinsic_value": 234.52,
         "buy_below": 164.16,
-        "discount_to_value": 0.2388,
-        "vs_buy_below": 0.0874,
+        "discount_to_value": 0.2382,
+        "vs_buy_below": 0.0883,
         "cik": 1018840,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-04): year to date revenue +6%, net income +24% vs a year earlier",
@@ -2507,10 +2507,10 @@
             "operating margin swung by 5.5% (points) from year to year"
           ]
         },
-        "change_1d": 0.0015,
+        "change_1d": 0.0024,
         "reason": "near_buy",
-        "detail": "trading at $178.51, 8.7% above buy-below $164.16",
-        "timestamp": "2026-12-11 16:02 EST",
+        "detail": "trading at $178.66, 8.8% above buy-below $164.16",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2618,7 +2618,7 @@
         "change_1d": 0.0339,
         "reason": "near_buy",
         "detail": "trading at $414.63, 9.4% above buy-below $378.92",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2672,7 +2672,7 @@
         "change_1d": -0.0033,
         "reason": "below_buy",
         "detail": "trading at $62.56, at or below buy-below $71.24",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2724,7 +2724,7 @@
         "change_1d": -0.0149,
         "reason": "below_buy",
         "detail": "trading at $1,932.14, at or below buy-below $2,106.73",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2938,7 +2938,7 @@
         "change_1d": -0.002,
         "reason": "near_buy",
         "detail": "trading at $123.37, 6.9% above buy-below $115.42",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2990,7 +2990,7 @@
         "change_1d": -0.0142,
         "reason": "below_buy",
         "detail": "trading at $25.63, at or below buy-below $33.10",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -3003,11 +3003,11 @@
       "flag": {
         "ticker": "QCOM",
         "name": "QUALCOMM Incorporated",
-        "price": 155.81,
+        "price": 155.65,
         "intrinsic_value": 228.76,
         "buy_below": 160.13,
-        "discount_to_value": 0.3189,
-        "vs_buy_below": -0.027,
+        "discount_to_value": 0.3196,
+        "vs_buy_below": -0.028,
         "cik": 804328,
         "valuation_note": null,
         "latest_report": "10-K for the period ending 2026-09-27 (filed 2026-11-04): full year revenue -3%, net income +146% vs a year earlier",
@@ -3043,10 +3043,10 @@
             "operating margin swung by 9.3% (points) from year to year"
           ]
         },
-        "change_1d": 0.0254,
+        "change_1d": 0.0243,
         "reason": "below_buy",
-        "detail": "trading at $155.81, at or below buy-below $160.13",
-        "timestamp": "2026-12-11 16:02 EST",
+        "detail": "trading at $155.65, at or below buy-below $160.13",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -3097,7 +3097,7 @@
         "change_1d": -0.0017,
         "reason": "below_buy",
         "detail": "trading at $35.83, at or below buy-below $41.92",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -3151,7 +3151,7 @@
         "change_1d": 0.003,
         "reason": "below_buy",
         "detail": "trading at $30.50, at or below buy-below $34.12",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -3206,7 +3206,7 @@
         "change_1d": 0.0003,
         "reason": "near_buy",
         "detail": "trading at $345.05, 3.7% above buy-below $332.76",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3313,7 +3313,7 @@
         "change_1d": -0.0067,
         "reason": "below_buy",
         "detail": "trading at $105.84, at or below buy-below $196.53",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -3424,7 +3424,7 @@
         "change_1d": -0.0709,
         "reason": "near_buy",
         "detail": "trading at $56.83, 0.2% above buy-below $56.71",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3576,7 +3576,7 @@
         "change_1d": -0.0365,
         "reason": "near_buy",
         "detail": "trading at $332.46, 5.0% above buy-below $316.60",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3589,11 +3589,11 @@
       "flag": {
         "ticker": "CF",
         "name": "CF Industries Holdings Inc",
-        "price": 106.96,
+        "price": 107.03,
         "intrinsic_value": 151.3,
         "buy_below": 105.91,
-        "discount_to_value": 0.2931,
-        "vs_buy_below": 0.0099,
+        "discount_to_value": 0.2926,
+        "vs_buy_below": 0.0106,
         "cik": 1324404,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date revenue +16%, net income +58% vs a year earlier",
@@ -3629,10 +3629,10 @@
             "operating margin swung by 12.9% (points) from year to year"
           ]
         },
-        "change_1d": -0.0745,
+        "change_1d": -0.0739,
         "reason": "near_buy",
-        "detail": "trading at $106.96, 1.0% above buy-below $105.91",
-        "timestamp": "2026-12-11 16:02 EST",
+        "detail": "trading at $107.03, 1.1% above buy-below $105.91",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3684,7 +3684,7 @@
         "change_1d": -0.003,
         "reason": "below_buy",
         "detail": "trading at $58.95, at or below buy-below $60.88",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -4399,7 +4399,7 @@
         "change_1d": 0.011,
         "reason": "near_buy",
         "detail": "trading at $64.28, 9.7% above buy-below $58.57",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -4453,7 +4453,7 @@
         "change_1d": -0.0124,
         "reason": "near_buy",
         "detail": "trading at $93.50, 3.0% above buy-below $90.75",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -4970,7 +4970,7 @@
         "change_1d": -0.0051,
         "reason": "near_buy",
         "detail": "trading at $81.40, 9.1% above buy-below $74.60",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -5024,7 +5024,7 @@
         "change_1d": -0.0252,
         "reason": "below_buy",
         "detail": "trading at $50.66, at or below buy-below $52.78",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -5136,7 +5136,7 @@
         "change_1d": 0.0029,
         "reason": "near_buy",
         "detail": "trading at $107.06, 9.9% above buy-below $97.42",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -5190,7 +5190,7 @@
         "change_1d": -0.0047,
         "reason": "below_buy",
         "detail": "trading at $238.93, at or below buy-below $239.65",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -5757,7 +5757,7 @@
         "change_1d": -0.1116,
         "reason": "down_1d",
         "detail": "trading -11.2% vs yesterday's close $39.61",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -5809,7 +5809,7 @@
         "change_1d": -0.0145,
         "reason": "near_buy",
         "detail": "trading at $13.58, 9.3% above buy-below $12.42",
-        "timestamp": "2026-12-11 16:02 EST",
+        "timestamp": "2026-12-11 16:12 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -5879,9 +5879,61 @@
         },
         "tier": "watch"
       }
+    },
+    "AMAT|new_report|0001628280-26-078645": {
+      "tier": "watch",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "emailed": "2026-12-11 16:32 EST",
+      "flag": {
+        "ticker": "AMAT",
+        "name": "Applied Materials Inc",
+        "cik": 6951,
+        "price": null,
+        "intrinsic_value": 185.9,
+        "buy_below": 130.13,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-11 16:32 EST",
+        "source": "filings",
+        "key_suffix": "0001628280-26-078645",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-K for the period ending 2026-10-25 (filed 2026-12-11): full year revenue +21%, net income +44% vs a year earlier",
+        "quarterly": {
+          "form": "10-K",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_end": "2026-10-25",
+          "filed": "2026-12-11",
+          "accession": "0001628280-26-078645",
+          "ytd_days": 363,
+          "metrics": {
+            "net_income": {
+              "ytd": 10088000000,
+              "ytd_prior": 6998000000,
+              "change": 0.4416,
+              "ttm": 10088000000
+            },
+            "revenue": {
+              "ytd": 34446000000,
+              "ytd_prior": 28368000000,
+              "change": 0.2143,
+              "ttm": 34446000000
+            },
+            "operating_cash_flow": {
+              "ytd": 8868000000,
+              "ytd_prior": 7958000000,
+              "change": 0.1144,
+              "ttm": 8868000000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [],
   "last_watch_email": "2026-12-11",
-  "last_watch_slot": "2026-12-11 12:00"
+  "last_watch_slot": "2026-12-11 16:30"
 }
