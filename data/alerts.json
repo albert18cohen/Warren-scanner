@@ -3378,62 +3378,16 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-10 21:53 EST",
+  "updated_at": "2026-12-11 08:11 EST",
   "quality_list": {
-    "generated_at": "2026-12-09 23:56 EST",
+    "generated_at": "2026-12-10 23:48 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-10 21:53 EST",
+    "run_at": "2026-12-11 08:11 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
-      {
-        "ticker": "ROST",
-        "name": "Ross Stores Inc",
-        "cik": 745732,
-        "price": null,
-        "intrinsic_value": 93.18,
-        "buy_below": 65.23,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-07 17:49 EST",
-        "source": "filings",
-        "key_suffix": "0000745732-26-000050",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000050/0000745732-26-000050-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-Q for the period ending 2026-08-01 (filed 2026-09-01): year to date revenue +17%, net income +52% vs a year earlier",
-        "quarterly": {
-          "form": "10-Q",
-          "fiscal_year": 2026,
-          "fiscal_period": "Q2",
-          "period_end": "2026-08-01",
-          "filed": "2026-09-01",
-          "accession": "0000745732-26-000041",
-          "ytd_days": 181,
-          "metrics": {
-            "net_income": {
-              "ytd": 1501263000,
-              "ytd_prior": 987244000,
-              "change": 0.5207,
-              "ttm": 2659063000
-            },
-            "revenue": {
-              "ytd": 12275362000,
-              "ytd_prior": 10514123000,
-              "change": 0.1675,
-              "ttm": 24511798000
-            },
-            "operating_cash_flow": {
-              "ytd": 1711767000,
-              "ytd_prior": 1078077000,
-              "change": 0.5878,
-              "ttm": 3660573000
-            }
-          }
-        },
-        "tier": "watch"
-      },
       {
         "ticker": "BRC",
         "name": "Brady Corporation",

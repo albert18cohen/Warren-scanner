@@ -2697,57 +2697,6 @@
         "tier": "watch"
       }
     },
-    "DDS|down_1d": {
-      "tier": "digest",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
-      "emailed": "digest",
-      "flag": {
-        "ticker": "DDS",
-        "name": "Dillard's, Inc.",
-        "price": 504.49,
-        "intrinsic_value": 901.76,
-        "buy_below": 631.23,
-        "discount_to_value": 0.4405,
-        "vs_buy_below": -0.2008,
-        "cik": 28917,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-04): year to date revenue +1%, net income +31% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 1,
-          "avg_roe_5y": 0.4477,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 72,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.834,
-              "roe_consistency": 0.5,
-              "margin_stability": 0.587,
-              "profit_steadiness": 0.667,
-              "fcf_steadiness": 1.0
-            },
-            "median_roe": 0.225,
-            "gross_margin_spread": 0.0472,
-            "missing": [],
-            "financial_rules": false
-          }
-        },
-        "change_1d": -0.1247,
-        "reason": "down_1d",
-        "detail": "trading -12.5% vs yesterday's close $576.36",
-        "timestamp": "2026-12-08 09:25 EST",
-        "source": "intraday",
-        "tier": "digest"
-      }
-    },
     "ESNT|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -3405,57 +3354,6 @@
         "tier": "watch"
       }
     },
-    "UBCP|near_buy": {
-      "tier": "watch",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
-      "emailed": "2026-12-08 12:01 EST",
-      "flag": {
-        "ticker": "UBCP",
-        "name": "United Bancorp Inc",
-        "price": 13.5,
-        "intrinsic_value": 17.74,
-        "buy_below": 12.42,
-        "discount_to_value": 0.239,
-        "vs_buy_below": 0.087,
-        "cik": 731653,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-12): year to date net income -5% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1288,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0575,
-          "equity_to_assets": 0.0822,
-          "moat": {
-            "score": 48,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.35,
-              "roe_consistency": 0.3,
-              "profit_steadiness": 1.0
-            },
-            "median_roe": 0.115,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          }
-        },
-        "change_1d": 0.0128,
-        "reason": "near_buy",
-        "detail": "trading at $13.50, 8.7% above buy-below $12.42",
-        "timestamp": "2026-12-08 15:47 EST",
-        "source": "intraday",
-        "tier": "watch"
-      }
-    },
     "VRTS|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -3628,7 +3526,7 @@
     "BRC|new_report|0000746598-26-000060": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 12:01 EST",
       "flag": {
         "ticker": "BRC",
@@ -3651,7 +3549,7 @@
     "BRC|new_report|0000746598-26-000062": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 12:01 EST",
       "flag": {
         "ticker": "BRC",
@@ -3703,7 +3601,7 @@
     "ASO|new_report|0001817358-26-000160": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 12:01 EST",
       "flag": {
         "ticker": "ASO",
@@ -3894,7 +3792,7 @@
     "LULU|new_report|0001397187-26-000150": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "LULU",
@@ -3946,7 +3844,7 @@
     "SHOE|new_report|0001193125-26-491007": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "SHOE",
@@ -3998,7 +3896,7 @@
     "ASO|new_report|0001817358-26-000162": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "ASO",
@@ -4050,7 +3948,7 @@
     "LULU|new_report|0001397187-26-000149": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "LULU",
@@ -4073,7 +3971,7 @@
     "DDS|insider_buy_after_drop|0000906131-26-000006": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "DDS",
@@ -4138,7 +4036,7 @@
     "BR|new_report|0001140361-26-047409": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "BR",
@@ -4161,7 +4059,7 @@
     "CASY|new_report|0000726958-26-000094": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "CASY",
@@ -4213,7 +4111,7 @@
     "CASY|new_report|0000726958-26-000093": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-08 16:38 EST",
       "flag": {
         "ticker": "CASY",
@@ -4236,7 +4134,7 @@
     "ETD|insider_buy_after_drop|0001437749-26-039145": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "ETD",
@@ -4304,7 +4202,7 @@
     "WHD|insider_buy_after_drop|0001628280-26-077956": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "WHD",
@@ -4370,7 +4268,7 @@
     "NTB|insider_buy_after_drop|0001653242-26-000186": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "NTB",
@@ -4435,7 +4333,7 @@
     "CCB|insider_buy_after_drop|0001019966-26-000012": {
       "tier": "watch",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-09 12:05 EST",
       "flag": {
         "ticker": "CCB",
@@ -4721,7 +4619,7 @@
     "ADBE|new_report|0000796343-26-000177": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "ADBE",
@@ -4744,7 +4642,7 @@
     "AVGO|new_report|0001730168-26-000089": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-09 16:36 EST",
       "flag": {
         "ticker": "AVGO",
@@ -4767,7 +4665,7 @@
     "NVDA|new_report|0001045810-26-000101": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 12:07 EST",
       "flag": {
         "ticker": "NVDA",
@@ -4819,7 +4717,7 @@
     "ETD|insider_buy_after_drop|0001437749-26-039265": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 12:07 EST",
       "flag": {
         "ticker": "ETD",
@@ -4888,7 +4786,7 @@
     "VRTS|insider_buy_after_drop|0001385266-26-000010": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 12:07 EST",
       "flag": {
         "ticker": "VRTS",
@@ -4956,7 +4854,7 @@
     "CPRT|new_report|0001193125-26-492197": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 12:07 EST",
       "flag": {
         "ticker": "CPRT",
@@ -5008,7 +4906,7 @@
     "IESC|insider_buy_after_drop|0002039454-26-000007": {
       "tier": "watch",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 12:07 EST",
       "flag": {
         "ticker": "IESC",
@@ -5410,7 +5308,7 @@
     "BKE|new_report|0000885245-26-000048": {
       "tier": "watch",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 16:38 EST",
       "flag": {
         "ticker": "BKE",
@@ -5462,7 +5360,7 @@
     "IDT|new_report|0001437749-26-039359": {
       "tier": "watch",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 16:38 EST",
       "flag": {
         "ticker": "IDT",
@@ -5514,7 +5412,7 @@
     "NGVC|new_report|0001437749-26-039368": {
       "tier": "watch",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 16:38 EST",
       "flag": {
         "ticker": "NGVC",
@@ -5566,7 +5464,7 @@
     "COST|new_report|0000909832-26-000181": {
       "tier": "watch",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": "2026-12-10 16:38 EST",
       "flag": {
         "ticker": "COST",
@@ -5589,7 +5487,7 @@
     "FIZZ|new_report|0001437749-26-039390": {
       "tier": "watch",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "emailed": null,
       "flag": {
         "ticker": "FIZZ",

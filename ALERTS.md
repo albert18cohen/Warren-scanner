@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-10 21:53 EST
+Last updated: 2026-12-11 08:11 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -139,7 +139,6 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | LRCX | Lam Research Corporation | Makes the machines that etch and layer materials onto computer chips. | $177.87 | $59.61 | $85.16 | -108.9% | Down sharply over about a month | closed -20.0% vs $222.39 about a month earlier | Daily watch email | nightly | 2026-12-10 20:23 EST |
 | FIVE | Five Below, Inc. | Runs Five Below discount stores where most items cost $5 or less. | $192.16 | $61.65 | $88.08 | -118.2% | Down sharply over about a month | closed -24.2% vs $253.51 about a month earlier | Daily watch email | nightly | 2026-12-10 20:23 EST |
 | NVDA | NVIDIA Corporation | Designs the chips that power AI data centers and gaming computers. | $125.57 | $38.06 | $54.37 | -131.0% | Down sharply over about a month | closed -25.6% vs $168.89 about a month earlier | Daily watch email | nightly | 2026-12-10 20:23 EST |
-| ROST | Ross Stores Inc | Runs Ross Dress for Less and dd's DISCOUNTS off-price stores. | n/a | $65.23 | $93.18 | n/a | New report filed | 10-Q for the period ending 2026-08-01 (filed 2026-09-01): year to date revenue +17%, net income +52% vs a year earlier | Daily watch email | filings | 2026-12-07 17:49 EST |
 | BRC | Brady Corporation | Makes safety signs, labels, ID tags and label printers for factories and workplaces. | n/a | $43.57 | $62.25 | n/a | New report filed | earnings press release (8-K) filed 2026-12-08 07:08; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-08 07:15 EST |
 | BRC | Brady Corporation | Makes safety signs, labels, ID tags and label printers for factories and workplaces. | n/a | $43.57 | $62.25 | n/a | New report filed | 10-K for the period ending 2026-07-31 (filed 2026-09-03): full year revenue +10%, net income +9% vs a year earlier | Daily watch email | filings | 2026-12-08 07:25 EST |
 | ASO | Academy Sports and Outdoors, Inc. | Runs Academy Sports + Outdoors stores selling sporting goods and outdoor gear. | n/a | $39.34 | $56.20 | n/a | New report filed | earnings press release (8-K) filed 2026-12-08 08:03; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-08 08:05 EST |
@@ -179,6 +178,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-10 20:23 EST, prices from 2026-12-10, 283 stocks checked, 66 flagged
 - Market-hours check (Finnhub quotes): 2026-12-10 16:18 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-10 21:53 EST, 286 stocks checked, 28 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-11 08:11 EST, 286 stocks checked, 27 flagged
 
-Quality list: 286 companies, graded 2026-12-09 23:56 EST.
+Quality list: 286 companies, graded 2026-12-10 23:48 EST.
