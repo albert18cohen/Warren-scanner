@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-11 18:22 EST
+Last updated: 2026-12-11 19:27 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -183,6 +183,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-10 20:23 EST, prices from 2026-12-10, 283 stocks checked, 66 flagged
 - Market-hours check (Finnhub quotes): 2026-12-11 16:12 EST, 285 stocks checked, 56 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-11 18:22 EST, 286 stocks checked, 31 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-11 19:27 EST, 286 stocks checked, 31 flagged
 
 Quality list: 286 companies, graded 2026-12-10 23:48 EST.
