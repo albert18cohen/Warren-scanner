@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10 23:48 EST",
+  "generated_at": "2026-12-11 23:41 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5879,
+  "companies_with_ticker": 5880,
   "companies_graded": 3562,
   "count": 286,
   "newer_tests": {
@@ -1756,9 +1756,12 @@
       "latest_report": {
         "summary": "10-K for the period ending 2026-10-25 (filed 2026-12-11): full year revenue +21%, net income +44% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-11 16:32 EST",
+        "form": "10-K",
+        "period_end": "2026-10-25",
+        "filed": "2026-12-11",
         "accession": "0001628280-26-078645",
-        "form": "10-K"
+        "ttm_net_income": 10088000000,
+        "ttm_revenue": 34446000000
       },
       "sic": 3674,
       "sic_description": "Semiconductors & Related Devices",
@@ -1854,8 +1857,7 @@
         "2024": 7487000000.0,
         "2025": 5698000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006951&type=10-K",
-      "valued_from": "10-K filed 2026-12-11 16:32 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006951&type=10-K"
     },
     {
       "ticker": "ANF",
@@ -8519,14 +8521,14 @@
       "metrics": {
         "years_of_data": 10,
         "loss_years": 0,
-        "avg_roe_5y": 0.2747,
+        "avg_roe_5y": 0.2749,
         "negative_fcf_years": 0,
         "latest_fiscal_year": 2025,
-        "latest_net_income": 2270000000.0,
+        "latest_net_income": 2293000000.0,
         "latest_revenue": 18016000000.0,
         "long_term_debt": 7575000000.0,
         "debt_reported": true,
-        "debt_to_earnings": 3.34,
+        "debt_to_earnings": 3.3,
         "owner_earnings": 1951333333,
         "historical_growth": -0.0069,
         "growth_used": 0.0,
@@ -8571,8 +8573,8 @@
         "2021": 2303000000.0,
         "2022": 3231000000.0,
         "2023": 13219000000.0,
-        "2024": 1974000000.0,
-        "2025": 2270000000.0
+        "2024": 1968000000.0,
+        "2025": 2293000000.0
       },
       "fcf_by_year": {
         "2016": 2434000000.0,
@@ -31709,7 +31711,7 @@
       "cik": 1631761,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 4.45,
+      "week52_high": 4.4445,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 6199,
