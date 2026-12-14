@@ -3429,13 +3429,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-14 17:40 EST",
+  "updated_at": "2026-12-14 18:30 EST",
   "quality_list": {
     "generated_at": "2026-12-13 23:57 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-14 17:40 EST",
+    "run_at": "2026-12-14 18:30 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
