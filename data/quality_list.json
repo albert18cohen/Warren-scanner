@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 23:58 EST",
+  "generated_at": "2026-12-13 23:57 EST",
   "fiscal_years": [
     2016,
     2025
@@ -5772,7 +5772,7 @@
       "cik": 718413,
       "intrinsic_value": 31.51,
       "buy_below": 22.05,
-      "week52_high": 52.11,
+      "week52_high": 52.5,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-13): year to date net income +15% vs a year earlier",
