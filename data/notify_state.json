@@ -567,60 +567,6 @@
         "tier": "act_now"
       }
     },
-    "DHI|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "DHI",
-        "name": "D.R. Horton, Inc.",
-        "price": 148.31,
-        "intrinsic_value": 247.54,
-        "buy_below": 173.28,
-        "discount_to_value": 0.4009,
-        "vs_buy_below": -0.1441,
-        "cik": 882184,
-        "valuation_note": null,
-        "latest_report": "10-K for the period ending 2026-09-30 (filed 2026-11-18): full year revenue -4%, net income -19% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2219,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 75,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.501,
-              "roe_consistency": 0.8,
-              "margin_stability": 0.775,
-              "profit_steadiness": 0.889,
-              "fcf_steadiness": 1.0
-            },
-            "median_roe": 0.1751,
-            "gross_margin_spread": 0.0302,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": 0.023,
-        "change_1m": -0.0469,
-        "reason": "below_buy",
-        "detail": "closed at $148.31, at or below buy-below $173.28",
-        "price_date": "2026-12-09",
-        "timestamp": "2026-12-09 20:21 EST",
-        "source": "nightly",
-        "tier": "act_now"
-      }
-    },
     "ETD|down_1m": {
       "tier": "digest",
       "first_seen": "2026-12-07",
@@ -1448,60 +1394,6 @@
         "tier": "act_now"
       }
     },
-    "NMIH|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "NMIH",
-        "name": "NMI Holdings, Inc.",
-        "price": 37.33,
-        "intrinsic_value": 62.88,
-        "buy_below": 44.02,
-        "discount_to_value": 0.4063,
-        "vs_buy_below": -0.152,
-        "cik": 1547903,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +6%, net income +1% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1618,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (insurer)",
-          "book_value_growth": 0.2073,
-          "equity_to_assets": 0.6748,
-          "moat": {
-            "score": 81,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.72,
-              "roe_consistency": 0.9,
-              "profit_steadiness": 0.889
-            },
-            "median_roe": 0.152,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0061,
-        "change_1m": -0.0396,
-        "reason": "below_buy",
-        "detail": "closed at $37.33, at or below buy-below $44.02",
-        "price_date": "2026-12-09",
-        "timestamp": "2026-12-09 20:21 EST",
-        "source": "nightly",
-        "tier": "act_now"
-      }
-    },
     "NVDA|down_1m": {
       "tier": "watch",
       "first_seen": "2026-12-07",
@@ -1616,63 +1508,6 @@
         "detail": "closed at $5,318.78, at or below buy-below $7,370.68",
         "price_date": "2026-12-11",
         "timestamp": "2026-12-11 20:27 EST",
-        "source": "nightly",
-        "tier": "act_now"
-      }
-    },
-    "PHM|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "PHM",
-        "name": "PulteGroup, Inc.",
-        "price": 128.05,
-        "intrinsic_value": 208.86,
-        "buy_below": 146.2,
-        "discount_to_value": 0.3869,
-        "vs_buy_below": -0.1241,
-        "cik": 822416,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-22): year to date revenue -11%, net income -25% vs a year earlier",
-        "report_warnings": [
-          "revenue down 11% vs a year earlier (3 quarter(s) so far)"
-        ],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2459,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.02,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 82,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.754,
-              "roe_consistency": 0.8,
-              "profit_steadiness": 0.778,
-              "fcf_steadiness": 1.0
-            },
-            "median_roe": 0.2131,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": 0.04,
-        "change_1m": -0.0576,
-        "reason": "below_buy",
-        "detail": "closed at $128.05, at or below buy-below $146.20",
-        "price_date": "2026-12-09",
-        "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "act_now"
       }
@@ -2587,60 +2422,6 @@
         "tier": "watch"
       }
     },
-    "CARG|near_buy": {
-      "tier": "watch",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
-      "emailed": "2026-12-08 12:01 EST",
-      "flag": {
-        "ticker": "CARG",
-        "name": "CarGurus, Inc.",
-        "price": 33.44,
-        "intrinsic_value": 45.37,
-        "buy_below": 31.76,
-        "discount_to_value": 0.2629,
-        "vs_buy_below": 0.0529,
-        "cik": 1494259,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date revenue +12%, net income +18% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1624,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 49,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.427,
-              "roe_consistency": 0.556,
-              "margin_stability": 0.0,
-              "profit_steadiness": 0.667,
-              "fcf_steadiness": 1.0
-            },
-            "median_roe": 0.1641,
-            "gross_margin_spread": 0.1689,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0083,
-        "change_1m": -0.0321,
-        "reason": "near_buy",
-        "detail": "closed at $33.44, 5.3% above buy-below $31.76",
-        "price_date": "2026-12-09",
-        "timestamp": "2026-12-09 20:21 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
     "CSL|near_buy": {
       "tier": "watch",
       "first_seen": "2026-12-07",
@@ -2911,60 +2692,6 @@
         "timestamp": "2026-12-10 10:12 EST",
         "source": "intraday",
         "tier": "watch"
-      }
-    },
-    "MBIN|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
-      "emailed": "2026-12-07 20:30 EST",
-      "flag": {
-        "ticker": "MBIN",
-        "name": "Merchants Bancorp",
-        "price": 46.39,
-        "intrinsic_value": 79.84,
-        "buy_below": 55.89,
-        "discount_to_value": 0.419,
-        "vs_buy_below": -0.17,
-        "cik": 1629019,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date net income +66% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.15,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.306,
-          "equity_to_assets": 0.1173,
-          "moat": {
-            "score": 77,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.699,
-              "roe_consistency": 0.8,
-              "profit_steadiness": 0.889
-            },
-            "median_roe": 0.1499,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0107,
-        "change_1m": -0.1314,
-        "reason": "below_buy",
-        "detail": "closed at $46.39, at or below buy-below $55.89",
-        "price_date": "2026-12-09",
-        "timestamp": "2026-12-09 20:21 EST",
-        "source": "nightly",
-        "tier": "act_now"
       }
     },
     "MGRC|near_buy": {
@@ -4398,58 +4125,6 @@
         "tier": "watch"
       }
     },
-    "CAMT|down_1d": {
-      "tier": "watch",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "emailed": "2026-12-09 16:36 EST",
-      "flag": {
-        "ticker": "CAMT",
-        "name": "Camtek Ltd.",
-        "price": 85.69,
-        "intrinsic_value": null,
-        "buy_below": null,
-        "discount_to_value": null,
-        "vs_buy_below": null,
-        "cik": 1109138,
-        "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
-        "latest_report": null,
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1753,
-          "negative_fcf_years": 2,
-          "debt_to_earnings": 0.0,
-          "growth_used": null,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 69,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.436,
-              "roe_consistency": 0.7,
-              "margin_stability": 0.812,
-              "profit_steadiness": 0.889,
-              "fcf_steadiness": 0.8
-            },
-            "median_roe": 0.1654,
-            "gross_margin_spread": 0.0269,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.1072,
-        "reason": "down_1d",
-        "detail": "trading -10.7% vs yesterday's close $95.98",
-        "timestamp": "2026-12-09 15:36 EST",
-        "source": "intraday",
-        "tier": "watch"
-      }
-    },
     "AOS|near_buy": {
       "tier": "watch",
       "first_seen": "2026-12-09",
@@ -4558,60 +4233,6 @@
         "detail": "closed at $93.50, 3.0% above buy-below $90.75",
         "price_date": "2026-12-11",
         "timestamp": "2026-12-11 20:27 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
-    "QCOM|near_buy": {
-      "tier": "watch",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "emailed": "2026-12-09 16:36 EST",
-      "flag": {
-        "ticker": "QCOM",
-        "name": "QUALCOMM Incorporated",
-        "price": 160.97,
-        "intrinsic_value": 228.76,
-        "buy_below": 160.13,
-        "discount_to_value": 0.2963,
-        "vs_buy_below": 0.0052,
-        "cik": 804328,
-        "valuation_note": null,
-        "latest_report": "10-K for the period ending 2026-09-27 (filed 2026-11-04): full year revenue -3%, net income +146% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 1,
-          "avg_roe_5y": 0.4834,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 2.67,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 85,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 0.8,
-              "margin_stability": 0.796,
-              "profit_steadiness": 0.556,
-              "fcf_steadiness": 1.0
-            },
-            "median_roe": 0.3455,
-            "gross_margin_spread": 0.0283,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": 0.0272,
-        "change_1m": -0.0612,
-        "reason": "near_buy",
-        "detail": "closed at $160.97, 0.5% above buy-below $160.13",
-        "price_date": "2026-12-09",
-        "timestamp": "2026-12-09 20:21 EST",
         "source": "nightly",
         "tier": "watch"
       }
@@ -5933,7 +5554,7 @@
     "NTB|insider_buy|0001653242-26-000188": {
       "tier": "watch",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "emailed": "2026-12-11 12:06 EST",
       "flag": {
         "ticker": "NTB",
@@ -5999,7 +5620,7 @@
     "AMAT|new_report|0001628280-26-078645": {
       "tier": "watch",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "emailed": "2026-12-11 16:32 EST",
       "flag": {
         "ticker": "AMAT",
@@ -6051,7 +5672,7 @@
     "FIZZ|new_report|0001437749-26-039529": {
       "tier": "watch",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "emailed": null,
       "flag": {
         "ticker": "FIZZ",
@@ -6074,7 +5695,7 @@
     "ETD|insider_buy_after_drop|0001437749-26-039531": {
       "tier": "watch",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "emailed": null,
       "flag": {
         "ticker": "ETD",
