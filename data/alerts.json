@@ -3325,13 +3325,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-15 17:38 EST",
+  "updated_at": "2026-12-15 17:48 EST",
   "quality_list": {
     "generated_at": "2026-12-14 23:46 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-15 17:38 EST",
+    "run_at": "2026-12-15 17:48 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -3388,6 +3388,66 @@
           "last_date": "2026-12-14",
           "owners": [
             "Lynch Mark T"
+          ],
+          "roles": [
+            "director"
+          ]
+        },
+        "tier": "watch"
+      },
+      {
+        "ticker": "IBOC",
+        "name": "International Bancshares Corp",
+        "cik": 315709,
+        "price": 58.91,
+        "intrinsic_value": 86.97,
+        "buy_below": 60.88,
+        "vs_buy_below": -0.0324,
+        "discount_to_value": 0.3226,
+        "valuation_note": null,
+        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date net income +2% vs a year earlier",
+        "report_warnings": [],
+        "quality": {
+          "years_of_data": 10,
+          "loss_years": 0,
+          "avg_roe_5y": 0.1396,
+          "negative_fcf_years": null,
+          "debt_to_earnings": null,
+          "growth_used": 0.05,
+          "rules": "financial (bank)",
+          "book_value_growth": 0.073,
+          "equity_to_assets": 0.1962,
+          "moat": {
+            "score": 52,
+            "label": "weak",
+            "parts": {
+              "roe_level": 0.307,
+              "roe_consistency": 0.4,
+              "profit_steadiness": 1.0
+            },
+            "median_roe": 0.1107,
+            "gross_margin_spread": null,
+            "missing": [
+              "margin_stability"
+            ],
+            "financial_rules": true
+          },
+          "buffett_warnings": []
+        },
+        "timestamp": "2026-12-15 17:48 EST",
+        "source": "filings",
+        "reason": "insider_buy_after_drop",
+        "detail": "MILES RUDOLPH (director) bought 1,000 shares on the open market at about $59.62, $59,620 in all, on 2026-12-11; the stock is 25% below its 52-week high of $78.46",
+        "key_suffix": "0001784919-26-000002",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/315709/000178491926000002/0001784919-26-000002-index.htm",
+        "insider": {
+          "shares": 1000.0,
+          "value": 59620.0,
+          "avg_price": 59.62,
+          "first_date": "2026-12-11",
+          "last_date": "2026-12-11",
+          "owners": [
+            "MILES RUDOLPH"
           ],
           "roles": [
             "director"

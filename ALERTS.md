@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-15 17:38 EST
+Last updated: 2026-12-15 17:48 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -101,6 +101,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | WHD | Cactus, Inc. | Makes the wellheads and pressure-control equipment that sit on top of oil and gas wells. | $54.54 | $56.71 | $81.01 | +32.7% | At or below buy-below price | closed at $54.54, at or below buy-below $56.71 | Emailed right away | nightly | 2026-12-14 20:25 EST |
 | IBOC | International Bancshares Corp | Runs International Bank of Commerce, based in Laredo, Texas. | $58.59 | $60.88 | $86.97 | +32.6% | At or below buy-below price | trading at $58.59, at or below buy-below $60.88 | Emailed right away | intraday | 2026-12-15 16:18 EST |
 | IBOC | International Bancshares Corp | Runs International Bank of Commerce, based in Laredo, Texas. | $58.91 | $60.88 | $86.97 | +32.3% | At or below buy-below price | closed at $58.91, at or below buy-below $60.88 | Emailed right away | nightly | 2026-12-14 20:25 EST |
+| IBOC | International Bancshares Corp | Runs International Bank of Commerce, based in Laredo, Texas. | $58.91 | $60.88 | $86.97 | +32.3% | Insider bought shares after a drop | MILES RUDOLPH (director) bought 1,000 shares on the open market at about $59.62, $59,620 in all, on 2026-12-11; the stock is 25% below its 52-week high of $78.46 | Daily watch email | filings | 2026-12-15 17:48 EST |
 | WABC | Westamerica Bancorp | Runs Westamerica Bank in Northern and Central California. | $53.71 | $55.23 | $78.90 | +31.9% | At or below buy-below price | closed at $53.71, at or below buy-below $55.23 | Emailed right away | nightly | 2026-12-14 20:25 EST |
 | ACN | Accenture PLC | Helps big companies and governments with technology projects, consulting and outsourcing. | $233.94 | $239.65 | $342.36 | +31.7% | At or below buy-below price | closed at $233.94, at or below buy-below $239.65 | Emailed right away | nightly | 2026-12-14 20:25 EST |
 | LOGI | Logitech international SA | Makes computer mice, keyboards, webcams and headsets. | $88.71 | $90.75 | $129.65 | +31.6% | At or below buy-below price | trading at $88.71, at or below buy-below $90.75 | Emailed right away | intraday | 2026-12-15 16:18 EST |
@@ -153,6 +154,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-14 20:25 EST, prices from 2026-12-14, 283 stocks checked, 65 flagged
 - Market-hours check (Finnhub quotes): 2026-12-15 16:18 EST, 285 stocks checked, 57 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-15 17:38 EST, 286 stocks checked, 1 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-15 17:48 EST, 286 stocks checked, 2 flagged
 
 Quality list: 286 companies, graded 2026-12-14 23:46 EST.
