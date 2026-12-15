@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13 23:57 EST",
+  "generated_at": "2026-12-14 23:46 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5880,
-  "companies_graded": 3562,
+  "companies_with_ticker": 5873,
+  "companies_graded": 3557,
   "count": 286,
   "newer_tests": {
     "kept_off_list": 26,

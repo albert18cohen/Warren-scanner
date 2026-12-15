@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13 23:57 EST",
+  "generated_at": "2026-12-14 23:46 EST",
   "note": "Companies that failed exactly one quality test.",
-  "count": 1270,
+  "count": 1267,
   "stocks": [
     {
       "ticker": "AACG",
@@ -419,6 +419,11 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2023, 2024"
     },
     {
+      "ticker": "AOMC",
+      "name": "ODYSSEY MARINE EXPLORATION INC",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
+    },
+    {
       "ticker": "AOXY",
       "name": "ADVANCED OXYGEN TECHNOLOGIES INC",
       "failed": "data looks wrong: net income is more than 2x revenue in 2020"
@@ -654,6 +659,11 @@
       "failed": "diluted share count grew 3.2% a year (skipped 2022 as likely stock splits) (max 2% a year): owners are being diluted"
     },
     {
+      "ticker": "AVRX",
+      "name": "NextCure, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
+    },
+    {
       "ticker": "AVTX",
       "name": "Avalo Therapeutics, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
@@ -869,11 +879,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
-      "ticker": "BINI",
-      "name": "BOLLINGER INNOVATIONS, INC.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024"
-    },
-    {
       "ticker": "BIOF",
       "name": "BLUE BIOFUELS, INC.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019"
@@ -925,7 +930,7 @@
     },
     {
       "ticker": "BLNK",
-      "name": "Blink Charging Co.",
+      "name": "Blink Energy Co.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020, 2021"
     },
     {
@@ -1040,7 +1045,7 @@
     },
     {
       "ticker": "BTAIQ",
-      "name": "BioXcel Therapeutics, Inc.",
+      "name": "BX Liquidation, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2022, 2023, 2024, 2025"
     },
     {
@@ -3984,11 +3989,6 @@
       "failed": "long-term debt is 76.3x net income (max 4.0x)"
     },
     {
-      "ticker": "NXTC",
-      "name": "NextCure, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
-    },
-    {
       "ticker": "NXTS",
       "name": "Nexentis Technologies Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021, 2022, 2023, 2024"
@@ -4062,11 +4062,6 @@
       "ticker": "OM",
       "name": "Outset Medical, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2020"
-    },
-    {
-      "ticker": "OMEX",
-      "name": "ODYSSEY MARINE EXPLORATION INC",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
       "ticker": "OMF",
@@ -4517,11 +4512,6 @@
       "ticker": "PSMT",
       "name": "PRICESMART INC",
       "failed": "average return on equity 10.8% is not above 15%"
-    },
-    {
-      "ticker": "PSNL",
-      "name": "Personalis, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
     },
     {
       "ticker": "PSX",
@@ -5484,11 +5474,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2022"
     },
     {
-      "ticker": "TECH",
-      "name": "BIO-TECHNE Corp",
-      "failed": "average return on equity 9.9% is not above 15%"
-    },
-    {
       "ticker": "TELA",
       "name": "TELA Bio, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018"
@@ -5795,7 +5780,7 @@
     },
     {
       "ticker": "USB",
-      "name": "US BANCORP DE",
+      "name": "US BANCORP \\DE\\",
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
@@ -5814,14 +5799,14 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2025"
     },
     {
-      "ticker": "VAL",
-      "name": "Valaris Ltd",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
-    },
-    {
       "ticker": "VALU",
       "name": "VALUE LINE INC",
       "failed": "latest revenue $33,447,000 is below the minimum"
+    },
+    {
+      "ticker": "VALWF",
+      "name": "Valaris Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
     },
     {
       "ticker": "VANI",
