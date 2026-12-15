@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-14 21:55 EST
+Last updated: 2026-12-15 08:12 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -18,7 +18,6 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $13.83 | $39.14 | $55.91 | +75.3% | At or below buy-below price | trading at $13.83, at or below buy-below $39.14 | Emailed right away | intraday | 2026-12-14 16:10 EST |
 | LKQ | LKQ Corp | Sells used, rebuilt and aftermarket car parts to repair shops. | $18.74 | $52.28 | $74.69 | +74.9% | At or below buy-below price | closed at $18.74, at or below buy-below $52.28 | Emailed right away | nightly | 2026-12-14 20:25 EST |
 | LKQ | LKQ Corp | Sells used, rebuilt and aftermarket car parts to repair shops. | $18.74 | $52.28 | $74.69 | +74.9% | At or below buy-below price | trading at $18.74, at or below buy-below $52.28 | Emailed right away | intraday | 2026-12-14 16:10 EST |
-| ETD | Ethan Allen Interiors Inc. | Designs, makes and sells furniture through its own Ethan Allen showrooms. | $14.09 | $39.14 | $55.91 | +74.8% | Insider bought shares after a drop | Oblak Steve (director) bought 5,000 shares on the open market at about $14.16, $70,780 in all, on 2026-12-10; the stock is 44% below its 52-week high of $25.26 | Daily watch email | filings | 2026-12-11 17:12 EST |
 | LEN | Lennar Corporation | Builds homes across the US and offers mortgages to buyers. | $72.88 | $153.34 | $219.06 | +66.7% | At or below buy-below price | closed at $72.88, at or below buy-below $153.34 | Emailed right away | nightly | 2026-12-14 20:25 EST |
 | LEN | Lennar Corporation | Builds homes across the US and offers mortgages to buyers. | $72.88 | $153.34 | $219.06 | +66.7% | At or below buy-below price | trading at $72.88, at or below buy-below $153.34 | Emailed right away | intraday | 2026-12-14 16:10 EST |
 | SHOE | Shoe Station Group Inc | Runs family shoe stores across the US (Shoe Station, formerly Shoe Carnival). | $10.50 | $21.01 | $30.01 | +65.0% | Down sharply over about a month | closed -26.9% vs $14.36 about a month earlier | Sunday digest | nightly | 2026-12-14 20:25 EST |
@@ -132,9 +131,6 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | LRCX | Lam Research Corporation | Makes the machines that etch and layer materials onto computer chips. | $174.49 | $59.61 | $85.16 | -104.9% | Down sharply over about a month | closed -22.8% vs $225.92 about a month earlier | Daily watch email | nightly | 2026-12-14 20:25 EST |
 | FIVE | Five Below, Inc. | Runs Five Below discount stores where most items cost $5 or less. | $191.89 | $61.65 | $88.08 | -117.9% | Down sharply over about a month | closed -22.2% vs $246.68 about a month earlier | Daily watch email | nightly | 2026-12-14 20:25 EST |
 | NVDA | NVIDIA Corporation | Designs the chips that power AI data centers and gaming computers. | $123.62 | $38.06 | $54.37 | -127.4% | Down sharply over about a month | closed -24.1% vs $162.85 about a month earlier | Daily watch email | nightly | 2026-12-14 20:25 EST |
-| NTB | Bank of NT Butterfield & Son Ltd | Runs Butterfield, a bank based in Bermuda that also serves wealthy clients offshore. | $52.09 | n/a | n/a | n/a | Insider bought shares | Lynch Mark T (director) bought 3,000 shares on the open market at about $52.10, $156,300 in all, on 2026-12-10; the stock is 19% below its 52-week high of $64.17 | Daily watch email | filings | 2026-12-11 11:46 EST |
-| AMAT | Applied Materials Inc | Makes the machines that chipmakers use to build computer chips. | n/a | $130.13 | $185.90 | n/a | New report filed | 10-K for the period ending 2026-10-25 (filed 2026-12-11): full year revenue +21%, net income +44% vs a year earlier | Daily watch email | filings | 2026-12-11 16:32 EST |
-| FIZZ | National Beverage Corp. | Makes LaCroix sparkling water and other soft drinks. | n/a | $22.97 | $32.81 | n/a | New report filed | earnings press release (8-K) filed 2026-12-11 17:00; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-11 17:02 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -154,6 +150,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-14 20:25 EST, prices from 2026-12-14, 283 stocks checked, 65 flagged
 - Market-hours check (Finnhub quotes): 2026-12-14 16:10 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-14 21:55 EST, 286 stocks checked, 4 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-15 08:12 EST, 286 stocks checked, 0 flagged
 
-Quality list: 286 companies, graded 2026-12-13 23:57 EST.
+Quality list: 286 companies, graded 2026-12-14 23:46 EST.
