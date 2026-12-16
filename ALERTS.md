@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-16 07:30 EST
+Last updated: 2026-12-16 08:10 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -142,6 +142,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | FIVE | Five Below, Inc. | Runs Five Below discount stores where most items cost $5 or less. | $186.02 | $61.65 | $88.08 | -111.2% | Down sharply over about a month | closed -24.6% vs $246.68 about a month earlier | Daily watch email | nightly | 2026-12-15 20:23 EST |
 | NVDA | NVIDIA Corporation | Designs the chips that power AI data centers and gaming computers. | $119.22 | $38.06 | $54.37 | -119.3% | Down sharply over about a month | closed -26.8% vs $162.85 about a month earlier | Daily watch email | nightly | 2026-12-15 20:23 EST |
 | NTB | Bank of NT Butterfield & Son Ltd | Runs Butterfield, a bank based in Bermuda that also serves wealthy clients offshore. | $50.76 | n/a | n/a | n/a | Insider bought shares after a drop | Lynch Mark T (director) bought 2,000 shares on the open market at about $51.00, $102,000 in all, on 2026-12-14; the stock is 21% below its 52-week high of $64.17 | Daily watch email | filings | 2026-12-15 12:27 EST |
+| TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 08:07; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 08:10 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -161,6 +162,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-15 20:23 EST, prices from 2026-12-15, 283 stocks checked, 72 flagged
 - Market-hours check (Finnhub quotes): 2026-12-15 16:18 EST, 285 stocks checked, 57 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-16 07:30 EST, 286 stocks checked, 2 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-16 08:10 EST, 286 stocks checked, 3 flagged
 
 Quality list: 286 companies, graded 2026-12-15 22:51 EST.
