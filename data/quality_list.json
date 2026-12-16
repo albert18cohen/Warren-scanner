@@ -28060,12 +28060,9 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-07-31 (filed 2026-09-03): year to date revenue +7%, net income +19% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-03",
-        "accession": "0000737758-26-000043",
-        "ttm_net_income": 363300000,
-        "ttm_revenue": 4753000000
+        "seen": "2026-12-16 12:31 EST",
+        "accession": "0000737758-26-000069",
+        "form": "10-K"
       },
       "sic": 3524,
       "sic_description": "Lawn & Garden Tractors & Home Lawn & Gardens Equip",
@@ -28161,7 +28158,8 @@
         "2024": 466400000.0,
         "2025": 578300000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000737758&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000737758&type=10-K",
+      "valued_from": "10-K filed 2026-12-16 12:31 EST"
     },
     {
       "ticker": "TTEK",
