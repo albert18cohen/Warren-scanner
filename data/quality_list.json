@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 23:46 EST",
+  "generated_at": "2026-12-15 22:51 EST",
   "fiscal_years": [
     2016,
     2025
@@ -2329,7 +2329,7 @@
       "cik": 1176948,
       "intrinsic_value": 17.54,
       "buy_below": 12.28,
-      "week52_high": 179.88,
+      "week52_high": 178.21,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +20%, net income -20% vs a year earlier",
@@ -29615,7 +29615,7 @@
       "cik": 1529192,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 20.275,
+      "week52_high": 20.24,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 5961,
