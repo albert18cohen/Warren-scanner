@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-16 16:36 EST
+Last updated: 2026-12-16 16:46 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -145,6 +145,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 08:07; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 08:10 EST |
 | TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | 10-Q for the period ending 2026-07-31 (filed 2026-09-03): year to date revenue +7%, net income +19% vs a year earlier | Daily watch email | filings | 2026-12-16 12:31 EST |
 | LEN | Lennar Corporation | Builds homes across the US and offers mortgages to buyers. | n/a | $153.34 | $219.06 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 16:34; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 16:36 EST |
+| COST | Costco Wholesale Corp | Runs Costco membership warehouse stores selling groceries and goods in bulk at low prices. | n/a | $237.90 | $339.85 | n/a | New report filed | 10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier | Daily watch email | filings | 2026-12-16 16:46 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -164,6 +165,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-15 20:23 EST, prices from 2026-12-15, 283 stocks checked, 72 flagged
 - Market-hours check (Finnhub quotes): 2026-12-16 16:16 EST, 285 stocks checked, 57 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-16 16:36 EST, 286 stocks checked, 5 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-16 16:46 EST, 286 stocks checked, 6 flagged
 
 Quality list: 286 companies, graded 2026-12-15 22:51 EST.

@@ -3679,13 +3679,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-16 16:36 EST",
+  "updated_at": "2026-12-16 16:46 EST",
   "quality_list": {
     "generated_at": "2026-12-15 22:51 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-16 16:36 EST",
+    "run_at": "2026-12-16 16:46 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -3887,6 +3887,52 @@
         "valuation_note": null,
         "reason": "new_report",
         "detail": "earnings press release (8-K) filed 2026-12-16 16:34; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      },
+      {
+        "ticker": "COST",
+        "name": "Costco Wholesale Corp",
+        "cik": 909832,
+        "price": null,
+        "intrinsic_value": 339.85,
+        "buy_below": 237.9,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-16 16:46 EST",
+        "source": "filings",
+        "key_suffix": "0000909832-26-000185",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/0000909832-26-000185-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier",
+        "quarterly": {
+          "form": "10-Q",
+          "fiscal_year": 2027,
+          "fiscal_period": "Q1",
+          "period_end": "2026-11-22",
+          "filed": "2026-12-16",
+          "accession": "0000909832-26-000185",
+          "ytd_days": 83,
+          "metrics": {
+            "net_income": {
+              "ytd": 2514000000,
+              "ytd_prior": 2001000000,
+              "change": 0.2564,
+              "ttm": 9739000000
+            },
+            "revenue": {
+              "ytd": 75767000000,
+              "ytd_prior": 67307000000,
+              "change": 0.1257,
+              "ttm": 311614000000
+            },
+            "operating_cash_flow": {
+              "ytd": 5426000000,
+              "ytd_prior": 4688000000,
+              "change": 0.1574,
+              "ttm": 16555000000
+            }
+          }
+        },
         "tier": "watch"
       }
     ],

@@ -6094,14 +6094,11 @@
       "week52_high": 1123.6699,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-K for the period ending 2026-08-30 (filed 2026-10-07): full year revenue +10%, net income +14% vs a year earlier",
+        "summary": "10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier",
         "warnings": [],
-        "form": "10-K",
-        "period_end": "2026-08-30",
-        "filed": "2026-10-07",
-        "accession": "0000909832-26-000093",
-        "ttm_net_income": 9226000000,
-        "ttm_revenue": 303154000000
+        "seen": "2026-12-16 16:46 EST",
+        "accession": "0000909832-26-000185",
+        "form": "10-Q"
       },
       "sic": 5331,
       "sic_description": "Retail-Variety Stores",
@@ -6197,7 +6194,8 @@
         "2024": 6629000000.0,
         "2025": 7837000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=10-K",
+      "valued_from": "10-Q filed 2026-12-16 16:46 EST"
     },
     {
       "ticker": "CPRT",
