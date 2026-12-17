@@ -3679,13 +3679,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-16 18:53 EST",
+  "updated_at": "2026-12-16 19:53 EST",
   "quality_list": {
     "generated_at": "2026-12-15 22:51 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-16 18:53 EST",
+    "run_at": "2026-12-16 19:53 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
