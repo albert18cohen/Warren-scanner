@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15 22:51 EST",
+  "generated_at": "2026-12-16 22:49 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5873,
+  "companies_with_ticker": 5872,
   "companies_graded": 3557,
   "count": 286,
   "newer_tests": {
@@ -857,7 +857,7 @@
       "cik": 796343,
       "intrinsic_value": 449.99,
       "buy_below": 314.99,
-      "week52_high": 362.71,
+      "week52_high": 359.67,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-08-28 (filed 2026-09-22): year to date revenue +13%, net income +3% vs a year earlier",
@@ -2329,7 +2329,7 @@
       "cik": 1176948,
       "intrinsic_value": 17.54,
       "buy_below": 12.28,
-      "week52_high": 178.21,
+      "week52_high": 177.725,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +20%, net income -20% vs a year earlier",
@@ -3207,7 +3207,7 @@
       "cik": 885245,
       "intrinsic_value": 85.86,
       "buy_below": 60.1,
-      "week52_high": 58.52,
+      "week52_high": 58.27,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income +8% vs a year earlier",
@@ -3437,7 +3437,7 @@
       "cik": 1383312,
       "intrinsic_value": 183.08,
       "buy_below": 128.16,
-      "week52_high": 232.89,
+      "week52_high": 231.44,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-03): year to date revenue +5%, net income -43% vs a year earlier",
@@ -5002,7 +5002,7 @@
       "cik": 1015922,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 199.9,
+      "week52_high": 195.41,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 7372,
@@ -6096,9 +6096,12 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-16 16:46 EST",
+        "form": "10-Q",
+        "period_end": "2026-11-22",
+        "filed": "2026-12-16",
         "accession": "0000909832-26-000185",
-        "form": "10-Q"
+        "ttm_net_income": 9739000000,
+        "ttm_revenue": 311614000000
       },
       "sic": 5331,
       "sic_description": "Retail-Variety Stores",
@@ -6194,8 +6197,7 @@
         "2024": 6629000000.0,
         "2025": 7837000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=10-K",
-      "valued_from": "10-Q filed 2026-12-16 16:46 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=10-K"
     },
     {
       "ticker": "CPRT",
@@ -7458,7 +7460,7 @@
       "cik": 28917,
       "intrinsic_value": 901.76,
       "buy_below": 631.23,
-      "week52_high": 741.98,
+      "week52_high": 727.12,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-04): year to date revenue +1%, net income +31% vs a year earlier",
@@ -9015,7 +9017,7 @@
       "cik": 896156,
       "intrinsic_value": 55.91,
       "buy_below": 39.14,
-      "week52_high": 25.26,
+      "week52_high": 25.16,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -12%, net income -84% vs a year earlier",
@@ -20382,7 +20384,7 @@
       "cik": 320187,
       "intrinsic_value": 33.81,
       "buy_below": 23.67,
-      "week52_high": 69.14,
+      "week52_high": 68.49,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-08-31 (filed 2026-10-02): year to date revenue -4%, net income -2% vs a year earlier",
@@ -25921,7 +25923,7 @@
       "cik": 894315,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 7.39,
+      "week52_high": 6.77,
       "valuation_note": "Financial company (Real Estate Investment Trusts): free cash flow doesn't measure its earnings, so Warren values it",
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-02): year to date revenue -69%, net income -113% vs a year earlier",
@@ -28056,11 +28058,14 @@
       "week52_high": 110.87,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-07-31 (filed 2026-09-03): year to date revenue +7%, net income +19% vs a year earlier",
+        "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-16): full year revenue +8%, net income +22% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-16 12:31 EST",
+        "form": "10-K",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-16",
         "accession": "0000737758-26-000069",
-        "form": "10-K"
+        "ttm_net_income": 385900000,
+        "ttm_revenue": 4850300000
       },
       "sic": 3524,
       "sic_description": "Lawn & Garden Tractors & Home Lawn & Gardens Equip",
@@ -28156,8 +28161,7 @@
         "2024": 466400000.0,
         "2025": 578300000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000737758&type=10-K",
-      "valued_from": "10-K filed 2026-12-16 12:31 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000737758&type=10-K"
     },
     {
       "ticker": "TTEK",
@@ -29611,7 +29615,7 @@
       "cik": 1529192,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 20.24,
+      "week52_high": 20.075,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 5961,
@@ -31502,7 +31506,7 @@
       "cik": 1725033,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 7.28,
+      "week52_high": 7.09,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 6199,

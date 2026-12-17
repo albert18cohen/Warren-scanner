@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 22:51 EST",
+  "generated_at": "2026-12-16 22:49 EST",
   "note": "Companies that failed exactly one quality test.",
   "count": 1267,
   "stocks": [
@@ -660,7 +660,7 @@
     },
     {
       "ticker": "AVRX",
-      "name": "NextCure, Inc.",
+      "name": "Avere Therapeutics, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2019"
     },
     {
@@ -2389,11 +2389,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2020"
     },
     {
-      "ticker": "FULC",
-      "name": "Fulcrum Therapeutics, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
-    },
-    {
       "ticker": "FULO",
       "name": "FULLNET COMMUNICATIONS INC",
       "failed": "no net income reported since 2023"
@@ -4045,7 +4040,7 @@
     },
     {
       "ticker": "OLED",
-      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
+      "name": "UNIVERSAL DISPLAY CORP PA",
       "failed": "average return on equity 14.9% is not above 15%"
     },
     {
@@ -5154,6 +5149,11 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022"
     },
     {
+      "ticker": "SLTE",
+      "name": "Fulcrum Therapeutics, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
+    },
+    {
       "ticker": "SM",
       "name": "SM Energy Co",
       "failed": "lost money in 4 years (2016, 2017, 2019, 2020)"
@@ -5780,7 +5780,7 @@
     },
     {
       "ticker": "USB",
-      "name": "US BANCORP \\DE\\",
+      "name": "US BANCORP DE",
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {
