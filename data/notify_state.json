@@ -4958,7 +4958,7 @@
       "tier": "watch",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "emailed": null,
+      "emailed": "2026-12-17 16:39 EST",
       "flag": {
         "ticker": "KEYS",
         "name": "Keysight Technologies, Inc.",
@@ -5010,7 +5010,7 @@
       "tier": "watch",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "emailed": null,
+      "emailed": "2026-12-17 16:39 EST",
       "flag": {
         "ticker": "NKE",
         "name": "NIKE, Inc.",
@@ -5030,10 +5030,7 @@
       }
     }
   },
-  "watch_queue": [
-    "KEYS|new_report|0001601046-26-000049",
-    "NKE|new_report|0000320187-26-000222"
-  ],
+  "watch_queue": [],
   "last_watch_email": "2026-12-17",
-  "last_watch_slot": "2026-12-17 12:00"
+  "last_watch_slot": "2026-12-17 16:30"
 }
