@@ -4734,11 +4734,64 @@
         "detail": "earnings press release (8-K) filed 2026-12-17 06:41; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
+    },
+    "ACN|new_report|0001467373-26-000057": {
+      "tier": "watch",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "emailed": null,
+      "flag": {
+        "ticker": "ACN",
+        "name": "Accenture PLC",
+        "cik": 1467373,
+        "price": null,
+        "intrinsic_value": 342.36,
+        "buy_below": 239.65,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-17 06:52 EST",
+        "source": "filings",
+        "key_suffix": "0001467373-26-000057",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/0001467373-26-000057-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier",
+        "quarterly": {
+          "form": "10-Q",
+          "fiscal_year": 2027,
+          "fiscal_period": "Q1",
+          "period_end": "2026-11-30",
+          "filed": "2026-12-17",
+          "accession": "0001467373-26-000057",
+          "ytd_days": 90,
+          "metrics": {
+            "net_income": {
+              "ytd": 2439118000,
+              "ytd_prior": 2211561000,
+              "change": 0.1029,
+              "ttm": 8594613000
+            },
+            "revenue": {
+              "ytd": 19436395000,
+              "ytd_prior": 18742125000,
+              "change": 0.037,
+              "ttm": 74877715000
+            },
+            "operating_cash_flow": {
+              "ytd": 1021722000,
+              "ytd_prior": 1664097000,
+              "change": -0.386,
+              "ttm": 11720971000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
     "COST|new_report|0000909832-26-000185",
-    "ACN|new_report|0001467373-26-000056"
+    "ACN|new_report|0001467373-26-000056",
+    "ACN|new_report|0001467373-26-000057"
   ],
   "last_watch_email": "2026-12-16",
   "last_watch_slot": "2026-12-16 16:30"

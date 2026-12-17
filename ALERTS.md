@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-17 06:42 EST
+Last updated: 2026-12-17 06:52 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -139,6 +139,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | LEN | Lennar Corporation | Builds homes across the US and offers mortgages to buyers. | n/a | $153.34 | $219.06 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 16:34; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 16:36 EST |
 | COST | Costco Wholesale Corp | Runs Costco membership warehouse stores selling groceries and goods in bulk at low prices. | n/a | $237.90 | $339.85 | n/a | New report filed | 10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier | Daily watch email | filings | 2026-12-16 16:46 EST |
 | ACN | Accenture PLC | Helps big companies and governments with technology projects, consulting and outsourcing. | n/a | $239.65 | $342.36 | n/a | New report filed | earnings press release (8-K) filed 2026-12-17 06:41; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-17 06:42 EST |
+| ACN | Accenture PLC | Helps big companies and governments with technology projects, consulting and outsourcing. | n/a | $239.65 | $342.36 | n/a | New report filed | 10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier | Daily watch email | filings | 2026-12-17 06:52 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -158,6 +159,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-16 20:23 EST, prices from 2026-12-16, 283 stocks checked, 64 flagged
 - Market-hours check (Finnhub quotes): 2026-12-16 16:16 EST, 285 stocks checked, 57 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-17 06:42 EST, 286 stocks checked, 7 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-17 06:52 EST, 286 stocks checked, 8 flagged
 
 Quality list: 286 companies, graded 2026-12-16 22:49 EST.
