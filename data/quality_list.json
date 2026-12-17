@@ -7576,14 +7576,11 @@
       "week52_high": 721.22,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-08-02 (filed 2026-08-27): year to date revenue +7%, net income -4% vs a year earlier",
+        "summary": "10-K for the period ending 2026-11-01 (filed 2026-12-17): full year revenue +4%, net income -3% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-08-02",
-        "filed": "2026-08-27",
-        "accession": "0001104659-26-102213",
-        "ttm_net_income": 4873000000,
-        "ttm_revenue": 47983000000
+        "seen": "2026-12-17 11:18 EST",
+        "accession": "0001104659-26-138268",
+        "form": "10-K"
       },
       "sic": 3523,
       "sic_description": "Farm Machinery & Equipment",
@@ -7680,7 +7677,8 @@
         "2024": 7591000000.0,
         "2025": 6099000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=10-K",
+      "valued_from": "10-K filed 2026-12-17 11:18 EST"
     },
     {
       "ticker": "DECK",
