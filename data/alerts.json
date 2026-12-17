@@ -3272,13 +3272,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-16 21:53 EST",
+  "updated_at": "2026-12-17 06:42 EST",
   "quality_list": {
-    "generated_at": "2026-12-15 22:51 EST",
+    "generated_at": "2026-12-16 22:49 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-16 21:53 EST",
+    "run_at": "2026-12-17 06:42 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -3526,6 +3526,23 @@
             }
           }
         },
+        "tier": "watch"
+      },
+      {
+        "ticker": "ACN",
+        "name": "Accenture PLC",
+        "cik": 1467373,
+        "price": null,
+        "intrinsic_value": 342.36,
+        "buy_below": 239.65,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-17 06:42 EST",
+        "source": "filings",
+        "key_suffix": "0001467373-26-000056",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-17 06:41; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],

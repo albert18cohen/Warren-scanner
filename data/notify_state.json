@@ -3763,220 +3763,6 @@
         "tier": "watch"
       }
     },
-    "NTB|insider_buy|0001653242-26-000188": {
-      "tier": "watch",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
-      "emailed": "2026-12-11 12:06 EST",
-      "flag": {
-        "ticker": "NTB",
-        "name": "Bank of NT Butterfield & Son Ltd",
-        "cik": 1653242,
-        "price": 52.09,
-        "intrinsic_value": null,
-        "buy_below": null,
-        "vs_buy_below": null,
-        "discount_to_value": null,
-        "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
-        "latest_report": null,
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2107,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": null,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0541,
-          "equity_to_assets": 0.081,
-          "moat": {
-            "score": 100,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "profit_steadiness": 1.0
-            },
-            "median_roe": 0.1947,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "timestamp": "2026-12-11 11:46 EST",
-        "source": "filings",
-        "reason": "insider_buy",
-        "detail": "Lynch Mark T (director) bought 3,000 shares on the open market at about $52.10, $156,300 in all, on 2026-12-10; the stock is 19% below its 52-week high of $64.17",
-        "key_suffix": "0001653242-26-000188",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1653242/000165324226000188/0001653242-26-000188-index.htm",
-        "insider": {
-          "shares": 3000.0,
-          "value": 156300.0,
-          "avg_price": 52.1,
-          "first_date": "2026-12-10",
-          "last_date": "2026-12-10",
-          "owners": [
-            "Lynch Mark T"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      }
-    },
-    "AMAT|new_report|0001628280-26-078645": {
-      "tier": "watch",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
-      "emailed": "2026-12-11 16:32 EST",
-      "flag": {
-        "ticker": "AMAT",
-        "name": "Applied Materials Inc",
-        "cik": 6951,
-        "price": null,
-        "intrinsic_value": 185.9,
-        "buy_below": 130.13,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-11 16:32 EST",
-        "source": "filings",
-        "key_suffix": "0001628280-26-078645",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-K for the period ending 2026-10-25 (filed 2026-12-11): full year revenue +21%, net income +44% vs a year earlier",
-        "quarterly": {
-          "form": "10-K",
-          "fiscal_year": 2026,
-          "fiscal_period": "FY",
-          "period_end": "2026-10-25",
-          "filed": "2026-12-11",
-          "accession": "0001628280-26-078645",
-          "ytd_days": 363,
-          "metrics": {
-            "net_income": {
-              "ytd": 10088000000,
-              "ytd_prior": 6998000000,
-              "change": 0.4416,
-              "ttm": 10088000000
-            },
-            "revenue": {
-              "ytd": 34446000000,
-              "ytd_prior": 28368000000,
-              "change": 0.2143,
-              "ttm": 34446000000
-            },
-            "operating_cash_flow": {
-              "ytd": 8868000000,
-              "ytd_prior": 7958000000,
-              "change": 0.1144,
-              "ttm": 8868000000
-            }
-          }
-        },
-        "tier": "watch"
-      }
-    },
-    "FIZZ|new_report|0001437749-26-039529": {
-      "tier": "watch",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
-      "emailed": "2026-12-14 12:09 EST",
-      "flag": {
-        "ticker": "FIZZ",
-        "name": "National Beverage Corp.",
-        "cik": 69891,
-        "price": null,
-        "intrinsic_value": 32.81,
-        "buy_below": 22.97,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-11 17:02 EST",
-        "source": "filings",
-        "key_suffix": "0001437749-26-039529",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-11 17:00; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      }
-    },
-    "ETD|insider_buy_after_drop|0001437749-26-039531": {
-      "tier": "watch",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
-      "emailed": "2026-12-14 12:09 EST",
-      "flag": {
-        "ticker": "ETD",
-        "name": "Ethan Allen Interiors Inc.",
-        "cik": 896156,
-        "price": 14.09,
-        "intrinsic_value": 55.91,
-        "buy_below": 39.14,
-        "vs_buy_below": -0.64,
-        "discount_to_value": 0.748,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -12%, net income -84% vs a year earlier",
-        "report_warnings": [
-          "net income down 84% vs a year earlier (1 quarter(s) so far)",
-          "revenue down 12% vs a year earlier (1 quarter(s) so far)"
-        ],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1731,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.0738,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 55,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.137,
-              "roe_consistency": 0.3,
-              "margin_stability": 0.821,
-              "profit_steadiness": 0.556,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.597,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.1206,
-            "gross_margin_spread": 0.0261,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "each $1 retained in 2021-2025 added $0.51 of market value (public float, need $1.00)"
-          ]
-        },
-        "timestamp": "2026-12-11 17:12 EST",
-        "source": "filings",
-        "reason": "insider_buy_after_drop",
-        "detail": "Oblak Steve (director) bought 5,000 shares on the open market at about $14.16, $70,780 in all, on 2026-12-10; the stock is 44% below its 52-week high of $25.26",
-        "key_suffix": "0001437749-26-039531",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/896156/000143774926039531/0001437749-26-039531-index.htm",
-        "insider": {
-          "shares": 5000.0,
-          "value": 70780.5,
-          "avg_price": 14.16,
-          "first_date": "2026-12-10",
-          "last_date": "2026-12-10",
-          "owners": [
-            "Oblak Steve"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      }
-    },
     "WHD|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-14",
@@ -4034,62 +3820,6 @@
         "timestamp": "2026-12-16 20:23 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "USLM|down_1d": {
-      "tier": "watch",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "emailed": "2026-12-14 12:09 EST",
-      "flag": {
-        "ticker": "USLM",
-        "name": "United States Lime & Minerals Inc",
-        "price": 99.87,
-        "intrinsic_value": 64.07,
-        "buy_below": 44.85,
-        "discount_to_value": -0.5588,
-        "vs_buy_below": 1.2268,
-        "cik": 82020,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +3%, net income -1% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1792,
-          "negative_fcf_years": 1,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 41,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.218,
-              "roe_consistency": 0.3,
-              "margin_stability": 0.129,
-              "profit_steadiness": 0.889,
-              "fcf_steadiness": 0.9,
-              "op_margin_stability": 0.084,
-              "light_capex": 0.573
-            },
-            "median_roe": 0.1327,
-            "gross_margin_spread": 0.0884,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "operating margin swung by 9.2% (points) from year to year"
-          ]
-        },
-        "change_1d": -0.1062,
-        "reason": "down_1d",
-        "detail": "trading -10.6% vs yesterday's close $111.74",
-        "timestamp": "2026-12-14 10:14 EST",
-        "source": "intraday",
-        "tier": "watch"
       }
     },
     "OVLY|near_buy": {
@@ -4257,7 +3987,7 @@
     "NTB|insider_buy_after_drop|0001653242-26-000189": {
       "tier": "watch",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "emailed": "2026-12-15 16:38 EST",
       "flag": {
         "ticker": "NTB",
@@ -4381,7 +4111,7 @@
     "IBOC|insider_buy_after_drop|0001784919-26-000002": {
       "tier": "watch",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "emailed": "2026-12-16 12:05 EST",
       "flag": {
         "ticker": "IBOC",
@@ -4670,7 +4400,7 @@
     "TTC|new_report|0000737758-26-000064": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "emailed": "2026-12-16 12:05 EST",
       "flag": {
         "ticker": "TTC",
@@ -4858,7 +4588,7 @@
     "TTC|new_report|0000737758-26-000069": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "emailed": "2026-12-16 16:36 EST",
       "flag": {
         "ticker": "TTC",
@@ -4910,7 +4640,7 @@
     "LEN|new_report|0001628280-26-079770": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "emailed": "2026-12-16 16:36 EST",
       "flag": {
         "ticker": "LEN",
@@ -4933,7 +4663,7 @@
     "COST|new_report|0000909832-26-000185": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "emailed": null,
       "flag": {
         "ticker": "COST",
@@ -4981,10 +4711,34 @@
         },
         "tier": "watch"
       }
+    },
+    "ACN|new_report|0001467373-26-000056": {
+      "tier": "watch",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "emailed": null,
+      "flag": {
+        "ticker": "ACN",
+        "name": "Accenture PLC",
+        "cik": 1467373,
+        "price": null,
+        "intrinsic_value": 342.36,
+        "buy_below": 239.65,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-17 06:42 EST",
+        "source": "filings",
+        "key_suffix": "0001467373-26-000056",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-17 06:41; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
-    "COST|new_report|0000909832-26-000185"
+    "COST|new_report|0000909832-26-000185",
+    "ACN|new_report|0001467373-26-000056"
   ],
   "last_watch_email": "2026-12-16",
   "last_watch_slot": "2026-12-16 16:30"
