@@ -4786,12 +4786,36 @@
         },
         "tier": "watch"
       }
+    },
+    "FDS|new_report|0001628280-26-079909": {
+      "tier": "watch",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "emailed": null,
+      "flag": {
+        "ticker": "FDS",
+        "name": "FactSet Research Systems Inc.",
+        "cik": 1013237,
+        "price": null,
+        "intrinsic_value": 365.96,
+        "buy_below": 256.17,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-17 07:12 EST",
+        "source": "filings",
+        "key_suffix": "0001628280-26-079909",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-17 07:05; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
     "COST|new_report|0000909832-26-000185",
     "ACN|new_report|0001467373-26-000056",
-    "ACN|new_report|0001467373-26-000057"
+    "ACN|new_report|0001467373-26-000057",
+    "FDS|new_report|0001628280-26-079909"
   ],
   "last_watch_email": "2026-12-16",
   "last_watch_slot": "2026-12-16 16:30"
