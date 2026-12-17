@@ -15568,19 +15568,16 @@
       "name": "Keysight Technologies, Inc.",
       "industry": "Electrical Equipment",
       "cik": 1601046,
-      "intrinsic_value": 141.38,
-      "buy_below": 98.97,
+      "intrinsic_value": 141.72,
+      "buy_below": 99.2,
       "week52_high": 389.93,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-07-31 (filed 2026-09-02): year to date revenue +31%, net income +66% vs a year earlier",
+        "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-17): full year revenue +33%, net income +78% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-02",
-        "accession": "0001601046-26-000036",
-        "ttm_net_income": 1260000000,
-        "ttm_revenue": 6582000000
+        "seen": "2026-12-17 16:15 EST",
+        "accession": "0001601046-26-000049",
+        "form": "10-K"
       },
       "sic": 3823,
       "sic_description": "Industrial Instruments For Measurement, Display, and Control",
@@ -15676,7 +15673,8 @@
         "2024": 898000000.0,
         "2025": 1281000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001601046&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001601046&type=10-K",
+      "valued_from": "10-K filed 2026-12-17 16:15 EST"
     },
     {
       "ticker": "KFRC",
