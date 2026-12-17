@@ -3272,13 +3272,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-17 16:15 EST",
+  "updated_at": "2026-12-17 16:25 EST",
   "quality_list": {
     "generated_at": "2026-12-16 22:49 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-17 16:15 EST",
+    "run_at": "2026-12-17 16:25 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -3776,12 +3776,29 @@
           }
         },
         "tier": "watch"
+      },
+      {
+        "ticker": "NKE",
+        "name": "NIKE, Inc.",
+        "cik": 320187,
+        "price": null,
+        "intrinsic_value": 33.81,
+        "buy_below": 23.67,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-17 16:25 EST",
+        "source": "filings",
+        "key_suffix": "0000320187-26-000222",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-17 16:15; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
       }
     ],
     "problems": []
   },
   "intraday": {
-    "run_at": "2026-12-17 16:09 EST",
+    "run_at": "2026-12-17 16:19 EST",
     "price_date": null,
     "checked": 285,
     "flags": [
@@ -3827,7 +3844,7 @@
         "change_1d": 0.0065,
         "reason": "below_buy",
         "detail": "trading at $99.71, at or below buy-below $123.92",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -3875,7 +3892,7 @@
         "change_1d": -0.0313,
         "reason": "below_buy",
         "detail": "trading at $213.98, at or below buy-below $239.65",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -3923,7 +3940,7 @@
         "change_1d": 0.0058,
         "reason": "below_buy",
         "detail": "trading at $202.45, at or below buy-below $314.99",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -3973,7 +3990,7 @@
         "change_1d": 0.006,
         "reason": "below_buy",
         "detail": "trading at $93.74, at or below buy-below $116.90",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4021,7 +4038,7 @@
         "change_1d": 0.0168,
         "reason": "near_buy",
         "detail": "trading at $113.99, 2.9% above buy-below $110.78",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -4069,7 +4086,7 @@
         "change_1d": 0.0136,
         "reason": "near_buy",
         "detail": "trading at $60.52, 3.3% above buy-below $58.57",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -4118,7 +4135,7 @@
         "change_1d": -0.0065,
         "reason": "below_buy",
         "detail": "trading at $55.16, at or below buy-below $98.79",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4166,7 +4183,7 @@
         "change_1d": 0.0148,
         "reason": "below_buy",
         "detail": "trading at $39.81, at or below buy-below $60.10",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4219,7 +4236,7 @@
         "change_1d": 0.0355,
         "reason": "below_buy",
         "detail": "trading at $75.93, at or below buy-below $104.49",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4265,7 +4282,7 @@
         "change_1d": 0.0055,
         "reason": "below_buy",
         "detail": "trading at $64.47, at or below buy-below $81.19",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4315,7 +4332,7 @@
         "change_1d": 0.0157,
         "reason": "near_buy",
         "detail": "trading at $107.07, 1.1% above buy-below $105.91",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -4363,7 +4380,7 @@
         "change_1d": 0.0151,
         "reason": "below_buy",
         "detail": "trading at $110.45, at or below buy-below $143.02",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4411,7 +4428,7 @@
         "change_1d": -0.0016,
         "reason": "near_buy",
         "detail": "trading at $397.48, 4.9% above buy-below $378.92",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -4459,7 +4476,7 @@
         "change_1d": 0.0172,
         "reason": "below_buy",
         "detail": "trading at $460.69, at or below buy-below $631.23",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4509,7 +4526,7 @@
         "change_1d": 0.0083,
         "reason": "below_buy",
         "detail": "trading at $74.42, at or below buy-below $111.68",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4557,7 +4574,7 @@
         "change_1d": -0.006,
         "reason": "below_buy",
         "detail": "trading at $61.70, at or below buy-below $71.24",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4610,7 +4627,7 @@
         "change_1d": -0.0057,
         "reason": "below_buy",
         "detail": "trading at $13.98, at or below buy-below $39.14",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4656,7 +4673,7 @@
         "change_1d": 0.0211,
         "reason": "below_buy",
         "detail": "trading at $1,951.67, at or below buy-below $2,106.73",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4706,7 +4723,7 @@
         "change_1d": -0.0098,
         "reason": "below_buy",
         "detail": "trading at $41.24, at or below buy-below $50.60",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4754,7 +4771,7 @@
         "change_1d": 0.0226,
         "reason": "below_buy",
         "detail": "trading at $60.72, at or below buy-below $114.55",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4800,7 +4817,7 @@
         "change_1d": 0.0097,
         "reason": "below_buy",
         "detail": "trading at $59.30, at or below buy-below $60.88",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4849,7 +4866,7 @@
         "change_1d": 0.0153,
         "reason": "below_buy",
         "detail": "trading at $274.02, at or below buy-below $291.09",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4903,7 +4920,7 @@
         "change_1d": 0.0127,
         "reason": "below_buy",
         "detail": "trading at $40.58, at or below buy-below $135.61",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4951,7 +4968,7 @@
         "change_1d": 0.0505,
         "reason": "below_buy",
         "detail": "trading at $51.55, at or below buy-below $52.78",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -4999,7 +5016,7 @@
         "change_1d": 0.01,
         "reason": "below_buy",
         "detail": "trading at $134.74, at or below buy-below $154.10",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5052,7 +5069,7 @@
         "change_1d": -0.0549,
         "reason": "below_buy",
         "detail": "trading at $66.09, at or below buy-below $153.34",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5105,7 +5122,7 @@
         "change_1d": -0.0114,
         "reason": "below_buy",
         "detail": "trading at $3.48, at or below buy-below $6.63",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5155,7 +5172,7 @@
         "change_1d": 0.0113,
         "reason": "below_buy",
         "detail": "trading at $17.87, at or below buy-below $52.28",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5203,7 +5220,7 @@
         "change_1d": 0.029,
         "reason": "near_buy",
         "detail": "trading at $94.12, 3.7% above buy-below $90.75",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -5255,7 +5272,7 @@
         "change_1d": 0.0207,
         "reason": "below_buy",
         "detail": "trading at $92.37, at or below buy-below $186.28",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5306,7 +5323,7 @@
         "change_1d": 0.0077,
         "reason": "below_buy",
         "detail": "trading at $20.87, at or below buy-below $24.02",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5354,7 +5371,7 @@
         "change_1d": 0.0257,
         "reason": "near_buy",
         "detail": "trading at $122.02, 5.7% above buy-below $115.42",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -5400,7 +5417,7 @@
         "change_1d": -0.0016,
         "reason": "below_buy",
         "detail": "trading at $25.36, at or below buy-below $33.10",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5448,7 +5465,7 @@
         "change_1d": 0.0003,
         "reason": "below_buy",
         "detail": "trading at $691.28, at or below buy-below $800.68",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5500,7 +5517,7 @@
         "change_1d": 0.0194,
         "reason": "below_buy",
         "detail": "trading at $5,015.57, at or below buy-below $7,370.68",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5546,7 +5563,7 @@
         "change_1d": 0.0014,
         "reason": "near_buy",
         "detail": "trading at $29.50, 8.3% above buy-below $27.24",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -5595,7 +5612,7 @@
         "change_1d": 0.0018,
         "reason": "near_buy",
         "detail": "trading at $103.26, 6.0% above buy-below $97.42",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -5646,7 +5663,7 @@
         "change_1d": 0.0378,
         "reason": "below_buy",
         "detail": "trading at $231.74, at or below buy-below $397.81",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5696,7 +5713,7 @@
         "change_1d": -0.0102,
         "reason": "below_buy",
         "detail": "trading at $199.25, at or below buy-below $241.73",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5748,18 +5765,18 @@
         "change_1d": -0.0516,
         "reason": "below_buy",
         "detail": "trading at $28.31, at or below buy-below $57.79",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
       {
         "ticker": "PYPL",
         "name": "PayPal Holdings, Inc.",
-        "price": 54.22,
+        "price": 54.24,
         "intrinsic_value": 141.47,
         "buy_below": 99.03,
-        "discount_to_value": 0.6167,
-        "vs_buy_below": -0.4525,
+        "discount_to_value": 0.6166,
+        "vs_buy_below": -0.4523,
         "cik": 1633917,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-27): year to date revenue +5%, net income -13% vs a year earlier",
@@ -5794,10 +5811,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0102,
+        "change_1d": 0.0106,
         "reason": "below_buy",
-        "detail": "trading at $54.22, at or below buy-below $99.03",
-        "timestamp": "2026-12-17 16:09 EST",
+        "detail": "trading at $54.24, at or below buy-below $99.03",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5847,7 +5864,7 @@
         "change_1d": 0.0687,
         "reason": "near_buy",
         "detail": "trading at $168.01, 4.9% above buy-below $160.13",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -5892,7 +5909,7 @@
         "change_1d": -0.0011,
         "reason": "below_buy",
         "detail": "trading at $35.82, at or below buy-below $41.92",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5940,7 +5957,7 @@
         "change_1d": 0.0235,
         "reason": "below_buy",
         "detail": "trading at $29.17, at or below buy-below $34.12",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -5988,7 +6005,7 @@
         "change_1d": 0.0165,
         "reason": "below_buy",
         "detail": "trading at $47.36, at or below buy-below $60.48",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6040,7 +6057,7 @@
         "change_1d": 0.0841,
         "reason": "below_buy",
         "detail": "trading at $12.24, at or below buy-below $21.01",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6089,7 +6106,7 @@
         "change_1d": 0.0122,
         "reason": "near_buy",
         "detail": "trading at $339.24, 1.9% above buy-below $332.76",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -6137,7 +6154,7 @@
         "change_1d": 0.0162,
         "reason": "below_buy",
         "detail": "trading at $129.96, at or below buy-below $170.23",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6185,7 +6202,7 @@
         "change_1d": 0.0076,
         "reason": "below_buy",
         "detail": "trading at $71.62, at or below buy-below $132.10",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6233,7 +6250,7 @@
         "change_1d": 0.042,
         "reason": "near_buy",
         "detail": "trading at $347.49, 9.8% above buy-below $316.60",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -6281,7 +6298,7 @@
         "change_1d": 0.0299,
         "reason": "below_buy",
         "detail": "trading at $100.25, at or below buy-below $196.53",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6329,7 +6346,7 @@
         "change_1d": 0.0063,
         "reason": "below_buy",
         "detail": "trading at $52.64, at or below buy-below $55.23",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6380,7 +6397,7 @@
         "change_1d": 0.0452,
         "reason": "near_buy",
         "detail": "trading at $57.16, 0.8% above buy-below $56.71",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       },
@@ -6430,7 +6447,7 @@
         "change_1d": -0.0042,
         "reason": "below_buy",
         "detail": "trading at $33.17, at or below buy-below $45.41",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "act_now"
       },
@@ -6478,7 +6495,7 @@
         "change_1d": 0.0305,
         "reason": "near_buy",
         "detail": "trading at $78.70, 5.5% above buy-below $74.60",
-        "timestamp": "2026-12-17 16:09 EST",
+        "timestamp": "2026-12-17 16:19 EST",
         "source": "intraday",
         "tier": "watch"
       }
