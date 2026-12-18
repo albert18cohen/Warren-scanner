@@ -567,67 +567,6 @@
         "tier": "act_now"
       }
     },
-    "ETD|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "ETD",
-        "name": "Ethan Allen Interiors Inc.",
-        "price": 13.86,
-        "intrinsic_value": 55.91,
-        "buy_below": 39.14,
-        "discount_to_value": 0.7521,
-        "vs_buy_below": -0.6459,
-        "cik": 896156,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -12%, net income -84% vs a year earlier",
-        "report_warnings": [
-          "net income down 84% vs a year earlier (1 quarter(s) so far)",
-          "revenue down 12% vs a year earlier (1 quarter(s) so far)"
-        ],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1731,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.0738,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 55,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.137,
-              "roe_consistency": 0.3,
-              "margin_stability": 0.821,
-              "profit_steadiness": 0.556,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.597,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.1206,
-            "gross_margin_spread": 0.0261,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "each $1 retained in 2021-2025 added $0.51 of market value (public float, need $1.00)"
-          ]
-        },
-        "change_1d": 0.0022,
-        "change_1m": -0.208,
-        "reason": "down_1m",
-        "detail": "closed -20.8% vs $17.50 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "digest"
-      }
-    },
     "ETD|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -1800,66 +1739,6 @@
         "timestamp": "2026-12-17 20:25 EST",
         "source": "nightly",
         "tier": "act_now"
-      }
-    },
-    "SHOE|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "SHOE",
-        "name": "Shoe Station Group Inc",
-        "price": 10.28,
-        "intrinsic_value": 30.01,
-        "buy_below": 21.01,
-        "discount_to_value": 0.6574,
-        "vs_buy_below": -0.5107,
-        "cik": 895447,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue -5%, net income -127% vs a year earlier",
-        "report_warnings": [
-          "net income turned to a loss (3 quarter(s) so far)"
-        ],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1734,
-          "negative_fcf_years": 1,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.0331,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 47,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.13,
-              "roe_consistency": 0.2,
-              "margin_stability": 0.672,
-              "profit_steadiness": 0.556,
-              "fcf_steadiness": 0.9,
-              "op_margin_stability": 0.682,
-              "light_capex": 0.663
-            },
-            "median_roe": 0.1195,
-            "gross_margin_spread": 0.0395,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "each $1 retained in 2021-2025 added $0.30 of market value (public float, need $1.00)"
-          ]
-        },
-        "change_1d": -0.021,
-        "change_1m": -0.2841,
-        "reason": "down_1m",
-        "detail": "closed -28.4% vs $14.36 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "digest"
       }
     },
     "SHOE|below_buy": {
@@ -3543,62 +3422,6 @@
         "tier": "act_now"
       }
     },
-    "AMAT|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-15",
-      "emailed": "2026-12-11 12:06 EST",
-      "flag": {
-        "ticker": "AMAT",
-        "name": "Applied Materials Inc",
-        "price": 290.13,
-        "intrinsic_value": 185.9,
-        "buy_below": 130.13,
-        "discount_to_value": -0.5607,
-        "vs_buy_below": 1.2295,
-        "cik": 6951,
-        "valuation_note": null,
-        "latest_report": "10-K for the period ending 2026-10-25 (filed 2026-12-11): full year revenue +21%, net income +44% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.4165,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.92,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 96,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "margin_stability": 0.893,
-              "profit_steadiness": 1.0,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.759,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.3777,
-            "gross_margin_spread": 0.0196,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.024,
-        "change_1m": -0.2169,
-        "reason": "down_1m",
-        "detail": "closed -21.7% vs $370.50 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
     "DDS|down_1m": {
       "tier": "digest",
       "first_seen": "2026-12-10",
@@ -3653,114 +3476,6 @@
         "timestamp": "2026-12-16 20:23 EST",
         "source": "nightly",
         "tier": "digest"
-      }
-    },
-    "LRCX|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-15",
-      "emailed": "2026-12-11 12:06 EST",
-      "flag": {
-        "ticker": "LRCX",
-        "name": "Lam Research Corporation",
-        "price": 171.27,
-        "intrinsic_value": 85.16,
-        "buy_below": 59.61,
-        "discount_to_value": -1.0112,
-        "vs_buy_below": 1.8732,
-        "cik": 707549,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-27 (filed 2026-10-22): year to date revenue +54%, net income +76% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 8,
-          "loss_years": 0,
-          "avg_roe_5y": 0.6447,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.51,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 96,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "margin_stability": 0.906,
-              "profit_steadiness": 1.0,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.748,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.5758,
-            "gross_margin_spread": 0.0185,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0185,
-        "change_1m": -0.2419,
-        "reason": "down_1m",
-        "detail": "closed -24.2% vs $225.92 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
-    "UBCP|near_buy": {
-      "tier": "watch",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15",
-      "emailed": "2026-12-11 12:06 EST",
-      "flag": {
-        "ticker": "UBCP",
-        "name": "United Bancorp Inc",
-        "price": 13.61,
-        "intrinsic_value": 17.74,
-        "buy_below": 12.42,
-        "discount_to_value": 0.2328,
-        "vs_buy_below": 0.0958,
-        "cik": 731653,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-12): year to date net income -5% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1288,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0575,
-          "equity_to_assets": 0.0822,
-          "moat": {
-            "score": 51,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.35,
-              "roe_consistency": 0.3,
-              "profit_steadiness": 1.0
-            },
-            "median_roe": 0.115,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0123,
-        "reason": "near_buy",
-        "detail": "trading at $13.61, 9.6% above buy-below $12.42",
-        "timestamp": "2026-12-15 09:32 EST",
-        "source": "intraday",
-        "tier": "watch"
       }
     },
     "WHD|below_buy": {
@@ -3874,60 +3589,6 @@
         "tier": "watch"
       }
     },
-    "HLNE|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "emailed": "2026-12-15 12:07 EST",
-      "flag": {
-        "ticker": "HLNE",
-        "name": "Hamilton Lane Incorporated",
-        "price": 72.32,
-        "intrinsic_value": 51.82,
-        "buy_below": 36.27,
-        "discount_to_value": -0.3956,
-        "vs_buy_below": 0.9939,
-        "cik": 1433642,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-03): year to date revenue +31%, net income +27% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.3242,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (broker)",
-          "book_value_growth": 0.4048,
-          "equity_to_assets": 0.4042,
-          "moat": {
-            "score": 97,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "profit_steadiness": 0.889
-            },
-            "median_roe": 0.324,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0324,
-        "change_1m": -0.2284,
-        "reason": "down_1m",
-        "detail": "closed -22.8% vs $93.73 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
     "LOGI|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-15",
@@ -3985,7 +3646,7 @@
     "NTB|insider_buy_after_drop|0001653242-26-000189": {
       "tier": "watch",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-15 16:38 EST",
       "flag": {
         "ticker": "NTB",
@@ -4107,7 +3768,7 @@
     "IBOC|insider_buy_after_drop|0001784919-26-000002": {
       "tier": "watch",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-16 12:05 EST",
       "flag": {
         "ticker": "IBOC",
@@ -4170,60 +3831,6 @@
         "tier": "watch"
       }
     },
-    "CFR|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "emailed": "2026-12-16 12:05 EST",
-      "flag": {
-        "ticker": "CFR",
-        "name": "Cullen/Frost Bankers, Inc.",
-        "price": 125.81,
-        "intrinsic_value": 126.32,
-        "buy_below": 88.42,
-        "discount_to_value": 0.004,
-        "vs_buy_below": 0.4229,
-        "cik": 39263,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +6%, net income +8% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1473,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0479,
-          "equity_to_assets": 0.0862,
-          "moat": {
-            "score": 58,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.442,
-              "roe_consistency": 0.5,
-              "profit_steadiness": 0.889
-            },
-            "median_roe": 0.1242,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0156,
-        "change_1m": -0.2046,
-        "reason": "down_1m",
-        "detail": "closed -20.5% vs $158.17 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
     "INTU|down_1m": {
       "tier": "digest",
       "first_seen": "2026-12-15",
@@ -4281,122 +3888,10 @@
         "tier": "digest"
       }
     },
-    "RM|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "emailed": "digest",
-      "flag": {
-        "ticker": "RM",
-        "name": "Regional Management Corp",
-        "price": 28.22,
-        "intrinsic_value": 48.75,
-        "buy_below": 34.12,
-        "discount_to_value": 0.4211,
-        "vs_buy_below": -0.1729,
-        "cik": 1519401,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +8%, net income +10% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1527,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.01853771250700853,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0674,
-          "equity_to_assets": 0.1773,
-          "moat": {
-            "score": 51,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.421,
-              "roe_consistency": 0.5,
-              "profit_steadiness": 0.667
-            },
-            "median_roe": 0.1221,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": [
-            "each $1 retained in 2021-2025 added $0.57 of market value (public float, need $1.00)"
-          ]
-        },
-        "change_1d": -0.0552,
-        "change_1m": -0.2089,
-        "reason": "down_1m",
-        "detail": "closed -20.9% vs $35.67 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "digest"
-      }
-    },
-    "VRTS|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "emailed": "digest",
-      "flag": {
-        "ticker": "VRTS",
-        "name": "Virtus Investment Partners, Inc.",
-        "price": 97.13,
-        "intrinsic_value": 280.76,
-        "buy_below": 196.53,
-        "discount_to_value": 0.654,
-        "vs_buy_below": -0.5058,
-        "cik": 883237,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -7%, net income -31% vs a year earlier",
-        "report_warnings": [
-          "net income down 31% vs a year earlier (3 quarter(s) so far)"
-        ],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1854,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (broker)",
-          "book_value_growth": 0.1257,
-          "equity_to_assets": 0.2177,
-          "moat": {
-            "score": 69,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.636,
-              "roe_consistency": 0.7,
-              "profit_steadiness": 0.778
-            },
-            "median_roe": 0.1436,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0504,
-        "change_1m": -0.2068,
-        "reason": "down_1m",
-        "detail": "closed -20.7% vs $122.45 about a month earlier",
-        "price_date": "2026-12-15",
-        "timestamp": "2026-12-15 20:23 EST",
-        "source": "nightly",
-        "tier": "digest"
-      }
-    },
     "TTC|new_report|0000737758-26-000064": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-16 12:05 EST",
       "flag": {
         "ticker": "TTC",
@@ -4584,7 +4079,7 @@
     "TTC|new_report|0000737758-26-000069": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-16 16:36 EST",
       "flag": {
         "ticker": "TTC",
@@ -4636,7 +4131,7 @@
     "LEN|new_report|0001628280-26-079770": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-16 16:36 EST",
       "flag": {
         "ticker": "LEN",
@@ -4659,7 +4154,7 @@
     "COST|new_report|0000909832-26-000185": {
       "tier": "watch",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "COST",
@@ -4711,7 +4206,7 @@
     "ACN|new_report|0001467373-26-000056": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "ACN",
@@ -4734,7 +4229,7 @@
     "ACN|new_report|0001467373-26-000057": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "ACN",
@@ -4786,7 +4281,7 @@
     "FDS|new_report|0001628280-26-079909": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "FDS",
@@ -4809,7 +4304,7 @@
     "CTAS|new_report|0000723254-26-000052": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "CTAS",
@@ -4949,7 +4444,7 @@
     "NTB|insider_buy_after_drop|0001653242-26-000190": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "NTB",
@@ -5015,7 +4510,7 @@
     "DE|new_report|0001104659-26-138268": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 12:05 EST",
       "flag": {
         "ticker": "DE",
@@ -5067,7 +4562,7 @@
     "KEYS|new_report|0001601046-26-000049": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 16:39 EST",
       "flag": {
         "ticker": "KEYS",
@@ -5119,7 +4614,7 @@
     "NKE|new_report|0000320187-26-000222": {
       "tier": "watch",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "emailed": "2026-12-17 16:39 EST",
       "flag": {
         "ticker": "NKE",
@@ -5138,9 +4633,34 @@
         "detail": "earnings press release (8-K) filed 2026-12-17 16:15; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
+    },
+    "DRI|new_report|0000940944-26-000079": {
+      "tier": "watch",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "emailed": null,
+      "flag": {
+        "ticker": "DRI",
+        "name": "Darden Restaurants Inc",
+        "cik": 940944,
+        "price": null,
+        "intrinsic_value": 179.55,
+        "buy_below": 125.69,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-18 07:13 EST",
+        "source": "filings",
+        "key_suffix": "0000940944-26-000079",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      }
     }
   },
-  "watch_queue": [],
+  "watch_queue": [
+    "DRI|new_report|0000940944-26-000079"
+  ],
   "last_watch_email": "2026-12-17",
   "last_watch_slot": "2026-12-17 16:30"
 }

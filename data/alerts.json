@@ -2966,13 +2966,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-17 21:55 EST",
+  "updated_at": "2026-12-18 07:13 EST",
   "quality_list": {
-    "generated_at": "2026-12-16 22:49 EST",
+    "generated_at": "2026-12-17 22:54 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-17 21:55 EST",
+    "run_at": "2026-12-18 07:13 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -3486,6 +3486,23 @@
         "valuation_note": null,
         "reason": "new_report",
         "detail": "earnings press release (8-K) filed 2026-12-17 16:15; full numbers come with the 10-Q/10-K",
+        "tier": "watch"
+      },
+      {
+        "ticker": "DRI",
+        "name": "Darden Restaurants Inc",
+        "cik": 940944,
+        "price": null,
+        "intrinsic_value": 179.55,
+        "buy_below": 125.69,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-18 07:13 EST",
+        "source": "filings",
+        "key_suffix": "0000940944-26-000079",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],

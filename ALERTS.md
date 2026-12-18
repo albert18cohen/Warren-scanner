@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-17 21:55 EST
+Last updated: 2026-12-18 07:13 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -138,6 +138,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | DE | Deere & Co | Makes John Deere tractors, combines and construction equipment, and lends to buyers. | n/a | $383.05 | $547.22 | n/a | New report filed | 10-K for the period ending 2026-11-01 (filed 2026-12-17): full year revenue +4%, net income -3% vs a year earlier | Daily watch email | filings | 2026-12-17 11:18 EST |
 | KEYS | Keysight Technologies, Inc. | Makes electronic test equipment used to design and check phones, chips and networks. | n/a | $98.97 | $141.38 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-17): full year revenue +33%, net income +78% vs a year earlier | Daily watch email | filings | 2026-12-17 16:15 EST |
 | NKE | NIKE, Inc. | Makes Nike and Jordan shoes and sportswear. | n/a | $23.67 | $33.81 | n/a | New report filed | earnings press release (8-K) filed 2026-12-17 16:15; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-17 16:25 EST |
+| DRI | Darden Restaurants Inc | Runs Olive Garden, LongHorn Steakhouse and other restaurant chains. | n/a | $125.69 | $179.55 | n/a | New report filed | earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-18 07:13 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -157,6 +158,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-17 20:25 EST, prices from 2026-12-17, 283 stocks checked, 58 flagged
 - Market-hours check (Finnhub quotes): 2026-12-17 16:19 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-17 21:55 EST, 286 stocks checked, 14 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-18 07:13 EST, 286 stocks checked, 15 flagged
 
-Quality list: 286 companies, graded 2026-12-16 22:49 EST.
+Quality list: 286 companies, graded 2026-12-17 22:54 EST.
