@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 22:49 EST",
+  "generated_at": "2026-12-17 22:54 EST",
   "fiscal_years": [
     2016,
     2025
@@ -408,7 +408,7 @@
       "cik": 1800,
       "intrinsic_value": 73.69,
       "buy_below": 51.59,
-      "week52_high": 129.64,
+      "week52_high": 129.46,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-04): year to date revenue +12%, net income -38% vs a year earlier",
@@ -747,9 +747,12 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-17 06:52 EST",
+        "form": "10-Q",
+        "period_end": "2026-11-30",
+        "filed": "2026-12-17",
         "accession": "0001467373-26-000057",
-        "form": "10-Q"
+        "ttm_net_income": 8594613000,
+        "ttm_revenue": 74877715000
       },
       "sic": 7389,
       "sic_description": "Services-Business Services, NEC",
@@ -768,7 +771,7 @@
           "op_margin_stability": 1.0,
           "light_capex": 1.0
         },
-        "median_roe": 0.2948,
+        "median_roe": 0.2972,
         "gross_margin_spread": 0.0096,
         "missing": [],
         "financial_rules": false
@@ -778,14 +781,14 @@
       "metrics": {
         "years_of_data": 10,
         "loss_years": 0,
-        "avg_roe_5y": 0.269,
+        "avg_roe_5y": 0.273,
         "negative_fcf_years": 0,
         "latest_fiscal_year": 2025,
-        "latest_net_income": 7678433000.0,
+        "latest_net_income": 7832400000.0,
         "latest_revenue": 69672977000.0,
         "long_term_debt": 5031646000.0,
         "debt_reported": true,
-        "debt_to_earnings": 0.66,
+        "debt_to_earnings": 0.64,
         "owner_earnings": 9494991333,
         "historical_growth": 0.1064,
         "growth_used": 0.08,
@@ -797,8 +800,8 @@
       "buffett_checks": {
         "honest_earnings": {
           "status": "pass",
-          "value": 1.41,
-          "text": "cash from operations was 141% of net income over 10 years"
+          "value": 1.4,
+          "text": "cash from operations was 140% of net income over 10 years"
         },
         "light_spending": {
           "status": "pass",
@@ -812,8 +815,8 @@
         },
         "dollar_test": {
           "status": "pass",
-          "value": 11.99,
-          "text": "each $1 retained in 2021-2025 added $11.99 of market value (public float, need $1.00)"
+          "value": 11.27,
+          "text": "each $1 retained in 2021-2025 added $11.27 of market value (public float, need $1.00)"
         },
         "steady_margins": {
           "status": "pass",
@@ -828,10 +831,10 @@
         "2019": 4779112000.0,
         "2020": 5107839000.0,
         "2021": 5906809000.0,
-        "2022": 6877169000.0,
-        "2023": 6871557000.0,
-        "2024": 7264787000.0,
-        "2025": 7678433000.0
+        "2022": 6988960000.0,
+        "2023": 7003530000.0,
+        "2024": 7419197000.0,
+        "2025": 7832400000.0
       },
       "fcf_by_year": {
         "2016": 4170834000.0,
@@ -845,8 +848,7 @@
         "2024": 8614518000.0,
         "2025": 10874360000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467373&type=10-K",
-      "valued_from": "10-Q filed 2026-12-17 06:52 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467373&type=10-K"
     },
     {
       "ticker": "ADBE",
@@ -2655,7 +2657,7 @@
       "cik": 4962,
       "intrinsic_value": 198.41,
       "buy_below": 138.89,
-      "week52_high": 387.49,
+      "week52_high": 386.26,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-23): year to date revenue +9%, net income +17% vs a year earlier",
@@ -3205,7 +3207,7 @@
       "cik": 885245,
       "intrinsic_value": 85.86,
       "buy_below": 60.1,
-      "week52_high": 58.27,
+      "week52_high": 58.06,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income +8% vs a year earlier",
@@ -3320,7 +3322,7 @@
       "cik": 9092,
       "intrinsic_value": 101.93,
       "buy_below": 71.35,
-      "week52_high": 186.76,
+      "week52_high": 186.25,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-23): year to date revenue -5%, net income -14% vs a year earlier",
@@ -7578,9 +7580,12 @@
       "latest_report": {
         "summary": "10-K for the period ending 2026-11-01 (filed 2026-12-17): full year revenue +4%, net income -3% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-17 11:18 EST",
+        "form": "10-K",
+        "period_end": "2026-11-01",
+        "filed": "2026-12-17",
         "accession": "0001104659-26-138268",
-        "form": "10-K"
+        "ttm_net_income": 4860000000,
+        "ttm_revenue": 47704000000
       },
       "sic": 3523,
       "sic_description": "Farm Machinery & Equipment",
@@ -7677,8 +7682,7 @@
         "2024": 7591000000.0,
         "2025": 6099000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=10-K",
-      "valued_from": "10-K filed 2026-12-17 11:18 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=10-K"
     },
     {
       "ticker": "DECK",
@@ -9013,7 +9017,7 @@
       "cik": 896156,
       "intrinsic_value": 55.91,
       "buy_below": 39.14,
-      "week52_high": 25.16,
+      "week52_high": 25.14,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -12%, net income -84% vs a year earlier",
@@ -14333,7 +14337,7 @@
       "cik": 896878,
       "intrinsic_value": 415.84,
       "buy_below": 291.09,
-      "week52_high": 681.2,
+      "week52_high": 679.26,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-11-19): year to date revenue +12%, net income +56% vs a year earlier",
@@ -15575,9 +15579,12 @@
       "latest_report": {
         "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-17): full year revenue +33%, net income +78% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-17 16:15 EST",
+        "form": "10-K",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-17",
         "accession": "0001601046-26-000049",
-        "form": "10-K"
+        "ttm_net_income": 1513000000,
+        "ttm_revenue": 7157000000
       },
       "sic": 3823,
       "sic_description": "Industrial Instruments For Measurement, Display, and Control",
@@ -15614,8 +15621,8 @@
         "long_term_debt": 2534000000.0,
         "debt_reported": true,
         "debt_to_earnings": 2.98,
-        "owner_earnings": 1130000000,
-        "historical_growth": 0.1892,
+        "owner_earnings": 1132666667,
+        "historical_growth": 0.1896,
         "growth_used": 0.08,
         "rules": "ordinary",
         "book_value_growth": null,
@@ -15670,11 +15677,10 @@
         "2021": 1148000000.0,
         "2022": 959000000.0,
         "2023": 1211000000.0,
-        "2024": 898000000.0,
-        "2025": 1281000000.0
+        "2024": 905000000.0,
+        "2025": 1282000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001601046&type=10-K",
-      "valued_from": "10-K filed 2026-12-17 16:15 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001601046&type=10-K"
     },
     {
       "ticker": "KFRC",
@@ -23489,7 +23495,7 @@
       "cik": 1633917,
       "intrinsic_value": 141.47,
       "buy_below": 99.03,
-      "week52_high": 62.82,
+      "week52_high": 62.73,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-27): year to date revenue +5%, net income -13% vs a year earlier",
@@ -29609,7 +29615,7 @@
       "cik": 1529192,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 20.075,
+      "week52_high": 19.735,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 5961,
@@ -31500,7 +31506,7 @@
       "cik": 1725033,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 7.09,
+      "week52_high": 6.93,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 6199,
