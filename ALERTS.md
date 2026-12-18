@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-18 16:39 EST
+Last updated: 2026-12-18 17:29 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -125,6 +125,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | VLO | Valero Energy Corp | Refines crude oil into gasoline and diesel and also makes ethanol. | $347.49 | $316.60 | $452.28 | +23.2% | Within reach of buy-below price | closed at $347.49, 9.8% above buy-below $316.60 | Daily watch email | nightly | 2026-12-17 20:25 EST |
 | WSM | Williams-Sonoma Inc | Runs Williams-Sonoma, Pottery Barn and West Elm, selling furniture and kitchenware mostly online. | $180.30 | $155.54 | $222.20 | +18.9% | Down sharply over about a month | closed -27.9% vs $250.05 about a month earlier | Daily watch email | nightly | 2026-12-17 20:25 EST |
 | SNEX | StoneX Group Inc | Helps businesses and investors trade commodities, currencies and securities and move payments worldwide. | $37.23 | $19.88 | $28.40 | -31.1% | Down sharply over about a month | closed -32.2% vs $54.91 about a month earlier | Daily watch email | nightly | 2026-12-17 20:25 EST |
+| IESC | IES Holdings Inc | Installs electrical and communications systems in homes, data centers and businesses. | $183.33 | $67.16 | $95.95 | -91.1% | Insider bought shares after a drop | Fouts John Louis (director) bought 2,500 shares on the open market at about $177.98, $444,950 in all, on 2026-12-16; the stock is 55% below its 52-week high of $408.25 | Daily watch email | filings | 2026-12-18 17:29 EST |
 | NTB | Bank of NT Butterfield & Son Ltd | Runs Butterfield, a bank based in Bermuda that also serves wealthy clients offshore. | $50.76 | n/a | n/a | n/a | Insider bought shares after a drop | Lynch Mark T (director) bought 2,000 shares on the open market at about $51.00, $102,000 in all, on 2026-12-14; the stock is 21% below its 52-week high of $64.17 | Daily watch email | filings | 2026-12-15 12:27 EST |
 | TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 08:07; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 08:10 EST |
 | TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | 10-Q for the period ending 2026-07-31 (filed 2026-09-03): year to date revenue +7%, net income +19% vs a year earlier | Daily watch email | filings | 2026-12-16 12:31 EST |
@@ -159,6 +160,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-17 20:25 EST, prices from 2026-12-17, 283 stocks checked, 58 flagged
 - Market-hours check (Finnhub quotes): 2026-12-18 16:19 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-18 16:39 EST, 286 stocks checked, 16 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-18 17:29 EST, 286 stocks checked, 17 flagged
 
 Quality list: 286 companies, graded 2026-12-17 22:54 EST.
