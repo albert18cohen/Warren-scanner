@@ -27169,14 +27169,11 @@
       "week52_high": 168.36,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-07-31 (filed 2026-08-28): year to date revenue -3%, net income -16% vs a year earlier",
+        "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-07-31",
-        "filed": "2026-08-28",
-        "accession": "0000794170-26-000102",
-        "ttm_net_income": 1198383000,
-        "ttm_revenue": 10759036000
+        "seen": "2026-12-18 16:39 EST",
+        "accession": "0000794170-26-000130",
+        "form": "10-K"
       },
       "sic": 1531,
       "sic_description": "Operative Builders",
@@ -27272,7 +27269,8 @@
         "2024": 936524000.0,
         "2025": 1026216000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000794170&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000794170&type=10-K",
+      "valued_from": "10-K filed 2026-12-18 16:39 EST"
     },
     {
       "ticker": "TPL",
