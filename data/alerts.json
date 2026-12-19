@@ -2966,13 +2966,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-18 18:35 EST",
+  "updated_at": "2026-12-18 19:35 EST",
   "quality_list": {
     "generated_at": "2026-12-17 22:54 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-18 18:35 EST",
+    "run_at": "2026-12-18 19:35 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
