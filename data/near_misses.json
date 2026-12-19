@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17 22:54 EST",
+  "generated_at": "2026-12-18 22:48 EST",
   "note": "Companies that failed exactly one quality test.",
-  "count": 1267,
+  "count": 1265,
   "stocks": [
     {
       "ticker": "AACG",
@@ -19,6 +19,11 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2024, 2025"
     },
     {
+      "ticker": "ABBNY",
+      "name": "ABB LTD",
+      "failed": "no net income reported since 2023"
+    },
+    {
       "ticker": "ABEO",
       "name": "ABEONA THERAPEUTICS INC.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2025"
@@ -27,11 +32,6 @@
       "ticker": "ABG",
       "name": "ASBURY AUTOMOTIVE GROUP INC",
       "failed": "long-term debt is 6.29x net income (max 4.0x)"
-    },
-    {
-      "ticker": "ABLZF",
-      "name": "ABB LTD",
-      "failed": "no net income reported since 2023"
     },
     {
       "ticker": "ABTC",
@@ -5024,11 +5024,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2025"
     },
     {
-      "ticker": "SGMOQ",
-      "name": "SANGAMO THERAPEUTICS, INC",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2025"
-    },
-    {
       "ticker": "SGRX",
       "name": "SANGRIX INC.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2023, 2024, 2025"
@@ -5424,11 +5419,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2021, 2022, 2023"
     },
     {
-      "ticker": "SYY",
-      "name": "SYSCO CORP",
-      "failed": "long-term debt is 7.08x net income (max 4.0x)"
-    },
-    {
       "ticker": "TAOP",
       "name": "Taoping Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2023, 2024, 2025"
@@ -5780,7 +5770,7 @@
     },
     {
       "ticker": "USB",
-      "name": "US BANCORP DE",
+      "name": "US BANCORP \\DE\\",
       "failed": "average return on equity 11.6% is not above 15%"
     },
     {

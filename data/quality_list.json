@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17 22:54 EST",
+  "generated_at": "2026-12-18 22:48 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5872,
-  "companies_graded": 3557,
+  "companies_with_ticker": 5869,
+  "companies_graded": 3555,
   "count": 286,
   "newer_tests": {
     "kept_off_list": 26,
@@ -3207,7 +3207,7 @@
       "cik": 885245,
       "intrinsic_value": 85.86,
       "buy_below": 60.1,
-      "week52_high": 58.06,
+      "week52_high": 57.39,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income +8% vs a year earlier",
@@ -3669,7 +3669,7 @@
       "cik": 79282,
       "intrinsic_value": 39.32,
       "buy_below": 27.53,
-      "week52_high": 82.58,
+      "week52_high": 81.74,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-26): year to date revenue +23%, net income +21% vs a year earlier",
@@ -5426,7 +5426,7 @@
       "cik": 945983,
       "intrinsic_value": 35.18,
       "buy_below": 24.63,
-      "week52_high": 46.32,
+      "week52_high": 46.63,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +26%, net income +17% vs a year earlier",
@@ -27171,9 +27171,12 @@
       "latest_report": {
         "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-18 16:39 EST",
+        "form": "10-K",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-18",
         "accession": "0000794170-26-000130",
-        "form": "10-K"
+        "ttm_net_income": 1133044000,
+        "ttm_revenue": 10969500000
       },
       "sic": 1531,
       "sic_description": "Operative Builders",
@@ -27269,8 +27272,7 @@
         "2024": 936524000.0,
         "2025": 1026216000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000794170&type=10-K",
-      "valued_from": "10-K filed 2026-12-18 16:39 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000794170&type=10-K"
     },
     {
       "ticker": "TPL",
@@ -31504,7 +31506,7 @@
       "cik": 1725033,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 6.93,
+      "week52_high": 6.75,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 6199,
