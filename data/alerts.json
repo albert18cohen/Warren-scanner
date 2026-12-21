@@ -3073,528 +3073,16 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-18 21:55 EST",
+  "updated_at": "2026-12-21 06:33 EST",
   "quality_list": {
-    "generated_at": "2026-12-17 22:54 EST",
+    "generated_at": "2026-12-20 22:59 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-18 21:55 EST",
+    "run_at": "2026-12-21 06:33 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
-      {
-        "ticker": "NTB",
-        "name": "Bank of NT Butterfield & Son Ltd",
-        "cik": 1653242,
-        "price": 50.76,
-        "intrinsic_value": null,
-        "buy_below": null,
-        "vs_buy_below": null,
-        "discount_to_value": null,
-        "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
-        "latest_report": null,
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2107,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": null,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0541,
-          "equity_to_assets": 0.081,
-          "moat": {
-            "score": 100,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "profit_steadiness": 1.0
-            },
-            "median_roe": 0.1947,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "timestamp": "2026-12-15 12:27 EST",
-        "source": "filings",
-        "reason": "insider_buy_after_drop",
-        "detail": "Lynch Mark T (director) bought 2,000 shares on the open market at about $51.00, $102,000 in all, on 2026-12-14; the stock is 21% below its 52-week high of $64.17",
-        "key_suffix": "0001653242-26-000189",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1653242/000165324226000189/0001653242-26-000189-index.htm",
-        "insider": {
-          "shares": 2000.0,
-          "value": 102000.0,
-          "avg_price": 51.0,
-          "first_date": "2026-12-14",
-          "last_date": "2026-12-14",
-          "owners": [
-            "Lynch Mark T"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "IBOC",
-        "name": "International Bancshares Corp",
-        "cik": 315709,
-        "price": 58.91,
-        "intrinsic_value": 86.97,
-        "buy_below": 60.88,
-        "vs_buy_below": -0.0324,
-        "discount_to_value": 0.3226,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date net income +2% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1396,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.05,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.073,
-          "equity_to_assets": 0.1962,
-          "moat": {
-            "score": 52,
-            "label": "weak",
-            "parts": {
-              "roe_level": 0.307,
-              "roe_consistency": 0.4,
-              "profit_steadiness": 1.0
-            },
-            "median_roe": 0.1107,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "timestamp": "2026-12-15 17:48 EST",
-        "source": "filings",
-        "reason": "insider_buy_after_drop",
-        "detail": "MILES RUDOLPH (director) bought 1,000 shares on the open market at about $59.62, $59,620 in all, on 2026-12-11; the stock is 25% below its 52-week high of $78.46",
-        "key_suffix": "0001784919-26-000002",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/315709/000178491926000002/0001784919-26-000002-index.htm",
-        "insider": {
-          "shares": 1000.0,
-          "value": 59620.0,
-          "avg_price": 59.62,
-          "first_date": "2026-12-11",
-          "last_date": "2026-12-11",
-          "owners": [
-            "MILES RUDOLPH"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "TTC",
-        "name": "The Toro Company",
-        "cik": 737758,
-        "price": null,
-        "intrinsic_value": 67.26,
-        "buy_below": 47.08,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-16 08:10 EST",
-        "source": "filings",
-        "key_suffix": "0000737758-26-000064",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-16 08:07; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
-      {
-        "ticker": "TTC",
-        "name": "The Toro Company",
-        "cik": 737758,
-        "price": null,
-        "intrinsic_value": 67.26,
-        "buy_below": 47.08,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-16 12:31 EST",
-        "source": "filings",
-        "key_suffix": "0000737758-26-000069",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000069/0000737758-26-000069-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-Q for the period ending 2026-07-31 (filed 2026-09-03): year to date revenue +7%, net income +19% vs a year earlier",
-        "quarterly": {
-          "form": "10-Q",
-          "fiscal_year": 2026,
-          "fiscal_period": "Q3",
-          "period_end": "2026-07-31",
-          "filed": "2026-09-03",
-          "accession": "0000737758-26-000043",
-          "ytd_days": 272,
-          "metrics": {
-            "net_income": {
-              "ytd": 290300000,
-              "ytd_prior": 243100000,
-              "change": 0.1942,
-              "ttm": 363300000
-            },
-            "revenue": {
-              "ytd": 3686800000,
-              "ytd_prior": 3444200000,
-              "change": 0.0704,
-              "ttm": 4753000000
-            },
-            "operating_cash_flow": {
-              "ytd": 476200000,
-              "ytd_prior": 348900000,
-              "change": 0.3649,
-              "ttm": 789300000
-            }
-          }
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "LEN",
-        "name": "Lennar Corporation",
-        "cik": 920760,
-        "price": null,
-        "intrinsic_value": 219.06,
-        "buy_below": 153.34,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-16 16:36 EST",
-        "source": "filings",
-        "key_suffix": "0001628280-26-079770",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/0001628280-26-079770-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-16 16:34; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
-      {
-        "ticker": "COST",
-        "name": "Costco Wholesale Corp",
-        "cik": 909832,
-        "price": null,
-        "intrinsic_value": 339.85,
-        "buy_below": 237.9,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-16 16:46 EST",
-        "source": "filings",
-        "key_suffix": "0000909832-26-000185",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/0000909832-26-000185-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier",
-        "quarterly": {
-          "form": "10-Q",
-          "fiscal_year": 2027,
-          "fiscal_period": "Q1",
-          "period_end": "2026-11-22",
-          "filed": "2026-12-16",
-          "accession": "0000909832-26-000185",
-          "ytd_days": 83,
-          "metrics": {
-            "net_income": {
-              "ytd": 2514000000,
-              "ytd_prior": 2001000000,
-              "change": 0.2564,
-              "ttm": 9739000000
-            },
-            "revenue": {
-              "ytd": 75767000000,
-              "ytd_prior": 67307000000,
-              "change": 0.1257,
-              "ttm": 311614000000
-            },
-            "operating_cash_flow": {
-              "ytd": 5426000000,
-              "ytd_prior": 4688000000,
-              "change": 0.1574,
-              "ttm": 16555000000
-            }
-          }
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "ACN",
-        "name": "Accenture PLC",
-        "cik": 1467373,
-        "price": null,
-        "intrinsic_value": 342.36,
-        "buy_below": 239.65,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 06:42 EST",
-        "source": "filings",
-        "key_suffix": "0001467373-26-000056",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-17 06:41; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
-      {
-        "ticker": "ACN",
-        "name": "Accenture PLC",
-        "cik": 1467373,
-        "price": null,
-        "intrinsic_value": 342.36,
-        "buy_below": 239.65,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 06:52 EST",
-        "source": "filings",
-        "key_suffix": "0001467373-26-000057",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/0001467373-26-000057-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier",
-        "quarterly": {
-          "form": "10-Q",
-          "fiscal_year": 2027,
-          "fiscal_period": "Q1",
-          "period_end": "2026-11-30",
-          "filed": "2026-12-17",
-          "accession": "0001467373-26-000057",
-          "ytd_days": 90,
-          "metrics": {
-            "net_income": {
-              "ytd": 2439118000,
-              "ytd_prior": 2211561000,
-              "change": 0.1029,
-              "ttm": 8594613000
-            },
-            "revenue": {
-              "ytd": 19436395000,
-              "ytd_prior": 18742125000,
-              "change": 0.037,
-              "ttm": 74877715000
-            },
-            "operating_cash_flow": {
-              "ytd": 1021722000,
-              "ytd_prior": 1664097000,
-              "change": -0.386,
-              "ttm": 11720971000
-            }
-          }
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "FDS",
-        "name": "FactSet Research Systems Inc.",
-        "cik": 1013237,
-        "price": null,
-        "intrinsic_value": 365.96,
-        "buy_below": 256.17,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 07:12 EST",
-        "source": "filings",
-        "key_suffix": "0001628280-26-079909",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-17 07:05; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
-      {
-        "ticker": "CTAS",
-        "name": "Cintas Corporation",
-        "cik": 723254,
-        "price": null,
-        "intrinsic_value": 94.72,
-        "buy_below": 66.3,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 08:42 EST",
-        "source": "filings",
-        "key_suffix": "0000723254-26-000052",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-17 08:32; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
-      {
-        "ticker": "NTB",
-        "name": "Bank of NT Butterfield & Son Ltd",
-        "cik": 1653242,
-        "price": 50.69,
-        "intrinsic_value": null,
-        "buy_below": null,
-        "vs_buy_below": null,
-        "discount_to_value": null,
-        "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
-        "latest_report": null,
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2107,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": null,
-          "rules": "financial (bank)",
-          "book_value_growth": 0.0541,
-          "equity_to_assets": 0.081,
-          "moat": {
-            "score": 100,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "profit_steadiness": 1.0
-            },
-            "median_roe": 0.1947,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": []
-        },
-        "timestamp": "2026-12-17 10:48 EST",
-        "source": "filings",
-        "reason": "insider_buy_after_drop",
-        "detail": "Lynch Mark T (director) bought 1,182 shares on the open market at about $50.38, $59,543 in all, on 2026-12-15; the stock is 21% below its 52-week high of $64.17",
-        "key_suffix": "0001653242-26-000190",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1653242/000165324226000190/0001653242-26-000190-index.htm",
-        "insider": {
-          "shares": 1182.0,
-          "value": 59543.25,
-          "avg_price": 50.38,
-          "first_date": "2026-12-15",
-          "last_date": "2026-12-15",
-          "owners": [
-            "Lynch Mark T"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "DE",
-        "name": "Deere & Co",
-        "cik": 315189,
-        "price": null,
-        "intrinsic_value": 547.22,
-        "buy_below": 383.05,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 11:18 EST",
-        "source": "filings",
-        "key_suffix": "0001104659-26-138268",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/0001104659-26-138268-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-K for the period ending 2026-11-01 (filed 2026-12-17): full year revenue +4%, net income -3% vs a year earlier",
-        "quarterly": {
-          "form": "10-K",
-          "fiscal_year": 2026,
-          "fiscal_period": "FY",
-          "period_end": "2026-11-01",
-          "filed": "2026-12-17",
-          "accession": "0001104659-26-138268",
-          "ytd_days": 363,
-          "metrics": {
-            "net_income": {
-              "ytd": 4860000000,
-              "ytd_prior": 5027000000,
-              "change": -0.0332,
-              "ttm": 4860000000
-            },
-            "revenue": {
-              "ytd": 47704000000,
-              "ytd_prior": 45684000000,
-              "change": 0.0442,
-              "ttm": 47704000000
-            },
-            "operating_cash_flow": {
-              "ytd": 5978000000,
-              "ytd_prior": 7459000000,
-              "change": -0.1986,
-              "ttm": 5978000000
-            }
-          }
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "KEYS",
-        "name": "Keysight Technologies, Inc.",
-        "cik": 1601046,
-        "price": null,
-        "intrinsic_value": 141.38,
-        "buy_below": 98.97,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 16:15 EST",
-        "source": "filings",
-        "key_suffix": "0001601046-26-000049",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000049/0001601046-26-000049-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-K for the period ending 2026-10-31 (filed 2026-12-17): full year revenue +33%, net income +78% vs a year earlier",
-        "quarterly": {
-          "form": "10-K",
-          "fiscal_year": 2026,
-          "fiscal_period": "FY",
-          "period_end": "2026-10-31",
-          "filed": "2026-12-17",
-          "accession": "0001601046-26-000049",
-          "ytd_days": 364,
-          "metrics": {
-            "net_income": {
-              "ytd": 1513000000,
-              "ytd_prior": 850000000,
-              "change": 0.78,
-              "ttm": 1513000000
-            },
-            "revenue": {
-              "ytd": 7157000000,
-              "ytd_prior": 5375000000,
-              "change": 0.3315,
-              "ttm": 7157000000
-            },
-            "operating_cash_flow": {
-              "ytd": 1886000000,
-              "ytd_prior": 1409000000,
-              "change": 0.3385,
-              "ttm": 1886000000
-            }
-          }
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "NKE",
-        "name": "NIKE, Inc.",
-        "cik": 320187,
-        "price": null,
-        "intrinsic_value": 33.81,
-        "buy_below": 23.67,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-17 16:25 EST",
-        "source": "filings",
-        "key_suffix": "0000320187-26-000222",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-17 16:15; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
       {
         "ticker": "DRI",
         "name": "Darden Restaurants Inc",
@@ -3717,6 +3205,52 @@
           "roles": [
             "director"
           ]
+        },
+        "tier": "watch"
+      },
+      {
+        "ticker": "A",
+        "name": "Agilent Technologies Inc",
+        "cik": 1090872,
+        "price": null,
+        "intrinsic_value": 100.71,
+        "buy_below": 70.5,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-21 06:33 EST",
+        "source": "filings",
+        "key_suffix": "0001090872-26-000108",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/0001090872-26-000108-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier",
+        "quarterly": {
+          "form": "10-K",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_end": "2026-10-31",
+          "filed": "2026-12-21",
+          "accession": "0001090872-26-000108",
+          "ytd_days": 364,
+          "metrics": {
+            "net_income": {
+              "ytd": 1457000000,
+              "ytd_prior": 1303000000,
+              "change": 0.1182,
+              "ttm": 1457000000
+            },
+            "revenue": {
+              "ytd": 7551000000,
+              "ytd_prior": 6948000000,
+              "change": 0.0868,
+              "ttm": 7551000000
+            },
+            "operating_cash_flow": {
+              "ytd": 1651000000,
+              "ytd_prior": 1559000000,
+              "change": 0.059,
+              "ttm": 1651000000
+            }
+          }
         },
         "tier": "watch"
       }

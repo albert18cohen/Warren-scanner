@@ -1333,64 +1333,6 @@
         "tier": "act_now"
       }
     },
-    "NVDA|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-16",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "price": 123.28,
-        "intrinsic_value": 54.37,
-        "buy_below": 38.06,
-        "discount_to_value": -1.2674,
-        "vs_buy_below": 2.2391,
-        "cik": 1045810,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-10-25 (filed 2026-12-09): year to date revenue +99%, net income +138% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.5877,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.07,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 78,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "margin_stability": 0.451,
-              "profit_steadiness": 0.778,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.0,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.3871,
-            "gross_margin_spread": 0.0594,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "operating margin swung by 15.1% (points) from year to year"
-          ]
-        },
-        "change_1d": 0.0341,
-        "change_1m": -0.2105,
-        "reason": "down_1m",
-        "detail": "closed -21.0% vs $156.14 about a month earlier",
-        "price_date": "2026-12-16",
-        "timestamp": "2026-12-16 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
     "NVR|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -2473,64 +2415,6 @@
         "tier": "act_now"
       }
     },
-    "QCOM|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-16",
-      "emailed": "2026-12-07 20:30 EST",
-      "flag": {
-        "ticker": "QCOM",
-        "name": "QUALCOMM Incorporated",
-        "price": 157.21,
-        "intrinsic_value": 228.76,
-        "buy_below": 160.13,
-        "discount_to_value": 0.3128,
-        "vs_buy_below": -0.0182,
-        "cik": 804328,
-        "valuation_note": null,
-        "latest_report": "10-K for the period ending 2026-09-27 (filed 2026-11-04): full year revenue -3%, net income +146% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 1,
-          "avg_roe_5y": 0.4834,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 2.67,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 78,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 0.8,
-              "margin_stability": 0.796,
-              "profit_steadiness": 0.556,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.072,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.3455,
-            "gross_margin_spread": 0.0283,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "operating margin swung by 9.3% (points) from year to year"
-          ]
-        },
-        "change_1d": 0.0769,
-        "change_1m": -0.0671,
-        "reason": "below_buy",
-        "detail": "closed at $157.21, at or below buy-below $160.13",
-        "price_date": "2026-12-16",
-        "timestamp": "2026-12-16 20:23 EST",
-        "source": "nightly",
-        "tier": "act_now"
-      }
-    },
     "RDN|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -3086,62 +2970,6 @@
         "tier": "watch"
       }
     },
-    "FIVE|down_1m": {
-      "tier": "watch",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-16",
-      "emailed": "2026-12-10 12:07 EST",
-      "flag": {
-        "ticker": "FIVE",
-        "name": "Five Below, Inc.",
-        "price": 192.88,
-        "intrinsic_value": 88.08,
-        "buy_below": 61.65,
-        "discount_to_value": -1.1898,
-        "vs_buy_below": 2.1286,
-        "cik": 1177609,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-03): year to date revenue +27%, net income +256% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1869,
-          "negative_fcf_years": 1,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 77,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.696,
-              "roe_consistency": 0.8,
-              "margin_stability": 1.0,
-              "profit_steadiness": 0.889,
-              "fcf_steadiness": 0.9,
-              "op_margin_stability": 0.927,
-              "light_capex": 0.145
-            },
-            "median_roe": 0.2044,
-            "gross_margin_spread": 0.009,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": 0.0369,
-        "change_1m": -0.2015,
-        "reason": "down_1m",
-        "detail": "closed -20.2% vs $241.56 about a month earlier",
-        "price_date": "2026-12-16",
-        "timestamp": "2026-12-16 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
     "ZTS|near_buy": {
       "tier": "watch",
       "first_seen": "2026-12-10",
@@ -3591,60 +3419,6 @@
         "tier": "watch"
       }
     },
-    "LOGI|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "emailed": "2026-12-15 09:42 EST",
-      "flag": {
-        "ticker": "LOGI",
-        "name": "Logitech international SA",
-        "price": 90.65,
-        "intrinsic_value": 129.65,
-        "buy_below": 90.75,
-        "discount_to_value": 0.3008,
-        "vs_buy_below": -0.0011,
-        "cik": 1032975,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +5%, net income +31% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2636,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 90,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "margin_stability": 0.776,
-              "profit_steadiness": 0.778,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.676,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.2758,
-            "gross_margin_spread": 0.0302,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": 0.0219,
-        "reason": "below_buy",
-        "detail": "trading at $90.65, at or below buy-below $90.75",
-        "timestamp": "2026-12-16 13:26 EST",
-        "source": "intraday",
-        "tier": "act_now"
-      }
-    },
     "NTB|insider_buy_after_drop|0001653242-26-000189": {
       "tier": "watch",
       "first_seen": "2026-12-15",
@@ -3833,63 +3607,6 @@
         "tier": "watch"
       }
     },
-    "INTU|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "emailed": "digest",
-      "flag": {
-        "ticker": "INTU",
-        "name": "Intuit Inc.",
-        "price": 269.89,
-        "intrinsic_value": 415.84,
-        "buy_below": 291.09,
-        "discount_to_value": 0.351,
-        "vs_buy_below": -0.0728,
-        "cik": 896878,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-11-19): year to date revenue +12%, net income +56% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1544,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 1.59,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 84,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.697,
-              "roe_consistency": 0.7,
-              "profit_steadiness": 1.0,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.824,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.2045,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0114,
-        "change_1m": -0.219,
-        "reason": "down_1m",
-        "detail": "closed -21.9% vs $345.56 about a month earlier",
-        "price_date": "2026-12-16",
-        "timestamp": "2026-12-16 20:23 EST",
-        "source": "nightly",
-        "tier": "digest"
-      }
-    },
     "TTC|new_report|0000737758-26-000064": {
       "tier": "watch",
       "first_seen": "2026-12-16",
@@ -3911,171 +3628,6 @@
         "reason": "new_report",
         "detail": "earnings press release (8-K) filed 2026-12-16 08:07; full numbers come with the 10-Q/10-K",
         "tier": "watch"
-      }
-    },
-    "TROW|near_buy": {
-      "tier": "watch",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "emailed": "2026-12-16 12:05 EST",
-      "flag": {
-        "ticker": "TROW",
-        "name": "T. Rowe Price Group, Inc.",
-        "price": 92.1,
-        "intrinsic_value": 119.69,
-        "buy_below": 83.78,
-        "discount_to_value": 0.2305,
-        "vs_buy_below": 0.0993,
-        "cik": 1113169,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +7%, net income +6% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2203,
-          "negative_fcf_years": null,
-          "debt_to_earnings": null,
-          "growth_used": 0.039702388226569685,
-          "rules": "financial (broker)",
-          "book_value_growth": 0.0898,
-          "equity_to_assets": 0.7572,
-          "moat": {
-            "score": 97,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "profit_steadiness": 0.889
-            },
-            "median_roe": 0.2499,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": true
-          },
-          "buffett_warnings": [
-            "each $1 retained in 2021-2025 added $-5.72 of market value (public float, need $1.00)"
-          ]
-        },
-        "change_1d": -0.0021,
-        "change_1m": -0.1469,
-        "reason": "near_buy",
-        "detail": "closed at $92.10, 9.9% above buy-below $83.78",
-        "price_date": "2026-12-16",
-        "timestamp": "2026-12-16 20:23 EST",
-        "source": "nightly",
-        "tier": "watch"
-      }
-    },
-    "SNA|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "emailed": "2026-12-16 09:40 EST",
-      "flag": {
-        "ticker": "SNA",
-        "name": "Snap-On Inc",
-        "price": 332.36,
-        "intrinsic_value": 475.37,
-        "buy_below": 332.76,
-        "discount_to_value": 0.3008,
-        "vs_buy_below": -0.0012,
-        "cik": 91440,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-10-03 (filed 2026-10-22): year to date revenue +3%, net income -1% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1928,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 1.18,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 89,
-            "label": "strong",
-            "parts": {
-              "roe_level": 0.652,
-              "roe_consistency": 1.0,
-              "profit_steadiness": 1.0,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.956,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.1978,
-            "gross_margin_spread": null,
-            "missing": [
-              "margin_stability"
-            ],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0057,
-        "reason": "below_buy",
-        "detail": "trading at $332.36, at or below buy-below $332.76",
-        "timestamp": "2026-12-16 10:20 EST",
-        "source": "intraday",
-        "tier": "act_now"
-      }
-    },
-    "ALV|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "emailed": "2026-12-16 10:20 EST",
-      "flag": {
-        "ticker": "ALV",
-        "name": "Autoliv, Inc.",
-        "price": 110.77,
-        "intrinsic_value": 158.25,
-        "buy_below": 110.78,
-        "discount_to_value": 0.3,
-        "vs_buy_below": -0.0001,
-        "cik": 1034670,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-23): year to date revenue +3%, net income -22% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.2175,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 2.36,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 67,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.424,
-              "roe_consistency": 0.7,
-              "margin_stability": 0.945,
-              "profit_steadiness": 0.667,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.925,
-              "light_capex": 0.227
-            },
-            "median_roe": 0.1635,
-            "gross_margin_spread": 0.015,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0351,
-        "reason": "below_buy",
-        "detail": "trading at $110.77, at or below buy-below $110.78",
-        "timestamp": "2026-12-16 10:20 EST",
-        "source": "intraday",
-        "tier": "act_now"
       }
     },
     "TTC|new_report|0000737758-26-000069": {
@@ -4639,7 +4191,7 @@
     "DRI|new_report|0000940944-26-000079": {
       "tier": "watch",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "emailed": "2026-12-18 12:05 EST",
       "flag": {
         "ticker": "DRI",
@@ -4716,7 +4268,7 @@
     "TOL|new_report|0000794170-26-000130": {
       "tier": "watch",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "emailed": "2026-12-18 16:42 EST",
       "flag": {
         "ticker": "TOL",
@@ -4768,7 +4320,7 @@
     "IESC|insider_buy_after_drop|0002039454-26-000009": {
       "tier": "watch",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "emailed": null,
       "flag": {
         "ticker": "IESC",
@@ -4893,10 +4445,63 @@
         "source": "nightly",
         "tier": "digest"
       }
+    },
+    "A|new_report|0001090872-26-000108": {
+      "tier": "watch",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "emailed": null,
+      "flag": {
+        "ticker": "A",
+        "name": "Agilent Technologies Inc",
+        "cik": 1090872,
+        "price": null,
+        "intrinsic_value": 100.71,
+        "buy_below": 70.5,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-21 06:33 EST",
+        "source": "filings",
+        "key_suffix": "0001090872-26-000108",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/0001090872-26-000108-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier",
+        "quarterly": {
+          "form": "10-K",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_end": "2026-10-31",
+          "filed": "2026-12-21",
+          "accession": "0001090872-26-000108",
+          "ytd_days": 364,
+          "metrics": {
+            "net_income": {
+              "ytd": 1457000000,
+              "ytd_prior": 1303000000,
+              "change": 0.1182,
+              "ttm": 1457000000
+            },
+            "revenue": {
+              "ytd": 7551000000,
+              "ytd_prior": 6948000000,
+              "change": 0.0868,
+              "ttm": 7551000000
+            },
+            "operating_cash_flow": {
+              "ytd": 1651000000,
+              "ytd_prior": 1559000000,
+              "change": 0.059,
+              "ttm": 1651000000
+            }
+          }
+        },
+        "tier": "watch"
+      }
     }
   },
   "watch_queue": [
-    "IESC|insider_buy_after_drop|0002039454-26-000009"
+    "IESC|insider_buy_after_drop|0002039454-26-000009",
+    "A|new_report|0001090872-26-000108"
   ],
   "last_watch_email": "2026-12-18",
   "last_watch_slot": "2026-12-18 16:30"

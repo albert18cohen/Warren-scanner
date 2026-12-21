@@ -66,14 +66,11 @@
       "week52_high": 188.99,
       "valuation_note": null,
       "latest_report": {
-        "summary": "10-Q for the period ending 2026-07-31 (filed 2026-09-01): year to date revenue +8%, net income +16% vs a year earlier",
+        "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier",
         "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-07-31",
-        "filed": "2026-09-01",
-        "accession": "0001090872-26-000064",
-        "ttm_net_income": 1440000000,
-        "ttm_revenue": 7372000000
+        "seen": "2026-12-21 06:33 EST",
+        "accession": "0001090872-26-000108",
+        "form": "10-K"
       },
       "sic": 3826,
       "sic_description": "Laboratory Analytical Instruments",
@@ -169,7 +166,8 @@
         "2024": 1373000000.0,
         "2025": 1152000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090872&type=10-K"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090872&type=10-K",
+      "valued_from": "10-K filed 2026-12-21 06:33 EST"
     },
     {
       "ticker": "AAON",

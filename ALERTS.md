@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-18 21:55 EST
+Last updated: 2026-12-21 06:33 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -96,7 +96,6 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | INTU | Intuit Inc. | Makes TurboTax, QuickBooks and Credit Karma. | $277.76 | $291.09 | $415.84 | +33.2% | At or below buy-below price | trading at $277.76, at or below buy-below $291.09 | Emailed right away | intraday | 2026-12-18 16:19 EST |
 | IBOC | International Bancshares Corp | Runs International Bank of Commerce, based in Laredo, Texas. | $58.71 | $60.88 | $86.97 | +32.5% | At or below buy-below price | closed at $58.71, at or below buy-below $60.88 | Emailed right away | nightly | 2026-12-18 20:26 EST |
 | IBOC | International Bancshares Corp | Runs International Bank of Commerce, based in Laredo, Texas. | $58.71 | $60.88 | $86.97 | +32.5% | At or below buy-below price | trading at $58.71, at or below buy-below $60.88 | Emailed right away | intraday | 2026-12-18 16:19 EST |
-| IBOC | International Bancshares Corp | Runs International Bank of Commerce, based in Laredo, Texas. | $58.91 | $60.88 | $86.97 | +32.3% | Insider bought shares after a drop | MILES RUDOLPH (director) bought 1,000 shares on the open market at about $59.62, $59,620 in all, on 2026-12-11; the stock is 25% below its 52-week high of $78.46 | Daily watch email | filings | 2026-12-15 17:48 EST |
 | KFRC | Kforce Inc. | Places tech and finance professionals in temporary and permanent jobs. | $52.54 | $52.78 | $75.40 | +30.3% | At or below buy-below price | closed at $52.54, at or below buy-below $52.78 | Emailed right away | nightly | 2026-12-18 20:26 EST |
 | KFRC | Kforce Inc. | Places tech and finance professionals in temporary and permanent jobs. | $52.54 | $52.78 | $75.40 | +30.3% | At or below buy-below price | trading at $52.54, at or below buy-below $52.78 | Emailed right away | intraday | 2026-12-18 16:19 EST |
 | WHD | Cactus, Inc. | Makes the wellheads and pressure-control equipment that sit on top of oil and gas wells. | $57.84 | $56.71 | $81.01 | +28.6% | Within reach of buy-below price | closed at $57.84, 2.0% above buy-below $56.71 | Daily watch email | nightly | 2026-12-18 20:26 EST |
@@ -128,21 +127,9 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | WSM | Williams-Sonoma Inc | Runs Williams-Sonoma, Pottery Barn and West Elm, selling furniture and kitchenware mostly online. | $182.16 | $155.54 | $222.20 | +18.0% | Down sharply over about a month | closed -30.0% vs $260.09 about a month earlier | Daily watch email | nightly | 2026-12-18 20:26 EST |
 | SNEX | StoneX Group Inc | Helps businesses and investors trade commodities, currencies and securities and move payments worldwide. | $36.30 | $19.88 | $28.40 | -27.8% | Down sharply over about a month | closed -32.6% vs $53.83 about a month earlier | Daily watch email | nightly | 2026-12-18 20:26 EST |
 | IESC | IES Holdings Inc | Installs electrical and communications systems in homes, data centers and businesses. | $183.33 | $67.16 | $95.95 | -91.1% | Insider bought shares after a drop | Fouts John Louis (director) bought 2,500 shares on the open market at about $177.98, $444,950 in all, on 2026-12-16; the stock is 55% below its 52-week high of $408.25 | Daily watch email | filings | 2026-12-18 17:29 EST |
-| NTB | Bank of NT Butterfield & Son Ltd | Runs Butterfield, a bank based in Bermuda that also serves wealthy clients offshore. | $50.76 | n/a | n/a | n/a | Insider bought shares after a drop | Lynch Mark T (director) bought 2,000 shares on the open market at about $51.00, $102,000 in all, on 2026-12-14; the stock is 21% below its 52-week high of $64.17 | Daily watch email | filings | 2026-12-15 12:27 EST |
-| TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 08:07; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 08:10 EST |
-| TTC | The Toro Company | Makes lawn mowers, golf course equipment and snow blowers. | n/a | $47.08 | $67.26 | n/a | New report filed | 10-Q for the period ending 2026-07-31 (filed 2026-09-03): year to date revenue +7%, net income +19% vs a year earlier | Daily watch email | filings | 2026-12-16 12:31 EST |
-| LEN | Lennar Corporation | Builds homes across the US and offers mortgages to buyers. | n/a | $153.34 | $219.06 | n/a | New report filed | earnings press release (8-K) filed 2026-12-16 16:34; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-16 16:36 EST |
-| COST | Costco Wholesale Corp | Runs Costco membership warehouse stores selling groceries and goods in bulk at low prices. | n/a | $237.90 | $339.85 | n/a | New report filed | 10-Q for the period ending 2026-11-22 (filed 2026-12-16): year to date revenue +13%, net income +26% vs a year earlier | Daily watch email | filings | 2026-12-16 16:46 EST |
-| ACN | Accenture PLC | Helps big companies and governments with technology projects, consulting and outsourcing. | n/a | $239.65 | $342.36 | n/a | New report filed | earnings press release (8-K) filed 2026-12-17 06:41; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-17 06:42 EST |
-| ACN | Accenture PLC | Helps big companies and governments with technology projects, consulting and outsourcing. | n/a | $239.65 | $342.36 | n/a | New report filed | 10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier | Daily watch email | filings | 2026-12-17 06:52 EST |
-| FDS | FactSet Research Systems Inc. | Sells financial data and software to investment professionals. | n/a | $256.17 | $365.96 | n/a | New report filed | earnings press release (8-K) filed 2026-12-17 07:05; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-17 07:12 EST |
-| CTAS | Cintas Corporation | Rents and cleans work uniforms and supplies restrooms, first aid kits and fire safety gear. | n/a | $66.30 | $94.72 | n/a | New report filed | earnings press release (8-K) filed 2026-12-17 08:32; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-17 08:42 EST |
-| NTB | Bank of NT Butterfield & Son Ltd | Runs Butterfield, a bank based in Bermuda that also serves wealthy clients offshore. | $50.69 | n/a | n/a | n/a | Insider bought shares after a drop | Lynch Mark T (director) bought 1,182 shares on the open market at about $50.38, $59,543 in all, on 2026-12-15; the stock is 21% below its 52-week high of $64.17 | Daily watch email | filings | 2026-12-17 10:48 EST |
-| DE | Deere & Co | Makes John Deere tractors, combines and construction equipment, and lends to buyers. | n/a | $383.05 | $547.22 | n/a | New report filed | 10-K for the period ending 2026-11-01 (filed 2026-12-17): full year revenue +4%, net income -3% vs a year earlier | Daily watch email | filings | 2026-12-17 11:18 EST |
-| KEYS | Keysight Technologies, Inc. | Makes electronic test equipment used to design and check phones, chips and networks. | n/a | $98.97 | $141.38 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-17): full year revenue +33%, net income +78% vs a year earlier | Daily watch email | filings | 2026-12-17 16:15 EST |
-| NKE | NIKE, Inc. | Makes Nike and Jordan shoes and sportswear. | n/a | $23.67 | $33.81 | n/a | New report filed | earnings press release (8-K) filed 2026-12-17 16:15; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-17 16:25 EST |
 | DRI | Darden Restaurants Inc | Runs Olive Garden, LongHorn Steakhouse and other restaurant chains. | n/a | $125.69 | $179.55 | n/a | New report filed | earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-18 07:13 EST |
 | TOL | Toll Brothers Inc | Builds luxury homes. | n/a | $170.23 | $243.18 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier | Daily watch email | filings | 2026-12-18 16:39 EST |
+| A | Agilent Technologies Inc | Makes lab instruments, tests and supplies that scientists use to analyze drugs, food, chemicals and DNA. | n/a | $70.50 | $100.71 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier | Daily watch email | filings | 2026-12-21 06:33 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -162,6 +149,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-18 20:26 EST, prices from 2026-12-18, 282 stocks checked, 60 flagged
 - Market-hours check (Finnhub quotes): 2026-12-18 16:19 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-18 21:55 EST, 286 stocks checked, 17 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-21 06:33 EST, 286 stocks checked, 4 flagged
 
-Quality list: 286 companies, graded 2026-12-17 22:54 EST.
+Quality list: 286 companies, graded 2026-12-20 22:59 EST.
