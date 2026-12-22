@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-22 08:37 EST
+Last updated: 2026-12-22 09:07 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -123,6 +123,7 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | ANF | Abercrombie & Fitch Co. | Runs Abercrombie & Fitch and Hollister clothing stores and websites. | $179.52 | $164.16 | $234.52 | +23.4% | Within reach of buy-below price | trading at $179.52, 9.4% above buy-below $164.16 | Daily watch email | intraday | 2026-12-21 16:18 EST |
 | ZTS | Zoetis Inc | Makes medicines and vaccines for pets and farm animals. | $81.68 | $74.60 | $106.56 | +23.4% | Within reach of buy-below price | closed at $81.68, 9.5% above buy-below $74.60 | Daily watch email | nightly | 2026-12-21 20:23 EST |
 | ZTS | Zoetis Inc | Makes medicines and vaccines for pets and farm animals. | $81.68 | $74.60 | $106.56 | +23.4% | Within reach of buy-below price | trading at $81.68, 9.5% above buy-below $74.60 | Daily watch email | intraday | 2026-12-21 16:18 EST |
+| UBCP | United Bancorp Inc | Runs Unified Bank, a small bank in Ohio. | $14.74 | $12.48 | $17.83 | +17.3% | Insider bought shares | Glessner Gary W (director) bought 3,953 shares on the open market at about $14.75, $58,307 in all, on 2026-12-21; the stock is 15% below its 52-week high of $17.34 | Daily watch email | filings | 2026-12-22 09:07 EST |
 | A | Agilent Technologies Inc | Makes lab instruments, tests and supplies that scientists use to analyze drugs, food, chemicals and DNA. | n/a | $70.50 | $100.71 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier | Daily watch email | filings | 2026-12-21 06:33 EST |
 | PAYX | Paychex, Inc. | Runs payroll, HR and benefits for small and mid-sized businesses. | n/a | $80.52 | $115.03 | n/a | New report filed | earnings press release (8-K) filed 2026-12-22 08:35; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-22 08:37 EST |
 
@@ -144,6 +145,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-21 20:23 EST, prices from 2026-12-21, 282 stocks checked, 57 flagged
 - Market-hours check (Finnhub quotes): 2026-12-21 16:18 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-22 08:37 EST, 286 stocks checked, 2 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-22 09:07 EST, 286 stocks checked, 3 flagged
 
 Quality list: 286 companies, graded 2026-12-21 22:56 EST.
