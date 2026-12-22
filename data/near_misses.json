@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20 22:59 EST",
+  "generated_at": "2026-12-21 22:56 EST",
   "note": "Companies that failed exactly one quality test.",
-  "count": 1265,
+  "count": 1266,
   "stocks": [
     {
       "ticker": "AACG",
@@ -420,7 +420,7 @@
     },
     {
       "ticker": "AOMC",
-      "name": "ODYSSEY MARINE EXPLORATION INC",
+      "name": "American Ocean Minerals Corp",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
@@ -2447,6 +2447,11 @@
       "ticker": "FXE",
       "name": "Invesco CurrencyShares Euro Trust",
       "failed": "data looks wrong: net income is more than 2x revenue in 2022"
+    },
+    {
+      "ticker": "GAHC",
+      "name": "Global Arena Holding, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2022"
     },
     {
       "ticker": "GAIA",

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20 22:59 EST",
+  "generated_at": "2026-12-21 22:56 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5869,
-  "companies_graded": 3555,
+  "companies_with_ticker": 5868,
+  "companies_graded": 3557,
   "count": 286,
   "newer_tests": {
     "kept_off_list": 26,
@@ -58,19 +58,22 @@
   "stocks": [
     {
       "ticker": "A",
-      "name": "Agilent Technologies Inc",
+      "name": "Agilent Technologies, Inc.",
       "industry": "Life Sciences Tools & Services",
       "cik": 1090872,
-      "intrinsic_value": 100.71,
-      "buy_below": 70.5,
+      "intrinsic_value": 100.74,
+      "buy_below": 70.52,
       "week52_high": 188.99,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-21 06:33 EST",
+        "form": "10-K",
+        "period_end": "2026-10-31",
+        "filed": "2026-12-21",
         "accession": "0001090872-26-000108",
-        "form": "10-K"
+        "ttm_net_income": 1457000000,
+        "ttm_revenue": 7551000000
       },
       "sic": 3826,
       "sic_description": "Laboratory Analytical Instruments",
@@ -94,7 +97,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 281930000,
+      "shares_outstanding": 281850000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -166,16 +169,15 @@
         "2024": 1373000000.0,
         "2025": 1152000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090872&type=10-K",
-      "valued_from": "10-K filed 2026-12-21 06:33 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090872&type=10-K"
     },
     {
       "ticker": "AAON",
-      "name": "AAON, Inc.",
+      "name": "Aaon, Inc",
       "industry": "Building",
       "cik": 824142,
-      "intrinsic_value": 30.31,
-      "buy_below": 21.22,
+      "intrinsic_value": 30.3,
+      "buy_below": 21.21,
       "week52_high": 150.4599,
       "valuation_note": null,
       "latest_report": {
@@ -210,7 +212,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 82450000,
+      "shares_outstanding": 82460000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -289,8 +291,8 @@
       "name": "Apple Inc.",
       "industry": "Technology",
       "cik": 320193,
-      "intrinsic_value": 149.43,
-      "buy_below": 104.6,
+      "intrinsic_value": 150.07,
+      "buy_below": 105.05,
       "week52_high": 360.83,
       "valuation_note": null,
       "latest_report": {
@@ -325,7 +327,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 14594180000,
+      "shares_outstanding": 14532180000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -404,8 +406,8 @@
       "name": "Abbott Laboratories",
       "industry": "Health Care",
       "cik": 1800,
-      "intrinsic_value": 73.69,
-      "buy_below": 51.59,
+      "intrinsic_value": 73.63,
+      "buy_below": 51.54,
       "week52_high": 129.46,
       "valuation_note": null,
       "latest_report": {
@@ -442,7 +444,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 1730380000,
+      "shares_outstanding": 1731940000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -521,8 +523,8 @@
       "name": "Arch Capital Group Ltd.",
       "industry": "Insurance",
       "cik": 947484,
-      "intrinsic_value": 177.03,
-      "buy_below": 123.92,
+      "intrinsic_value": 177.5,
+      "buy_below": 124.25,
       "week52_high": 113.633,
       "valuation_note": null,
       "latest_report": {
@@ -555,7 +557,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 326400000,
+      "shares_outstanding": 325530000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -738,8 +740,8 @@
       "name": "Accenture PLC",
       "industry": "Technology",
       "cik": 1467373,
-      "intrinsic_value": 342.36,
-      "buy_below": 239.65,
+      "intrinsic_value": 301.29,
+      "buy_below": 210.9,
       "week52_high": 291.09,
       "valuation_note": null,
       "latest_report": {
@@ -774,7 +776,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 590740000,
+      "shares_outstanding": 671260000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -965,7 +967,7 @@
     },
     {
       "ticker": "ADP",
-      "name": "Automatic Data Processing Inc",
+      "name": "Automatic Data Processing, Inc.",
       "industry": "Professional Services",
       "cik": 8670,
       "intrinsic_value": 239.3,
@@ -1083,8 +1085,8 @@
       "name": "American Eagle Outfitters, Inc.",
       "industry": "Retail",
       "cik": 919012,
-      "intrinsic_value": 25.02,
-      "buy_below": 17.52,
+      "intrinsic_value": 25.01,
+      "buy_below": 17.51,
       "week52_high": 28.46,
       "valuation_note": null,
       "latest_report": {
@@ -1119,7 +1121,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 167570000,
+      "shares_outstanding": 167670000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -1195,11 +1197,11 @@
     },
     {
       "ticker": "AFL",
-      "name": "Aflac Incorporated",
+      "name": "Aflac Inc",
       "industry": "Insurance",
       "cik": 4977,
-      "intrinsic_value": 116.96,
-      "buy_below": 81.87,
+      "intrinsic_value": 118.55,
+      "buy_below": 82.98,
       "week52_high": 131.185,
       "valuation_note": null,
       "latest_report": {
@@ -1232,7 +1234,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 501340000,
+      "shares_outstanding": 494610000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -1532,8 +1534,8 @@
       "name": "Autoliv, Inc.",
       "industry": "Auto Components",
       "cik": 1034670,
-      "intrinsic_value": 158.25,
-      "buy_below": 110.78,
+      "intrinsic_value": 160.14,
+      "buy_below": 112.1,
       "week52_high": 132.17,
       "valuation_note": null,
       "latest_report": {
@@ -1568,7 +1570,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 72010000,
+      "shares_outstanding": 71160000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -1647,8 +1649,8 @@
       "name": "Amalgamated Financial Corp",
       "industry": "Banking",
       "cik": 1823608,
-      "intrinsic_value": 46.07,
-      "buy_below": 32.25,
+      "intrinsic_value": 46.19,
+      "buy_below": 32.34,
       "week52_high": 52.2999,
       "valuation_note": null,
       "latest_report": {
@@ -1681,7 +1683,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 29780000,
+      "shares_outstanding": 29700000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 8,
@@ -1744,11 +1746,11 @@
     },
     {
       "ticker": "AMAT",
-      "name": "Applied Materials Inc",
+      "name": "Applied Materials, Inc.",
       "industry": "Semiconductors",
       "cik": 6951,
-      "intrinsic_value": 185.9,
-      "buy_below": 130.13,
+      "intrinsic_value": 187.43,
+      "buy_below": 131.2,
       "week52_high": 739.67,
       "valuation_note": null,
       "latest_report": {
@@ -1783,7 +1785,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 793600000,
+      "shares_outstanding": 787130000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -1862,8 +1864,8 @@
       "name": "Abercrombie & Fitch Co.",
       "industry": "Retail",
       "cik": 1018840,
-      "intrinsic_value": 234.52,
-      "buy_below": 164.16,
+      "intrinsic_value": 238.51,
+      "buy_below": 166.95,
       "week52_high": 193.48,
       "valuation_note": null,
       "latest_report": {
@@ -1898,7 +1900,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 42430000,
+      "shares_outstanding": 41720000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -2207,8 +2209,8 @@
       "name": "ArcBest Corporation",
       "industry": "Road & Rail",
       "cik": 894405,
-      "intrinsic_value": 49.36,
-      "buy_below": 34.55,
+      "intrinsic_value": 50.03,
+      "buy_below": 35.02,
       "week52_high": 176.6857,
       "valuation_note": null,
       "latest_report": {
@@ -2246,7 +2248,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 22350000,
+      "shares_outstanding": 22050000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -2325,8 +2327,8 @@
       "name": "Ares Management Corporation",
       "industry": "Financial Services",
       "cik": 1176948,
-      "intrinsic_value": 17.54,
-      "buy_below": 12.28,
+      "intrinsic_value": 17.53,
+      "buy_below": 12.27,
       "week52_high": 177.725,
       "valuation_note": null,
       "latest_report": {
@@ -2359,7 +2361,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 330280000,
+      "shares_outstanding": 330320000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -2427,8 +2429,8 @@
       "name": "Academy Sports and Outdoors, Inc.",
       "industry": "Retail",
       "cik": 1817358,
-      "intrinsic_value": 56.2,
-      "buy_below": 39.34,
+      "intrinsic_value": 57.02,
+      "buy_below": 39.91,
       "week52_high": 74.0192,
       "valuation_note": null,
       "latest_report": {
@@ -2463,7 +2465,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 61580000,
+      "shares_outstanding": 60700000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 8,
@@ -2755,8 +2757,8 @@
       "name": "Acuity Inc.",
       "industry": "Electrical Equipment",
       "cik": 1144215,
-      "intrinsic_value": 382.4,
-      "buy_below": 267.68,
+      "intrinsic_value": 381.88,
+      "buy_below": 267.32,
       "week52_high": 380.17,
       "valuation_note": null,
       "latest_report": {
@@ -2791,7 +2793,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 29700000,
+      "shares_outstanding": 29740000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -2972,8 +2974,8 @@
       "name": "Boise Cascade Co",
       "industry": "Trading Companies & Distributors",
       "cik": 1328581,
-      "intrinsic_value": 141.12,
-      "buy_below": 98.79,
+      "intrinsic_value": 141.49,
+      "buy_below": 99.04,
       "week52_high": 91.97,
       "valuation_note": null,
       "latest_report": {
@@ -3009,7 +3011,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 34890000,
+      "shares_outstanding": 34800000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -3430,11 +3432,11 @@
     },
     {
       "ticker": "BR",
-      "name": "Broadridge Financial Solutions Inc",
+      "name": "Broadridge Financial Solutions, Inc.",
       "industry": "Professional Services",
       "cik": 1383312,
-      "intrinsic_value": 183.08,
-      "buy_below": 128.16,
+      "intrinsic_value": 182.74,
+      "buy_below": 127.92,
       "week52_high": 230.92,
       "valuation_note": null,
       "latest_report": {
@@ -3471,7 +3473,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 112900000,
+      "shares_outstanding": 113110000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -3550,8 +3552,8 @@
       "name": "Brady Corporation",
       "industry": "Commercial Services & Supplies",
       "cik": 746598,
-      "intrinsic_value": 62.25,
-      "buy_below": 43.57,
+      "intrinsic_value": 62.42,
+      "buy_below": 43.69,
       "week52_high": 99.285,
       "valuation_note": null,
       "latest_report": {
@@ -3586,7 +3588,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 46900000,
+      "shares_outstanding": 46770000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -3767,8 +3769,8 @@
       "name": "Burlington Stores, Inc.",
       "industry": "Retail",
       "cik": 1579298,
-      "intrinsic_value": 48.94,
-      "buy_below": 34.25,
+      "intrinsic_value": 49.16,
+      "buy_below": 34.41,
       "week52_high": 378.33,
       "valuation_note": null,
       "latest_report": {
@@ -3803,7 +3805,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 62820000,
+      "shares_outstanding": 62530000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4000,8 +4002,8 @@
       "name": "Cheesecake Factory Inc",
       "industry": "Hotels, Restaurants & Leisure",
       "cik": 887596,
-      "intrinsic_value": 26.11,
-      "buy_below": 18.28,
+      "intrinsic_value": 26.06,
+      "buy_below": 18.24,
       "week52_high": 120.7824,
       "valuation_note": null,
       "latest_report": {
@@ -4036,7 +4038,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 49760000,
+      "shares_outstanding": 49860000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4115,8 +4117,8 @@
       "name": "Pathward Financial Inc",
       "industry": "Banking",
       "cik": 907471,
-      "intrinsic_value": 115.98,
-      "buy_below": 81.19,
+      "intrinsic_value": 116.26,
+      "buy_below": 81.38,
       "week52_high": 101.26,
       "valuation_note": null,
       "latest_report": {
@@ -4149,7 +4151,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 20750000,
+      "shares_outstanding": 20700000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4214,11 +4216,11 @@
     },
     {
       "ticker": "CASY",
-      "name": "Caseys General Stores Inc",
+      "name": "Casey's General Stores, Inc.",
       "industry": "Retail",
       "cik": 726958,
-      "intrinsic_value": 322.19,
-      "buy_below": 225.53,
+      "intrinsic_value": 322.8,
+      "buy_below": 225.96,
       "week52_high": 927.85,
       "valuation_note": null,
       "latest_report": {
@@ -4254,7 +4256,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 36960000,
+      "shares_outstanding": 36890000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4333,8 +4335,8 @@
       "name": "Caterpillar Inc",
       "industry": "Machinery",
       "cik": 18230,
-      "intrinsic_value": 467.29,
-      "buy_below": 327.1,
+      "intrinsic_value": 469.41,
+      "buy_below": 328.59,
       "week52_high": 1073.46,
       "valuation_note": null,
       "latest_report": {
@@ -4369,7 +4371,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 459670000,
+      "shares_outstanding": 457590000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4448,8 +4450,8 @@
       "name": "Commerce Bancshares, Inc.",
       "industry": "Banking",
       "cik": 22356,
-      "intrinsic_value": 48.67,
-      "buy_below": 34.07,
+      "intrinsic_value": 46.51,
+      "buy_below": 32.56,
       "week52_high": 60.92,
       "valuation_note": null,
       "latest_report": {
@@ -4482,7 +4484,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 142040000,
+      "shares_outstanding": 148630000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4663,11 +4665,11 @@
     },
     {
       "ticker": "CF",
-      "name": "CF Industries Holdings Inc",
+      "name": "Cf Industries Holdings, Inc",
       "industry": "Chemicals",
       "cik": 1324404,
-      "intrinsic_value": 151.3,
-      "buy_below": 105.91,
+      "intrinsic_value": 156.54,
+      "buy_below": 109.58,
       "week52_high": 141.96,
       "valuation_note": null,
       "latest_report": {
@@ -4702,7 +4704,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 151340000,
+      "shares_outstanding": 146280000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -4880,7 +4882,7 @@
     },
     {
       "ticker": "CHD",
-      "name": "Church & Dwight Co Inc",
+      "name": "Church & Dwight Co., Inc.",
       "industry": "Consumer products",
       "cik": 313927,
       "intrinsic_value": 73.21,
@@ -5104,8 +5106,8 @@
       "name": "The Cigna Group",
       "industry": "Health Care",
       "cik": 1739940,
-      "intrinsic_value": 256.7,
-      "buy_below": 179.69,
+      "intrinsic_value": 257.42,
+      "buy_below": 180.19,
       "week52_high": 318.05,
       "valuation_note": null,
       "latest_report": {
@@ -5137,7 +5139,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 264240000,
+      "shares_outstanding": 263500000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -5419,7 +5421,7 @@
     },
     {
       "ticker": "CLMB",
-      "name": "Climb Global Solutions Inc",
+      "name": "Climb Global Solutions, Inc.",
       "industry": "Electrical Equipment",
       "cik": 945983,
       "intrinsic_value": 35.18,
@@ -5650,11 +5652,11 @@
     },
     {
       "ticker": "CMI",
-      "name": "Cummins Inc",
+      "name": "Cummins Inc.",
       "industry": "Machinery",
       "cik": 26172,
-      "intrinsic_value": 174.22,
-      "buy_below": 121.95,
+      "intrinsic_value": 174.95,
+      "buy_below": 122.47,
       "week52_high": 737.76,
       "valuation_note": null,
       "latest_report": {
@@ -5689,7 +5691,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 137660000,
+      "shares_outstanding": 137080000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -5768,8 +5770,8 @@
       "name": "Community Bancorp.",
       "industry": "Banking",
       "cik": 718413,
-      "intrinsic_value": 31.51,
-      "buy_below": 22.05,
+      "intrinsic_value": 31.45,
+      "buy_below": 22.01,
       "week52_high": 52.5,
       "valuation_note": null,
       "latest_report": {
@@ -5802,7 +5804,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 5600000,
+      "shares_outstanding": 5610000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -5972,8 +5974,8 @@
       "name": "Corcept Therapeutics Incorporated",
       "industry": "Pharmaceuticals",
       "cik": 1088856,
-      "intrinsic_value": 30.51,
-      "buy_below": 21.35,
+      "intrinsic_value": 30.13,
+      "buy_below": 21.09,
       "week52_high": 126.3833,
       "valuation_note": null,
       "latest_report": {
@@ -6008,7 +6010,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 108100000,
+      "shares_outstanding": 109440000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -6087,8 +6089,8 @@
       "name": "Costco Wholesale Corp",
       "industry": "Retail",
       "cik": 909832,
-      "intrinsic_value": 339.85,
-      "buy_below": 237.9,
+      "intrinsic_value": 339.36,
+      "buy_below": 237.55,
       "week52_high": 1123.6699,
       "valuation_note": null,
       "latest_report": {
@@ -6123,7 +6125,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 443130000,
+      "shares_outstanding": 443770000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -6199,11 +6201,11 @@
     },
     {
       "ticker": "CPRT",
-      "name": "Copart Inc",
+      "name": "Copart, Inc.",
       "industry": "Commercial Services & Supplies",
       "cik": 900075,
-      "intrinsic_value": 23.3,
-      "buy_below": 16.31,
+      "intrinsic_value": 24.74,
+      "buy_below": 17.32,
       "week52_high": 41.79,
       "valuation_note": null,
       "latest_report": {
@@ -6239,7 +6241,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 926380000,
+      "shares_outstanding": 872260000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -6431,11 +6433,11 @@
     },
     {
       "ticker": "CRUS",
-      "name": "Cirrus Logic, Inc.",
+      "name": "Cirrus Logic, Inc",
       "industry": "Semiconductors",
       "cik": 772406,
-      "intrinsic_value": 204.31,
-      "buy_below": 143.02,
+      "intrinsic_value": 205.37,
+      "buy_below": 143.76,
       "week52_high": 180.42,
       "valuation_note": null,
       "latest_report": {
@@ -6470,7 +6472,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 50120000,
+      "shares_outstanding": 49860000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -6549,8 +6551,8 @@
       "name": "CorVel Corporation",
       "industry": "Health Care",
       "cik": 874866,
-      "intrinsic_value": 24.74,
-      "buy_below": 17.32,
+      "intrinsic_value": 24.83,
+      "buy_below": 17.38,
       "week52_high": 95.045,
       "valuation_note": null,
       "latest_report": {
@@ -6582,7 +6584,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 50520000,
+      "shares_outstanding": 50350000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -6650,8 +6652,8 @@
       "name": "Cisco Systems Inc",
       "industry": "Communications",
       "cik": 858877,
-      "intrinsic_value": 47.68,
-      "buy_below": 33.38,
+      "intrinsic_value": 47.61,
+      "buy_below": 33.33,
       "week52_high": 132.32,
       "valuation_note": null,
       "latest_report": {
@@ -6686,7 +6688,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 3936980000,
+      "shares_outstanding": 3942450000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -6880,8 +6882,8 @@
       "name": "Cintas Corporation",
       "industry": "Commercial Services & Supplies",
       "cik": 723254,
-      "intrinsic_value": 94.72,
-      "buy_below": 66.3,
+      "intrinsic_value": 94.69,
+      "buy_below": 66.28,
       "week52_high": 233.46,
       "valuation_note": null,
       "latest_report": {
@@ -6916,7 +6918,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 397080000,
+      "shares_outstanding": 397210000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -7226,8 +7228,8 @@
       "name": "Curtiss-Wright Corporation",
       "industry": "Aerospace & Defense",
       "cik": 26324,
-      "intrinsic_value": 228.75,
-      "buy_below": 160.13,
+      "intrinsic_value": 232.92,
+      "buy_below": 163.04,
       "week52_high": 808.16,
       "valuation_note": null,
       "latest_report": {
@@ -7262,7 +7264,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 36930000,
+      "shares_outstanding": 36270000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -7338,11 +7340,11 @@
     },
     {
       "ticker": "DCI",
-      "name": "Donaldson Company, Inc.",
+      "name": "Donaldson Co Inc",
       "industry": "Machinery",
       "cik": 29644,
-      "intrinsic_value": 71.9,
-      "buy_below": 50.33,
+      "intrinsic_value": 71.93,
+      "buy_below": 50.35,
       "week52_high": 112.84,
       "valuation_note": null,
       "latest_report": {
@@ -7377,7 +7379,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 115820000,
+      "shares_outstanding": 115760000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -7571,8 +7573,8 @@
       "name": "Deere & Co",
       "industry": "Machinery",
       "cik": 315189,
-      "intrinsic_value": 547.22,
-      "buy_below": 383.05,
+      "intrinsic_value": 547.24,
+      "buy_below": 383.07,
       "week52_high": 721.22,
       "valuation_note": null,
       "latest_report": {
@@ -7608,7 +7610,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 269630000,
+      "shares_outstanding": 269620000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -7802,8 +7804,8 @@
       "name": "DICK'S Sporting Goods, Inc.",
       "industry": "Retail",
       "cik": 1089063,
-      "intrinsic_value": 139.57,
-      "buy_below": 97.7,
+      "intrinsic_value": 149.06,
+      "buy_below": 104.34,
       "week52_high": 244.38,
       "valuation_note": null,
       "latest_report": {
@@ -7838,7 +7840,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 88930000,
+      "shares_outstanding": 83270000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -8029,7 +8031,7 @@
     },
     {
       "ticker": "DRI",
-      "name": "Darden Restaurants Inc",
+      "name": "Darden Restaurants, Inc.",
       "industry": "Hotels, Restaurants & Leisure",
       "cik": 940944,
       "intrinsic_value": 179.55,
@@ -8259,7 +8261,7 @@
     },
     {
       "ticker": "ELV",
-      "name": "Elevance Health Inc",
+      "name": "Elevance Health, Inc.",
       "industry": "Health Care",
       "cik": 1156039,
       "intrinsic_value": 363.55,
@@ -8475,11 +8477,11 @@
     },
     {
       "ticker": "EMR",
-      "name": "Emerson Electric Co",
+      "name": "Emerson Electric Co.",
       "industry": "Electrical Equipment",
       "cik": 32604,
-      "intrinsic_value": 41.34,
-      "buy_below": 28.94,
+      "intrinsic_value": 42.03,
+      "buy_below": 29.42,
       "week52_high": 172.29,
       "valuation_note": null,
       "latest_report": {
@@ -8514,7 +8516,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 557800000,
+      "shares_outstanding": 548600000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -8911,8 +8913,8 @@
       "name": "Essent Group Ltd.",
       "industry": "Financial Services",
       "cik": 1448893,
-      "intrinsic_value": 101.77,
-      "buy_below": 71.24,
+      "intrinsic_value": 103.98,
+      "buy_below": 72.79,
       "week52_high": 71.84,
       "valuation_note": null,
       "latest_report": {
@@ -8945,7 +8947,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 89880000,
+      "shares_outstanding": 87970000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -9131,8 +9133,8 @@
       "name": "Eaton Corporation PLC",
       "industry": "Electrical Equipment",
       "cik": 1551182,
-      "intrinsic_value": 164.98,
-      "buy_below": 115.49,
+      "intrinsic_value": 164.94,
+      "buy_below": 115.46,
       "week52_high": 478.0,
       "valuation_note": null,
       "latest_report": {
@@ -9167,7 +9169,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 388400000,
+      "shares_outstanding": 388500000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -9246,8 +9248,8 @@
       "name": "Evercore Inc.",
       "industry": "Financial Services",
       "cik": 1360901,
-      "intrinsic_value": 120.98,
-      "buy_below": 84.69,
+      "intrinsic_value": 122.38,
+      "buy_below": 85.67,
       "week52_high": 388.71,
       "valuation_note": null,
       "latest_report": {
@@ -9280,7 +9282,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 41040000,
+      "shares_outstanding": 40570000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -9345,11 +9347,11 @@
     },
     {
       "ticker": "EW",
-      "name": "Edwards Lifesciences Corporation",
+      "name": "Edwards Lifesciences Corp",
       "industry": "Health Care",
       "cik": 1099800,
-      "intrinsic_value": 17.24,
-      "buy_below": 12.07,
+      "intrinsic_value": 17.28,
+      "buy_below": 12.1,
       "week52_high": 108.94,
       "valuation_note": null,
       "latest_report": {
@@ -9384,7 +9386,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 576400000,
+      "shares_outstanding": 575000000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -9460,7 +9462,7 @@
     },
     {
       "ticker": "EXEL",
-      "name": "Exelixis Inc",
+      "name": "Exelixis, Inc.",
       "industry": "Biotechnology",
       "cik": 939767,
       "intrinsic_value": 53.55,
@@ -9690,11 +9692,11 @@
     },
     {
       "ticker": "EXPD",
-      "name": "Expeditors International of Washington Inc",
+      "name": "Expeditors International of Washington, Inc.",
       "industry": "Logistics & Transportation",
       "cik": 746515,
-      "intrinsic_value": 144.75,
-      "buy_below": 101.33,
+      "intrinsic_value": 145.74,
+      "buy_below": 102.02,
       "week52_high": 209.38,
       "valuation_note": null,
       "latest_report": {
@@ -9730,7 +9732,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 129990000,
+      "shares_outstanding": 129110000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -10037,7 +10039,7 @@
     },
     {
       "ticker": "FBIZ",
-      "name": "First Business Financial Services Inc",
+      "name": "First Business Financial Services, Inc",
       "industry": "Banking",
       "cik": 1521951,
       "intrinsic_value": 69.77,
@@ -10142,8 +10144,8 @@
       "name": "First Citizens BancShares, Inc.",
       "industry": "Banking",
       "cik": 798941,
-      "intrinsic_value": 3009.62,
-      "buy_below": 2106.73,
+      "intrinsic_value": 3298.06,
+      "buy_below": 2308.65,
       "week52_high": 2429.96,
       "valuation_note": null,
       "latest_report": {
@@ -10176,7 +10178,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 12120000,
+      "shares_outstanding": 11060000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -10474,8 +10476,8 @@
       "name": "First Financial Bankshares Inc",
       "industry": "Banking",
       "cik": 36029,
-      "intrinsic_value": 20.47,
-      "buy_below": 14.33,
+      "intrinsic_value": 20.51,
+      "buy_below": 14.36,
       "week52_high": 36.52,
       "valuation_note": null,
       "latest_report": {
@@ -10508,7 +10510,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 143400000,
+      "shares_outstanding": 143160000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -10576,8 +10578,8 @@
       "name": "F5, Inc.",
       "industry": "Technology",
       "cik": 1048695,
-      "intrinsic_value": 174.12,
-      "buy_below": 121.89,
+      "intrinsic_value": 173.73,
+      "buy_below": 121.61,
       "week52_high": 483.3,
       "valuation_note": null,
       "latest_report": {
@@ -10612,7 +10614,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 56810000,
+      "shares_outstanding": 56940000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -10882,11 +10884,11 @@
     },
     {
       "ticker": "FIVE",
-      "name": "Five Below, Inc.",
+      "name": "Five Below, Inc",
       "industry": "Retail",
       "cik": 1177609,
-      "intrinsic_value": 88.08,
-      "buy_below": 61.65,
+      "intrinsic_value": 90.87,
+      "buy_below": 63.61,
       "week52_high": 263.875,
       "valuation_note": null,
       "latest_report": {
@@ -10921,7 +10923,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 55050000,
+      "shares_outstanding": 53360000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -11230,8 +11232,8 @@
       "name": "Farmers & Merchants Bancorp",
       "industry": "Banking",
       "cik": 1085913,
-      "intrinsic_value": 1683.92,
-      "buy_below": 1178.74,
+      "intrinsic_value": 1659.86,
+      "buy_below": 1161.9,
       "week52_high": 1540.0,
       "valuation_note": null,
       "latest_report": {
@@ -11264,7 +11266,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 690000,
+      "shares_outstanding": 700000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -11332,8 +11334,8 @@
       "name": "Fabrinet",
       "industry": "Electrical Equipment",
       "cik": 1408710,
-      "intrinsic_value": 114.36,
-      "buy_below": 80.05,
+      "intrinsic_value": 114.72,
+      "buy_below": 80.3,
       "week52_high": 748.89,
       "valuation_note": null,
       "latest_report": {
@@ -11368,7 +11370,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 35830000,
+      "shares_outstanding": 35720000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 8,
@@ -11542,7 +11544,7 @@
     },
     {
       "ticker": "FSS",
-      "name": "Federal Signal Corp",
+      "name": "Federal Signal Corporation",
       "industry": "Machinery",
       "cik": 277509,
       "intrinsic_value": 67.71,
@@ -11772,7 +11774,7 @@
     },
     {
       "ticker": "GD",
-      "name": "General Dynamics Corp",
+      "name": "General Dynamics Corporation",
       "industry": "Aerospace & Defense",
       "cik": 40533,
       "intrinsic_value": 234.33,
@@ -11888,11 +11890,11 @@
     },
     {
       "ticker": "GEF",
-      "name": "Greif Inc",
+      "name": "Greif, Inc.",
       "industry": "Packaging",
       "cik": 43920,
-      "intrinsic_value": 163.64,
-      "buy_below": 114.55,
+      "intrinsic_value": 168.15,
+      "buy_below": 117.71,
       "week52_high": 90.565,
       "valuation_note": null,
       "latest_report": {
@@ -11927,7 +11929,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 46170000,
+      "shares_outstanding": 44930000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -12121,8 +12123,8 @@
       "name": "Globe Life Inc.",
       "industry": "Insurance",
       "cik": 320335,
-      "intrinsic_value": 153.44,
-      "buy_below": 107.41,
+      "intrinsic_value": 156.31,
+      "buy_below": 109.42,
       "week52_high": 191.55,
       "valuation_note": null,
       "latest_report": {
@@ -12154,7 +12156,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 76850000,
+      "shares_outstanding": 75440000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -12222,8 +12224,8 @@
       "name": "Gentex Corporation",
       "industry": "Auto Components",
       "cik": 355811,
-      "intrinsic_value": 21.79,
-      "buy_below": 15.25,
+      "intrinsic_value": 22.35,
+      "buy_below": 15.65,
       "week52_high": 26.477545,
       "valuation_note": null,
       "latest_report": {
@@ -12258,7 +12260,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 210680000,
+      "shares_outstanding": 205330000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -12567,8 +12569,8 @@
       "name": "The Goldman Sachs Group, Inc.",
       "industry": "Financial Services",
       "cik": 886982,
-      "intrinsic_value": 644.02,
-      "buy_below": 450.81,
+      "intrinsic_value": 650.14,
+      "buy_below": 455.1,
       "week52_high": 1153.99,
       "valuation_note": null,
       "latest_report": {
@@ -12601,7 +12603,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 291170000,
+      "shares_outstanding": 288430000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -12669,8 +12671,8 @@
       "name": "WW Grainger Inc",
       "industry": "Trading Companies & Distributors",
       "cik": 277135,
-      "intrinsic_value": 676.39,
-      "buy_below": 473.47,
+      "intrinsic_value": 680.58,
+      "buy_below": 476.41,
       "week52_high": 1521.41,
       "valuation_note": null,
       "latest_report": {
@@ -12705,7 +12707,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 47100000,
+      "shares_outstanding": 46810000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -12784,8 +12786,8 @@
       "name": "Hanmi Financial Corp",
       "industry": "Banking",
       "cik": 1109242,
-      "intrinsic_value": 31.03,
-      "buy_below": 21.72,
+      "intrinsic_value": 31.04,
+      "buy_below": 21.73,
       "week52_high": 34.46,
       "valuation_note": null,
       "latest_report": {
@@ -12818,7 +12820,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 29500000,
+      "shares_outstanding": 29490000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -12987,8 +12989,8 @@
       "name": "Hamilton Lane Incorporated",
       "industry": "Financial Services",
       "cik": 1433642,
-      "intrinsic_value": 51.82,
-      "buy_below": 36.27,
+      "intrinsic_value": 51.22,
+      "buy_below": 35.85,
       "week52_high": 155.66,
       "valuation_note": null,
       "latest_report": {
@@ -13021,7 +13023,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 55110000,
+      "shares_outstanding": 55760000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -13086,7 +13088,7 @@
     },
     {
       "ticker": "HUBB",
-      "name": "Hubbell Inc",
+      "name": "Hubbell Incorporated",
       "industry": "Electrical Equipment",
       "cik": 48898,
       "intrinsic_value": 322.57,
@@ -13434,8 +13436,8 @@
       "name": "International Bancshares Corp",
       "industry": "Banking",
       "cik": 315709,
-      "intrinsic_value": 86.97,
-      "buy_below": 60.88,
+      "intrinsic_value": 87.03,
+      "buy_below": 60.92,
       "week52_high": 78.46,
       "valuation_note": null,
       "latest_report": {
@@ -13468,7 +13470,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 62190000,
+      "shares_outstanding": 62150000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -13536,8 +13538,8 @@
       "name": "Installed Building Products, Inc.",
       "industry": "Consumer products",
       "cik": 1580905,
-      "intrinsic_value": 221.92,
-      "buy_below": 155.35,
+      "intrinsic_value": 210.52,
+      "buy_below": 147.36,
       "week52_high": 349.0,
       "valuation_note": null,
       "latest_report": {
@@ -13572,7 +13574,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 26580000,
+      "shares_outstanding": 28020000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -13884,8 +13886,8 @@
       "name": "IDEXX Laboratories, Inc.",
       "industry": "Health Care",
       "cik": 874716,
-      "intrinsic_value": 237.76,
-      "buy_below": 166.43,
+      "intrinsic_value": 237.73,
+      "buy_below": 166.41,
       "week52_high": 734.1299,
       "valuation_note": null,
       "latest_report": {
@@ -13920,7 +13922,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 78780000,
+      "shares_outstanding": 78790000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -13996,11 +13998,11 @@
     },
     {
       "ticker": "IESC",
-      "name": "IES Holdings Inc",
+      "name": "IES Holdings, Inc.",
       "industry": "Construction",
       "cik": 1048268,
-      "intrinsic_value": 95.95,
-      "buy_below": 67.16,
+      "intrinsic_value": 96.84,
+      "buy_below": 67.79,
       "week52_high": 408.25,
       "valuation_note": null,
       "latest_report": {
@@ -14035,7 +14037,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 40280000,
+      "shares_outstanding": 39910000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -14333,8 +14335,8 @@
       "name": "Intuit Inc.",
       "industry": "Technology",
       "cik": 896878,
-      "intrinsic_value": 415.84,
-      "buy_below": 291.09,
+      "intrinsic_value": 421.79,
+      "buy_below": 295.26,
       "week52_high": 679.26,
       "valuation_note": null,
       "latest_report": {
@@ -14370,7 +14372,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 267240000,
+      "shares_outstanding": 263470000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -14693,7 +14695,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 19840000,
+      "shares_outstanding": 19810000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -14772,8 +14774,8 @@
       "name": "ITT Inc",
       "industry": "Machinery",
       "cik": 216228,
-      "intrinsic_value": 112.5,
-      "buy_below": 78.75,
+      "intrinsic_value": 112.76,
+      "buy_below": 78.93,
       "week52_high": 233.705,
       "valuation_note": null,
       "latest_report": {
@@ -14808,7 +14810,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 89400000,
+      "shares_outstanding": 89200000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -15114,11 +15116,11 @@
     },
     {
       "ticker": "JKHY",
-      "name": "Jack Henry & Associates Inc",
+      "name": "Jack Henry and Associates Inc",
       "industry": "Financial Services",
       "cik": 779152,
-      "intrinsic_value": 120.2,
-      "buy_below": 84.14,
+      "intrinsic_value": 121.05,
+      "buy_below": 84.73,
       "week52_high": 193.39,
       "valuation_note": null,
       "latest_report": {
@@ -15153,7 +15155,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 70110000,
+      "shares_outstanding": 69620000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -15349,8 +15351,8 @@
       "name": "JPMorgan Chase & Co.",
       "industry": "Banking",
       "cik": 19617,
-      "intrinsic_value": 281.66,
-      "buy_below": 197.16,
+      "intrinsic_value": 281.93,
+      "buy_below": 197.35,
       "week52_high": 366.5,
       "valuation_note": null,
       "latest_report": {
@@ -15383,7 +15385,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 2658190000,
+      "shares_outstanding": 2655610000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -15570,8 +15572,8 @@
       "name": "Keysight Technologies, Inc.",
       "industry": "Electrical Equipment",
       "cik": 1601046,
-      "intrinsic_value": 141.72,
-      "buy_below": 99.2,
+      "intrinsic_value": 141.62,
+      "buy_below": 99.13,
       "week52_high": 389.93,
       "valuation_note": null,
       "latest_report": {
@@ -15606,7 +15608,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 170240000,
+      "shares_outstanding": 170360000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -15915,8 +15917,8 @@
       "name": "Kimberly-Clark Corporation",
       "industry": "Consumer products",
       "cik": 55785,
-      "intrinsic_value": 84.99,
-      "buy_below": 59.49,
+      "intrinsic_value": 46.06,
+      "buy_below": 32.24,
       "week52_high": 116.82,
       "valuation_note": null,
       "latest_report": {
@@ -15951,7 +15953,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 332580000,
+      "shares_outstanding": 613640000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -16129,7 +16131,7 @@
     },
     {
       "ticker": "KO",
-      "name": "Coca-Cola Co",
+      "name": "The Coca-Cola Company",
       "industry": "Beverages",
       "cik": 21344,
       "intrinsic_value": 20.12,
@@ -16247,8 +16249,8 @@
       "name": "Leidos Holdings, Inc.",
       "industry": "Professional Services",
       "cik": 1336920,
-      "intrinsic_value": 220.15,
-      "buy_below": 154.1,
+      "intrinsic_value": 226.46,
+      "buy_below": 158.52,
       "week52_high": 205.0,
       "valuation_note": null,
       "latest_report": {
@@ -16283,7 +16285,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 125490000,
+      "shares_outstanding": 121990000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -16592,7 +16594,7 @@
     },
     {
       "ticker": "LEVI",
-      "name": "Levi Strauss & Co",
+      "name": "Levi Strauss & Co.",
       "industry": "Textiles, Apparel & Luxury Goods",
       "cik": 94845,
       "intrinsic_value": 14.49,
@@ -16710,8 +16712,8 @@
       "name": "LifeVantage Corp",
       "industry": "Consumer products",
       "cik": 849146,
-      "intrinsic_value": 9.47,
-      "buy_below": 6.63,
+      "intrinsic_value": 9.4,
+      "buy_below": 6.58,
       "week52_high": 11.71,
       "valuation_note": null,
       "latest_report": {
@@ -16749,7 +16751,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 12590000,
+      "shares_outstanding": 12680000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -17057,7 +17059,7 @@
     },
     {
       "ticker": "LOGI",
-      "name": "Logitech international SA",
+      "name": "Logitech international S.A.",
       "industry": "Technology",
       "cik": 1032975,
       "intrinsic_value": 129.65,
@@ -17502,8 +17504,8 @@
       "name": "lululemon athletica inc.",
       "industry": "Textiles, Apparel & Luxury Goods",
       "cik": 1397187,
-      "intrinsic_value": 266.11,
-      "buy_below": 186.28,
+      "intrinsic_value": 260.65,
+      "buy_below": 182.46,
       "week52_high": 225.98,
       "valuation_note": null,
       "latest_report": {
@@ -17540,7 +17542,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 110710000,
+      "shares_outstanding": 113030000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -17850,8 +17852,8 @@
       "name": "Matson Inc",
       "industry": "Marine",
       "cik": 3453,
-      "intrinsic_value": 207.42,
-      "buy_below": 145.2,
+      "intrinsic_value": 209.24,
+      "buy_below": 146.47,
       "week52_high": 240.87,
       "valuation_note": null,
       "latest_report": {
@@ -17887,7 +17889,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 29900000,
+      "shares_outstanding": 29640000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -18169,8 +18171,8 @@
       "name": "Mastercraft Boat Holdings Inc",
       "industry": "Leisure Products",
       "cik": 1638290,
-      "intrinsic_value": 34.31,
-      "buy_below": 24.02,
+      "intrinsic_value": 34.38,
+      "buy_below": 24.07,
       "week52_high": 28.44,
       "valuation_note": null,
       "latest_report": {
@@ -18205,7 +18207,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 24220000,
+      "shares_outstanding": 24170000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -18844,7 +18846,7 @@
     },
     {
       "ticker": "MLI",
-      "name": "Mueller Industries Inc",
+      "name": "Mueller Industries, Inc.",
       "industry": "Machinery",
       "cik": 89439,
       "intrinsic_value": 60.95,
@@ -18962,8 +18964,8 @@
       "name": "Monster Beverage Corporation",
       "industry": "Beverages",
       "cik": 865752,
-      "intrinsic_value": 18.61,
-      "buy_below": 13.03,
+      "intrinsic_value": 18.59,
+      "buy_below": 13.02,
       "week52_high": 50.17,
       "valuation_note": null,
       "latest_report": {
@@ -18998,7 +19000,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 1956020000,
+      "shares_outstanding": 1957510000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -19074,7 +19076,7 @@
     },
     {
       "ticker": "MOH",
-      "name": "Molina Healthcare Inc",
+      "name": "Molina Healthcare, Inc.",
       "industry": "Health Care",
       "cik": 1179929,
       "intrinsic_value": 195.11,
@@ -19278,11 +19280,11 @@
     },
     {
       "ticker": "MPWR",
-      "name": "Monolithic Power Systems Inc",
+      "name": "Monolithic Power Systems, Inc.",
       "industry": "Semiconductors",
       "cik": 1280452,
-      "intrinsic_value": 274.91,
-      "buy_below": 192.44,
+      "intrinsic_value": 275.02,
+      "buy_below": 192.52,
       "week52_high": 1714.0898,
       "valuation_note": null,
       "latest_report": {
@@ -19317,7 +19319,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 48790000,
+      "shares_outstanding": 48770000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -19393,11 +19395,11 @@
     },
     {
       "ticker": "MRK",
-      "name": "Merck & Co Inc",
+      "name": "Merck & Co., Inc.",
       "industry": "Pharmaceuticals",
       "cik": 310158,
-      "intrinsic_value": 113.96,
-      "buy_below": 79.77,
+      "intrinsic_value": 114.05,
+      "buy_below": 79.83,
       "week52_high": 156.92,
       "valuation_note": null,
       "latest_report": {
@@ -19434,7 +19436,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 2467170000,
+      "shares_outstanding": 2465250000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -19510,7 +19512,7 @@
     },
     {
       "ticker": "MRSH",
-      "name": "Marsh & McLennan Companies, Inc.",
+      "name": "Marsh and Mclennan Companies, Inc",
       "industry": "Insurance",
       "cik": 62709,
       "intrinsic_value": 112.15,
@@ -19615,8 +19617,8 @@
       "name": "Morgan Stanley",
       "industry": "Financial Services",
       "cik": 895421,
-      "intrinsic_value": 112.38,
-      "buy_below": 78.67,
+      "intrinsic_value": 112.52,
+      "buy_below": 78.77,
       "week52_high": 232.25,
       "valuation_note": null,
       "latest_report": {
@@ -19649,7 +19651,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 1565000000,
+      "shares_outstanding": 1563040000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -19832,8 +19834,8 @@
       "name": "MSC Industrial Direct Co., Inc.",
       "industry": "Trading Companies & Distributors",
       "cik": 1003078,
-      "intrinsic_value": 120.5,
-      "buy_below": 84.35,
+      "intrinsic_value": 120.57,
+      "buy_below": 84.4,
       "week52_high": 133.95,
       "valuation_note": null,
       "latest_report": {
@@ -19868,7 +19870,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 55860000,
+      "shares_outstanding": 55830000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -19947,8 +19949,8 @@
       "name": "MGIC Investment Corporation",
       "industry": "Financial Services",
       "cik": 876437,
-      "intrinsic_value": 47.28,
-      "buy_below": 33.1,
+      "intrinsic_value": 48.75,
+      "buy_below": 34.12,
       "week52_high": 31.89,
       "valuation_note": null,
       "latest_report": {
@@ -19981,7 +19983,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 205120000,
+      "shares_outstanding": 198950000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -20262,11 +20264,11 @@
     },
     {
       "ticker": "NGVC",
-      "name": "Natural Grocers by Vitamin Cottage Inc",
+      "name": "Natural Grocers by Vitamin Cottage, Inc.",
       "industry": "Retail",
       "cik": 1547459,
-      "intrinsic_value": 27.22,
-      "buy_below": 19.05,
+      "intrinsic_value": 27.15,
+      "buy_below": 19.0,
       "week52_high": 34.59,
       "valuation_note": null,
       "latest_report": {
@@ -20301,7 +20303,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 23050000,
+      "shares_outstanding": 23110000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -20377,7 +20379,7 @@
     },
     {
       "ticker": "NKE",
-      "name": "NIKE, Inc.",
+      "name": "Nike, Inc",
       "industry": "Textiles, Apparel & Luxury Goods",
       "cik": 320187,
       "intrinsic_value": 33.81,
@@ -20726,8 +20728,8 @@
       "name": "NetApp Inc",
       "industry": "Technology",
       "cik": 1002047,
-      "intrinsic_value": 139.59,
-      "buy_below": 97.71,
+      "intrinsic_value": 140.28,
+      "buy_below": 98.2,
       "week52_high": 240.87,
       "valuation_note": null,
       "latest_report": {
@@ -20762,7 +20764,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 196420000,
+      "shares_outstanding": 195450000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -20961,7 +20963,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 3201520000,
+      "shares_outstanding": 3200800000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -21040,8 +21042,8 @@
       "name": "Nucor Corporation",
       "industry": "Metals & Mining",
       "cik": 73309,
-      "intrinsic_value": 172.62,
-      "buy_below": 120.83,
+      "intrinsic_value": 174.11,
+      "buy_below": 121.88,
       "week52_high": 287.7,
       "valuation_note": null,
       "latest_report": {
@@ -21076,7 +21078,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 226880000,
+      "shares_outstanding": 224940000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -21152,11 +21154,11 @@
     },
     {
       "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
+      "name": "Nvidia Corp",
       "industry": "Semiconductors",
       "cik": 1045810,
-      "intrinsic_value": 54.37,
-      "buy_below": 38.06,
+      "intrinsic_value": 54.6,
+      "buy_below": 38.22,
       "week52_high": 243.37,
       "valuation_note": null,
       "latest_report": {
@@ -21191,7 +21193,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 24100000000,
+      "shares_outstanding": 24000000000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -21376,8 +21378,8 @@
       "name": "NVR, Inc.",
       "industry": "Consumer products",
       "cik": 906163,
-      "intrinsic_value": 10529.55,
-      "buy_below": 7370.68,
+      "intrinsic_value": 10489.81,
+      "buy_below": 7342.87,
       "week52_high": 8200.0,
       "valuation_note": null,
       "latest_report": {
@@ -21416,7 +21418,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 2640000,
+      "shares_outstanding": 2650000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -21492,11 +21494,11 @@
     },
     {
       "ticker": "ODFL",
-      "name": "Old Dominion Freight Line, Inc.",
+      "name": "Old Dominion Freight Line, Inc",
       "industry": "Road & Rail",
       "cik": 878927,
-      "intrinsic_value": 90.9,
-      "buy_below": 63.63,
+      "intrinsic_value": 91.49,
+      "buy_below": 64.04,
       "week52_high": 252.03,
       "valuation_note": null,
       "latest_report": {
@@ -21532,7 +21534,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 207360000,
+      "shares_outstanding": 206040000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -21812,7 +21814,7 @@
     },
     {
       "ticker": "PAG",
-      "name": "Penske Automotive Group Inc",
+      "name": "Penske Automotive Group, Inc.",
       "industry": "Retail",
       "cik": 1019849,
       "intrinsic_value": 244.65,
@@ -21930,8 +21932,8 @@
       "name": "Paycom Software, Inc.",
       "industry": "Professional Services",
       "cik": 1590955,
-      "intrinsic_value": 164.06,
-      "buy_below": 114.84,
+      "intrinsic_value": 164.2,
+      "buy_below": 114.94,
       "week52_high": 275.22,
       "valuation_note": null,
       "latest_report": {
@@ -21966,7 +21968,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 45070000,
+      "shares_outstanding": 45030000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -22276,8 +22278,8 @@
       "name": "Paylocity Holding Corp",
       "industry": "Professional Services",
       "cik": 1591698,
-      "intrinsic_value": 140.53,
-      "buy_below": 98.37,
+      "intrinsic_value": 141.1,
+      "buy_below": 98.77,
       "week52_high": 191.89,
       "valuation_note": null,
       "latest_report": {
@@ -22312,7 +22314,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 52170000,
+      "shares_outstanding": 51960000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -22608,8 +22610,8 @@
       "name": "The Progressive Corporation",
       "industry": "Insurance",
       "cik": 80661,
-      "intrinsic_value": 192.21,
-      "buy_below": 134.55,
+      "intrinsic_value": 192.94,
+      "buy_below": 135.06,
       "week52_high": 241.02,
       "valuation_note": null,
       "latest_report": {
@@ -22642,7 +22644,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 579500000,
+      "shares_outstanding": 577300000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -22707,11 +22709,11 @@
     },
     {
       "ticker": "PH",
-      "name": "Parker-Hannifin Corporation",
+      "name": "Parker-hannifin Corp",
       "industry": "Machinery",
       "cik": 76334,
-      "intrinsic_value": 502.43,
-      "buy_below": 351.7,
+      "intrinsic_value": 502.47,
+      "buy_below": 351.73,
       "week52_high": 1099.94,
       "valuation_note": null,
       "latest_report": {
@@ -22746,7 +22748,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 126110000,
+      "shares_outstanding": 126100000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -22940,8 +22942,8 @@
       "name": "Primeenergy Resources Corp",
       "industry": "Energy",
       "cik": 56868,
-      "intrinsic_value": 568.3,
-      "buy_below": 397.81,
+      "intrinsic_value": 571.92,
+      "buy_below": 400.34,
       "week52_high": 278.9,
       "valuation_note": null,
       "latest_report": {
@@ -22976,7 +22978,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 1580000,
+      "shares_outstanding": 1570000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -23287,8 +23289,8 @@
       "name": "Primerica, Inc.",
       "industry": "Insurance",
       "cik": 1475922,
-      "intrinsic_value": 246.06,
-      "buy_below": 172.24,
+      "intrinsic_value": 249.55,
+      "buy_below": 174.68,
       "week52_high": 327.28,
       "valuation_note": null,
       "latest_report": {
@@ -23321,7 +23323,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 30780000,
+      "shares_outstanding": 30350000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -23389,8 +23391,8 @@
       "name": "Park National Corp",
       "industry": "Banking",
       "cik": 805676,
-      "intrinsic_value": 110.13,
-      "buy_below": 77.09,
+      "intrinsic_value": 110.07,
+      "buy_below": 77.05,
       "week52_high": 215.0,
       "valuation_note": null,
       "latest_report": {
@@ -23423,7 +23425,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 18060000,
+      "shares_outstanding": 18070000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -23607,8 +23609,8 @@
       "name": "QUALCOMM Incorporated",
       "industry": "Semiconductors",
       "cik": 804328,
-      "intrinsic_value": 228.76,
-      "buy_below": 160.13,
+      "intrinsic_value": 224.48,
+      "buy_below": 157.14,
       "week52_high": 259.92,
       "valuation_note": null,
       "latest_report": {
@@ -23643,7 +23645,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 1050000000,
+      "shares_outstanding": 1070000000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -23812,8 +23814,8 @@
       "name": "Qualys, Inc.",
       "industry": "Technology",
       "cik": 1107843,
-      "intrinsic_value": 158.42,
-      "buy_below": 110.89,
+      "intrinsic_value": 157.01,
+      "buy_below": 109.91,
       "week52_high": 255.98,
       "valuation_note": null,
       "latest_report": {
@@ -23848,7 +23850,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 34600000,
+      "shares_outstanding": 34910000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -23927,8 +23929,8 @@
       "name": "Radian Group Inc.",
       "industry": "Financial Services",
       "cik": 890926,
-      "intrinsic_value": 59.88,
-      "buy_below": 41.92,
+      "intrinsic_value": 62.66,
+      "buy_below": 43.86,
       "week52_high": 41.05,
       "valuation_note": null,
       "latest_report": {
@@ -23960,7 +23962,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 132300000,
+      "shares_outstanding": 126440000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -24025,7 +24027,7 @@
     },
     {
       "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
+      "name": "Regeneron Pharmaceuticals, Inc",
       "industry": "Biotechnology",
       "cik": 872589,
       "intrinsic_value": 797.55,
@@ -24144,8 +24146,8 @@
       "name": "Raymond James Financial, Inc.",
       "industry": "Financial Services",
       "cik": 720005,
-      "intrinsic_value": 141.48,
-      "buy_below": 99.03,
+      "intrinsic_value": 142.12,
+      "buy_below": 99.49,
       "week52_high": 182.73,
       "valuation_note": null,
       "latest_report": {
@@ -24178,7 +24180,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 192000000,
+      "shares_outstanding": 191130000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -24562,11 +24564,11 @@
     },
     {
       "ticker": "ROK",
-      "name": "Rockwell Automation Inc",
+      "name": "Rockwell Automation, Inc.",
       "industry": "Electrical Equipment",
       "cik": 1024478,
-      "intrinsic_value": 126.83,
-      "buy_below": 88.78,
+      "intrinsic_value": 128.32,
+      "buy_below": 89.82,
       "week52_high": 497.36,
       "valuation_note": null,
       "latest_report": {
@@ -24601,7 +24603,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 111050000,
+      "shares_outstanding": 109760000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -24792,11 +24794,11 @@
     },
     {
       "ticker": "ROST",
-      "name": "Ross Stores Inc",
+      "name": "Ross Stores, Inc.",
       "industry": "Retail",
       "cik": 745732,
-      "intrinsic_value": 93.18,
-      "buy_below": 65.23,
+      "intrinsic_value": 93.6,
+      "buy_below": 65.52,
       "week52_high": 257.0,
       "valuation_note": null,
       "latest_report": {
@@ -24831,7 +24833,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 319450000,
+      "shares_outstanding": 318040000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -24907,7 +24909,7 @@
     },
     {
       "ticker": "RPM",
-      "name": "RPM International Inc",
+      "name": "RPM International Inc.",
       "industry": "Chemicals",
       "cik": 110621,
       "intrinsic_value": 118.13,
@@ -25177,7 +25179,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 71090000,
+      "shares_outstanding": 71100000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 9,
@@ -25254,8 +25256,8 @@
       "name": "Southern Copper Corp",
       "industry": "Metals & Mining",
       "cik": 1001838,
-      "intrinsic_value": 78.92,
-      "buy_below": 55.25,
+      "intrinsic_value": 78.1,
+      "buy_below": 54.67,
       "week52_high": 220.78,
       "valuation_note": null,
       "latest_report": {
@@ -25290,7 +25292,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 844340000,
+      "shares_outstanding": 853290000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -25687,8 +25689,8 @@
       "name": "Shoe Station Group Inc",
       "industry": "Retail",
       "cik": 895447,
-      "intrinsic_value": 30.01,
-      "buy_below": 21.01,
+      "intrinsic_value": 30.85,
+      "buy_below": 21.6,
       "week52_high": 17.74,
       "valuation_note": null,
       "latest_report": {
@@ -25725,7 +25727,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 27180000,
+      "shares_outstanding": 26440000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -25959,7 +25961,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 52480000,
+      "shares_outstanding": 52490000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -26154,8 +26156,8 @@
       "name": "StoneX Group Inc",
       "industry": "Financial Services",
       "cik": 913760,
-      "intrinsic_value": 28.4,
-      "buy_below": 19.88,
+      "intrinsic_value": 28.18,
+      "buy_below": 19.73,
       "week52_high": 94.66,
       "valuation_note": null,
       "latest_report": {
@@ -26187,7 +26189,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 120620000,
+      "shares_outstanding": 121570000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -26367,7 +26369,7 @@
     },
     {
       "ticker": "SRCE",
-      "name": "1st Source Corporation",
+      "name": "1st Source Corp",
       "industry": "Banking",
       "cik": 34782,
       "intrinsic_value": 72.34,
@@ -26472,8 +26474,8 @@
       "name": "Simpson Manufacturing Co., Inc.",
       "industry": "Building",
       "cik": 920371,
-      "intrinsic_value": 137.5,
-      "buy_below": 96.25,
+      "intrinsic_value": 138.99,
+      "buy_below": 97.29,
       "week52_high": 213.49,
       "valuation_note": null,
       "latest_report": {
@@ -26508,7 +26510,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 40980000,
+      "shares_outstanding": 40540000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -26702,8 +26704,8 @@
       "name": "TE Connectivity PLC",
       "industry": "Electrical Equipment",
       "cik": 1385157,
-      "intrinsic_value": 206.0,
-      "buy_below": 144.2,
+      "intrinsic_value": 208.02,
+      "buy_below": 145.62,
       "week52_high": 252.56,
       "valuation_note": null,
       "latest_report": {
@@ -26738,7 +26740,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 289510000,
+      "shares_outstanding": 286700000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -26814,7 +26816,7 @@
     },
     {
       "ticker": "TER",
-      "name": "Teradyne, Inc.",
+      "name": "Teradyne, Inc",
       "industry": "Semiconductors",
       "cik": 97210,
       "intrinsic_value": 36.81,
@@ -26932,8 +26934,8 @@
       "name": "Target Corp",
       "industry": "Retail",
       "cik": 27419,
-      "intrinsic_value": 99.93,
-      "buy_below": 69.95,
+      "intrinsic_value": 100.27,
+      "buy_below": 70.19,
       "week52_high": 180.86,
       "valuation_note": null,
       "latest_report": {
@@ -26968,7 +26970,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 454300000,
+      "shares_outstanding": 452740000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -27047,8 +27049,8 @@
       "name": "The TJX Companies, Inc.",
       "industry": "Retail",
       "cik": 109198,
-      "intrinsic_value": 86.82,
-      "buy_below": 60.77,
+      "intrinsic_value": 87.28,
+      "buy_below": 61.1,
       "week52_high": 170.0,
       "valuation_note": null,
       "latest_report": {
@@ -27083,7 +27085,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 1099970000,
+      "shares_outstanding": 1094140000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -27159,11 +27161,11 @@
     },
     {
       "ticker": "TOL",
-      "name": "Toll Brothers Inc",
+      "name": "Toll Brothers, Inc.",
       "industry": "Consumer products",
       "cik": 794170,
-      "intrinsic_value": 243.18,
-      "buy_below": 170.23,
+      "intrinsic_value": 247.56,
+      "buy_below": 173.29,
       "week52_high": 168.36,
       "valuation_note": null,
       "latest_report": {
@@ -27198,7 +27200,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 92150000,
+      "shares_outstanding": 90520000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -27389,8 +27391,8 @@
       "name": "Tapestry, Inc.",
       "industry": "Textiles, Apparel & Luxury Goods",
       "cik": 1116132,
-      "intrinsic_value": 132.29,
-      "buy_below": 92.6,
+      "intrinsic_value": 133.58,
+      "buy_below": 93.51,
       "week52_high": 164.8,
       "valuation_note": null,
       "latest_report": {
@@ -27425,7 +27427,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 198440000,
+      "shares_outstanding": 196520000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 9,
@@ -27502,8 +27504,8 @@
       "name": "Trex Company, Inc.",
       "industry": "Building",
       "cik": 1069878,
-      "intrinsic_value": 18.78,
-      "buy_below": 13.15,
+      "intrinsic_value": 19.14,
+      "buy_below": 13.4,
       "week52_high": 60.21,
       "valuation_note": null,
       "latest_report": {
@@ -27538,7 +27540,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 101870000,
+      "shares_outstanding": 99940000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -27821,8 +27823,8 @@
       "name": "Tractor Supply Company",
       "industry": "Retail",
       "cik": 916365,
-      "intrinsic_value": 24.7,
-      "buy_below": 17.29,
+      "intrinsic_value": 24.82,
+      "buy_below": 17.38,
       "week52_high": 56.28,
       "valuation_note": null,
       "latest_report": {
@@ -27857,7 +27859,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 521040000,
+      "shares_outstanding": 518570000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28051,8 +28053,8 @@
       "name": "The Toro Company",
       "industry": "Machinery",
       "cik": 737758,
-      "intrinsic_value": 67.26,
-      "buy_below": 47.08,
+      "intrinsic_value": 68.16,
+      "buy_below": 47.71,
       "week52_high": 110.87,
       "valuation_note": null,
       "latest_report": {
@@ -28087,7 +28089,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 94660000,
+      "shares_outstanding": 93410000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28166,8 +28168,8 @@
       "name": "Tetra Tech, Inc.",
       "industry": "Commercial Services & Supplies",
       "cik": 831641,
-      "intrinsic_value": 31.09,
-      "buy_below": 21.76,
+      "intrinsic_value": 31.43,
+      "buy_below": 22.0,
       "week52_high": 43.14,
       "valuation_note": null,
       "latest_report": {
@@ -28202,7 +28204,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 256040000,
+      "shares_outstanding": 253280000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28393,11 +28395,11 @@
     },
     {
       "ticker": "TXRH",
-      "name": "Texas Roadhouse Inc",
+      "name": "Texas Roadhouse, Inc.",
       "industry": "Hotels, Restaurants & Leisure",
       "cik": 1289460,
-      "intrinsic_value": 103.77,
-      "buy_below": 72.64,
+      "intrinsic_value": 103.78,
+      "buy_below": 72.65,
       "week52_high": 216.3,
       "valuation_note": null,
       "latest_report": {
@@ -28433,7 +28435,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 65640000,
+      "shares_outstanding": 65630000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28512,8 +28514,8 @@
       "name": "United Bancorp Inc",
       "industry": "Banking",
       "cik": 731653,
-      "intrinsic_value": 17.74,
-      "buy_below": 12.42,
+      "intrinsic_value": 17.83,
+      "buy_below": 12.48,
       "week52_high": 17.34,
       "valuation_note": null,
       "latest_report": {
@@ -28546,7 +28548,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 5740000,
+      "shares_outstanding": 5710000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28614,8 +28616,8 @@
       "name": "UFP Industries, Inc.",
       "industry": "Building",
       "cik": 912767,
-      "intrinsic_value": 188.72,
-      "buy_below": 132.1,
+      "intrinsic_value": 190.66,
+      "buy_below": 133.46,
       "week52_high": 118.0,
       "valuation_note": null,
       "latest_report": {
@@ -28650,7 +28652,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 55160000,
+      "shares_outstanding": 54600000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28729,8 +28731,8 @@
       "name": "Universal Health Services, Inc.",
       "industry": "Health Care",
       "cik": 352915,
-      "intrinsic_value": 199.01,
-      "buy_below": 139.31,
+      "intrinsic_value": 203.46,
+      "buy_below": 142.42,
       "week52_high": 243.86,
       "valuation_note": null,
       "latest_report": {
@@ -28766,7 +28768,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 58940000,
+      "shares_outstanding": 57650000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28845,8 +28847,8 @@
       "name": "Ulta Beauty Inc",
       "industry": "Retail",
       "cik": 1403568,
-      "intrinsic_value": 510.27,
-      "buy_below": 357.19,
+      "intrinsic_value": 519.63,
+      "buy_below": 363.74,
       "week52_high": 714.97,
       "valuation_note": null,
       "latest_report": {
@@ -28881,7 +28883,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 42760000,
+      "shares_outstanding": 41990000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -28960,8 +28962,8 @@
       "name": "UMB Financial Corporation",
       "industry": "Banking",
       "cik": 101382,
-      "intrinsic_value": 76.31,
-      "buy_below": 53.42,
+      "intrinsic_value": 76.3,
+      "buy_below": 53.41,
       "week52_high": 153.32,
       "valuation_note": null,
       "latest_report": {
@@ -28994,7 +28996,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 75950000,
+      "shares_outstanding": 75960000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -29062,8 +29064,8 @@
       "name": "UnitedHealth Group Incorporated",
       "industry": "Health Care",
       "cik": 731766,
-      "intrinsic_value": 210.8,
-      "buy_below": 147.56,
+      "intrinsic_value": 211.17,
+      "buy_below": 147.82,
       "week52_high": 461.62,
       "valuation_note": null,
       "latest_report": {
@@ -29095,7 +29097,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 897590000,
+      "shares_outstanding": 896020000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -29377,11 +29379,11 @@
     },
     {
       "ticker": "UTHR",
-      "name": "United Therapeutics Corporation",
+      "name": "United Therapeutics Corp",
       "industry": "Biotechnology",
       "cik": 1082554,
-      "intrinsic_value": 474.92,
-      "buy_below": 332.44,
+      "intrinsic_value": 478.27,
+      "buy_below": 334.79,
       "week52_high": 614.23,
       "valuation_note": null,
       "latest_report": {
@@ -29416,7 +29418,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 42890000,
+      "shares_outstanding": 42590000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -29495,8 +29497,8 @@
       "name": "Visa Inc.",
       "industry": "Financial Services",
       "cik": 1403161,
-      "intrinsic_value": 229.06,
-      "buy_below": 160.35,
+      "intrinsic_value": 229.78,
+      "buy_below": 160.85,
       "week52_high": 442.2254,
       "valuation_note": null,
       "latest_report": {
@@ -29532,7 +29534,7 @@
         ],
         "financial_rules": false
       },
-      "shares_outstanding": 1858700000,
+      "shares_outstanding": 1852890000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -29638,7 +29640,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 96050000,
+      "shares_outstanding": 92800000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -29947,8 +29949,8 @@
       "name": "Vontier Corporation",
       "industry": "Electrical Equipment",
       "cik": 1786842,
-      "intrinsic_value": 34.4,
-      "buy_below": 24.08,
+      "intrinsic_value": 35.03,
+      "buy_below": 24.52,
       "week52_high": 48.2,
       "valuation_note": null,
       "latest_report": {
@@ -29983,7 +29985,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 135200000,
+      "shares_outstanding": 132800000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 8,
@@ -30058,8 +30060,8 @@
       "name": "Virtus Investment Partners, Inc.",
       "industry": "Financial Services",
       "cik": 883237,
-      "intrinsic_value": 280.76,
-      "buy_below": 196.53,
+      "intrinsic_value": 283.33,
+      "buy_below": 198.33,
       "week52_high": 175.66,
       "valuation_note": null,
       "latest_report": {
@@ -30094,7 +30096,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 6620000,
+      "shares_outstanding": 6560000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -30162,8 +30164,8 @@
       "name": "Westamerica Bancorp",
       "industry": "Banking",
       "cik": 311094,
-      "intrinsic_value": 78.9,
-      "buy_below": 55.23,
+      "intrinsic_value": 78.83,
+      "buy_below": 55.18,
       "week52_high": 63.61,
       "valuation_note": null,
       "latest_report": {
@@ -30196,7 +30198,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 23080000,
+      "shares_outstanding": 23100000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -30264,8 +30266,8 @@
       "name": "Waters Corp",
       "industry": "Life Sciences Tools & Services",
       "cik": 1000697,
-      "intrinsic_value": 64.21,
-      "buy_below": 44.95,
+      "intrinsic_value": 64.19,
+      "buy_below": 44.93,
       "week52_high": 492.17,
       "valuation_note": null,
       "latest_report": {
@@ -30302,7 +30304,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 98250000,
+      "shares_outstanding": 98290000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -30714,8 +30716,8 @@
       "name": "Walmart Inc.",
       "industry": "Retail",
       "cik": 104169,
-      "intrinsic_value": 21.2,
-      "buy_below": 14.84,
+      "intrinsic_value": 21.24,
+      "buy_below": 14.87,
       "week52_high": 135.16,
       "valuation_note": null,
       "latest_report": {
@@ -30750,7 +30752,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 7933750000,
+      "shares_outstanding": 7918470000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -30829,8 +30831,8 @@
       "name": "W. R. Berkley Corporation",
       "industry": "Insurance",
       "cik": 11544,
-      "intrinsic_value": 62.1,
-      "buy_below": 43.47,
+      "intrinsic_value": 62.08,
+      "buy_below": 43.46,
       "week52_high": 79.78,
       "valuation_note": null,
       "latest_report": {
@@ -30863,7 +30865,7 @@
         ],
         "financial_rules": true
       },
-      "shares_outstanding": 371450000,
+      "shares_outstanding": 371520000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -30928,11 +30930,11 @@
     },
     {
       "ticker": "WSM",
-      "name": "Williams-Sonoma Inc",
+      "name": "Williams-Sonoma, Inc.",
       "industry": "Retail",
       "cik": 719955,
-      "intrinsic_value": 222.2,
-      "buy_below": 155.54,
+      "intrinsic_value": 223.54,
+      "buy_below": 156.48,
       "week52_high": 274.445,
       "valuation_note": null,
       "latest_report": {
@@ -30967,7 +30969,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 117780000,
+      "shares_outstanding": 117070000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -31046,8 +31048,8 @@
       "name": "Watsco, Inc.",
       "industry": "Trading Companies & Distributors",
       "cik": 105016,
-      "intrinsic_value": 307.7,
-      "buy_below": 215.39,
+      "intrinsic_value": 309.85,
+      "buy_below": 216.9,
       "week52_high": 459.0,
       "valuation_note": null,
       "latest_report": {
@@ -31082,7 +31084,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 41640000,
+      "shares_outstanding": 41350000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -31158,7 +31160,7 @@
     },
     {
       "ticker": "WST",
-      "name": "West Pharmaceutical Services, Inc.",
+      "name": "West Pharmaceutical Services Inc",
       "industry": "Life Sciences Tools & Services",
       "cik": 105770,
       "intrinsic_value": 118.21,
@@ -31391,8 +31393,8 @@
       "name": "XPEL, Inc.",
       "industry": "Auto Components",
       "cik": 1767258,
-      "intrinsic_value": 34.78,
-      "buy_below": 24.35,
+      "intrinsic_value": 34.85,
+      "buy_below": 24.39,
       "week52_high": 55.91,
       "valuation_note": null,
       "latest_report": {
@@ -31427,7 +31429,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 27570000,
+      "shares_outstanding": 27520000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 8,
@@ -31526,7 +31528,7 @@
         "missing": [],
         "financial_rules": true
       },
-      "shares_outstanding": 234520000,
+      "shares_outstanding": 217920000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 8,
@@ -31592,8 +31594,8 @@
       "name": "YETI Holdings, Inc.",
       "industry": "Leisure Products",
       "cik": 1670592,
-      "intrinsic_value": 64.87,
-      "buy_below": 45.41,
+      "intrinsic_value": 65.1,
+      "buy_below": 45.57,
       "week52_high": 53.99,
       "valuation_note": null,
       "latest_report": {
@@ -31628,7 +31630,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 72990000,
+      "shares_outstanding": 72730000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
@@ -31797,11 +31799,11 @@
     },
     {
       "ticker": "ZTS",
-      "name": "Zoetis Inc",
+      "name": "Zoetis Inc.",
       "industry": "Pharmaceuticals",
       "cik": 1555280,
-      "intrinsic_value": 106.56,
-      "buy_below": 74.6,
+      "intrinsic_value": 108.37,
+      "buy_below": 75.86,
       "week52_high": 132.49,
       "valuation_note": null,
       "latest_report": {
@@ -31836,7 +31838,7 @@
         "missing": [],
         "financial_rules": false
       },
-      "shares_outstanding": 413220000,
+      "shares_outstanding": 406320000,
       "shares_source": "Finnhub profile2",
       "metrics": {
         "years_of_data": 10,
