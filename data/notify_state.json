@@ -4425,7 +4425,7 @@
       "tier": "watch",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "emailed": null,
+      "emailed": "2026-12-22 16:38 EST",
       "flag": {
         "ticker": "PAYX",
         "name": "Paychex, Inc.",
@@ -4477,7 +4477,7 @@
       "tier": "watch",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "emailed": null,
+      "emailed": "2026-12-22 16:38 EST",
       "flag": {
         "ticker": "AFL",
         "name": "Aflac Inc",
@@ -4500,7 +4500,7 @@
       "tier": "watch",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "emailed": null,
+      "emailed": "2026-12-22 16:38 EST",
       "flag": {
         "ticker": "KBH",
         "name": "KB Home",
@@ -4520,11 +4520,7 @@
       }
     }
   },
-  "watch_queue": [
-    "PAYX|new_report|0000723531-26-000013",
-    "AFL|new_report|0001628280-26-080871",
-    "KBH|new_report|0000795266-26-000085"
-  ],
+  "watch_queue": [],
   "last_watch_email": "2026-12-22",
-  "last_watch_slot": "2026-12-22 12:00"
+  "last_watch_slot": "2026-12-22 16:30"
 }
