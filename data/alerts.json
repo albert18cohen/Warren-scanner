@@ -2926,13 +2926,13 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-22 07:27 EST",
+  "updated_at": "2026-12-22 08:37 EST",
   "quality_list": {
     "generated_at": "2026-12-21 22:56 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-22 07:27 EST",
+    "run_at": "2026-12-22 08:37 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
@@ -2980,6 +2980,23 @@
             }
           }
         },
+        "tier": "watch"
+      },
+      {
+        "ticker": "PAYX",
+        "name": "Paychex, Inc.",
+        "cik": 723531,
+        "price": null,
+        "intrinsic_value": 115.03,
+        "buy_below": 80.52,
+        "vs_buy_below": null,
+        "timestamp": "2026-12-22 08:37 EST",
+        "source": "filings",
+        "key_suffix": "0000723531-26-000011",
+        "filing_link": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
+        "valuation_note": null,
+        "reason": "new_report",
+        "detail": "earnings press release (8-K) filed 2026-12-22 08:35; full numbers come with the 10-Q/10-K",
         "tier": "watch"
       }
     ],
