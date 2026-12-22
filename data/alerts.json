@@ -2926,141 +2926,16 @@
     ],
     "problems": []
   },
-  "updated_at": "2026-12-21 21:53 EST",
+  "updated_at": "2026-12-22 07:27 EST",
   "quality_list": {
-    "generated_at": "2026-12-20 22:59 EST",
+    "generated_at": "2026-12-21 22:56 EST",
     "count": 286
   },
   "filings": {
-    "run_at": "2026-12-21 21:53 EST",
+    "run_at": "2026-12-22 07:27 EST",
     "price_date": null,
     "checked": 286,
     "flags": [
-      {
-        "ticker": "DRI",
-        "name": "Darden Restaurants Inc",
-        "cik": 940944,
-        "price": null,
-        "intrinsic_value": 179.55,
-        "buy_below": 125.69,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-18 07:13 EST",
-        "source": "filings",
-        "key_suffix": "0000940944-26-000079",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      },
-      {
-        "ticker": "TOL",
-        "name": "Toll Brothers Inc",
-        "cik": 794170,
-        "price": null,
-        "intrinsic_value": 243.18,
-        "buy_below": 170.23,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-18 16:39 EST",
-        "source": "filings",
-        "key_suffix": "0000794170-26-000130",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/0000794170-26-000130-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier",
-        "quarterly": {
-          "form": "10-K",
-          "fiscal_year": 2026,
-          "fiscal_period": "FY",
-          "period_end": "2026-10-31",
-          "filed": "2026-12-18",
-          "accession": "0000794170-26-000130",
-          "ytd_days": 364,
-          "metrics": {
-            "net_income": {
-              "ytd": 1133044000,
-              "ytd_prior": 1346486000,
-              "change": -0.1585,
-              "ttm": 1133044000
-            },
-            "revenue": {
-              "ytd": 10969500000,
-              "ytd_prior": 10966723000,
-              "change": 0.0003,
-              "ttm": 10969500000
-            },
-            "operating_cash_flow": {
-              "ytd": 1241809000,
-              "ytd_prior": 1112411000,
-              "change": 0.1163,
-              "ttm": 1241809000
-            }
-          }
-        },
-        "tier": "watch"
-      },
-      {
-        "ticker": "IESC",
-        "name": "IES Holdings Inc",
-        "cik": 1048268,
-        "price": 183.33,
-        "intrinsic_value": 95.95,
-        "buy_below": 67.16,
-        "vs_buy_below": 1.7297,
-        "discount_to_value": -0.9107,
-        "valuation_note": null,
-        "latest_report": "10-K for the period ending 2026-09-30 (filed 2026-11-20): full year revenue +33%, net income +75% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 1,
-          "avg_roe_5y": 0.231,
-          "negative_fcf_years": 1,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 66,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.426,
-              "roe_consistency": 0.5,
-              "margin_stability": 0.762,
-              "profit_steadiness": 0.667,
-              "fcf_steadiness": 0.9,
-              "op_margin_stability": 0.774,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.1639,
-            "gross_margin_spread": 0.0314,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "timestamp": "2026-12-18 17:29 EST",
-        "source": "filings",
-        "reason": "insider_buy_after_drop",
-        "detail": "Fouts John Louis (director) bought 2,500 shares on the open market at about $177.98, $444,950 in all, on 2026-12-16; the stock is 55% below its 52-week high of $408.25",
-        "key_suffix": "0002039454-26-000009",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm",
-        "insider": {
-          "shares": 2500.0,
-          "value": 444950.0,
-          "avg_price": 177.98,
-          "first_date": "2026-12-16",
-          "last_date": "2026-12-16",
-          "owners": [
-            "Fouts John Louis"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      },
       {
         "ticker": "A",
         "name": "Agilent Technologies Inc",

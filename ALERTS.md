@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-21 21:53 EST
+Last updated: 2026-12-22 07:27 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -123,9 +123,6 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | ANF | Abercrombie & Fitch Co. | Runs Abercrombie & Fitch and Hollister clothing stores and websites. | $179.52 | $164.16 | $234.52 | +23.4% | Within reach of buy-below price | trading at $179.52, 9.4% above buy-below $164.16 | Daily watch email | intraday | 2026-12-21 16:18 EST |
 | ZTS | Zoetis Inc | Makes medicines and vaccines for pets and farm animals. | $81.68 | $74.60 | $106.56 | +23.4% | Within reach of buy-below price | closed at $81.68, 9.5% above buy-below $74.60 | Daily watch email | nightly | 2026-12-21 20:23 EST |
 | ZTS | Zoetis Inc | Makes medicines and vaccines for pets and farm animals. | $81.68 | $74.60 | $106.56 | +23.4% | Within reach of buy-below price | trading at $81.68, 9.5% above buy-below $74.60 | Daily watch email | intraday | 2026-12-21 16:18 EST |
-| IESC | IES Holdings Inc | Installs electrical and communications systems in homes, data centers and businesses. | $183.33 | $67.16 | $95.95 | -91.1% | Insider bought shares after a drop | Fouts John Louis (director) bought 2,500 shares on the open market at about $177.98, $444,950 in all, on 2026-12-16; the stock is 55% below its 52-week high of $408.25 | Daily watch email | filings | 2026-12-18 17:29 EST |
-| DRI | Darden Restaurants Inc | Runs Olive Garden, LongHorn Steakhouse and other restaurant chains. | n/a | $125.69 | $179.55 | n/a | New report filed | earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-18 07:13 EST |
-| TOL | Toll Brothers Inc | Builds luxury homes. | n/a | $170.23 | $243.18 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier | Daily watch email | filings | 2026-12-18 16:39 EST |
 | A | Agilent Technologies Inc | Makes lab instruments, tests and supplies that scientists use to analyze drugs, food, chemicals and DNA. | n/a | $70.50 | $100.71 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier | Daily watch email | filings | 2026-12-21 06:33 EST |
 
 ## Berkshire Hathaway's latest 13F
@@ -146,6 +143,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-21 20:23 EST, prices from 2026-12-21, 282 stocks checked, 57 flagged
 - Market-hours check (Finnhub quotes): 2026-12-21 16:18 EST, 285 stocks checked, 55 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-21 21:53 EST, 286 stocks checked, 4 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-22 07:27 EST, 286 stocks checked, 1 flagged
 
-Quality list: 286 companies, graded 2026-12-20 22:59 EST.
+Quality list: 286 companies, graded 2026-12-21 22:56 EST.
