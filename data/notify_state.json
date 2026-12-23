@@ -9,11 +9,11 @@
       "flag": {
         "ticker": "ACGL",
         "name": "Arch Capital Group Ltd.",
-        "price": 102.17,
+        "price": 102.15,
         "intrinsic_value": 177.5,
         "buy_below": 124.25,
-        "discount_to_value": 0.4244,
-        "vs_buy_below": -0.1777,
+        "discount_to_value": 0.4245,
+        "vs_buy_below": -0.1779,
         "cik": 947484,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-04): year to date revenue -8%, net income -1% vs a year earlier",
@@ -45,10 +45,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0017,
+        "change_1d": 0.0015,
         "reason": "below_buy",
-        "detail": "trading at $102.17, at or below buy-below $124.25",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $102.15, at or below buy-below $124.25",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -61,11 +61,11 @@
       "flag": {
         "ticker": "ADBE",
         "name": "Adobe Inc",
-        "price": 204.84,
+        "price": 204.6,
         "intrinsic_value": 449.99,
         "buy_below": 314.99,
-        "discount_to_value": 0.5448,
-        "vs_buy_below": -0.3497,
+        "discount_to_value": 0.5453,
+        "vs_buy_below": -0.3505,
         "cik": 796343,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-08-28 (filed 2026-09-22): year to date revenue +13%, net income +3% vs a year earlier",
@@ -99,10 +99,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0051,
+        "change_1d": -0.0063,
         "reason": "below_buy",
-        "detail": "trading at $204.84, at or below buy-below $314.99",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $204.60, at or below buy-below $314.99",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -115,11 +115,11 @@
       "flag": {
         "ticker": "AGCO",
         "name": "AGCO Corporation",
-        "price": 98.74,
+        "price": 98.69,
         "intrinsic_value": 167.0,
         "buy_below": 116.9,
-        "discount_to_value": 0.4087,
-        "vs_buy_below": -0.1553,
+        "discount_to_value": 0.409,
+        "vs_buy_below": -0.1558,
         "cik": 880266,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +1%, net income -71% vs a year earlier",
@@ -155,10 +155,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0153,
+        "change_1d": 0.0148,
         "reason": "below_buy",
-        "detail": "trading at $98.74, at or below buy-below $116.90",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $98.69, at or below buy-below $116.90",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -171,11 +171,11 @@
       "flag": {
         "ticker": "BCC",
         "name": "Boise Cascade Co",
-        "price": 55.16,
+        "price": 55.32,
         "intrinsic_value": 141.49,
         "buy_below": 99.04,
-        "discount_to_value": 0.6101,
-        "vs_buy_below": -0.4431,
+        "discount_to_value": 0.609,
+        "vs_buy_below": -0.4414,
         "cik": 1328581,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-02): year to date revenue +4%, net income -10% vs a year earlier",
@@ -210,10 +210,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0082,
+        "change_1d": 0.0111,
         "reason": "below_buy",
-        "detail": "trading at $55.16, at or below buy-below $99.04",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $55.32, at or below buy-below $99.04",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -226,11 +226,11 @@
       "flag": {
         "ticker": "BKE",
         "name": "The Buckle, Inc.",
-        "price": 39.04,
+        "price": 39.14,
         "intrinsic_value": 85.86,
         "buy_below": 60.1,
-        "discount_to_value": 0.5453,
-        "vs_buy_below": -0.3504,
+        "discount_to_value": 0.5441,
+        "vs_buy_below": -0.3488,
         "cik": 885245,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-10): year to date revenue +4%, net income +8% vs a year earlier",
@@ -264,10 +264,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0111,
+        "change_1d": 0.0137,
         "reason": "below_buy",
-        "detail": "trading at $39.04, at or below buy-below $60.10",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $39.14, at or below buy-below $60.10",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -280,11 +280,11 @@
       "flag": {
         "ticker": "BYD",
         "name": "Boyd Gaming Corporation",
-        "price": 76.23,
+        "price": 76.63,
         "intrinsic_value": 149.27,
         "buy_below": 104.49,
-        "discount_to_value": 0.4893,
-        "vs_buy_below": -0.2705,
+        "discount_to_value": 0.4866,
+        "vs_buy_below": -0.2666,
         "cik": 906553,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue -0%, net income -79% vs a year earlier",
@@ -323,10 +323,10 @@
             "operating margin swung by 7.9% (points) from year to year"
           ]
         },
-        "change_1d": 0.0033,
+        "change_1d": 0.0086,
         "reason": "below_buy",
-        "detail": "trading at $76.23, at or below buy-below $104.49",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $76.63, at or below buy-below $104.49",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -339,11 +339,11 @@
       "flag": {
         "ticker": "CASH",
         "name": "Pathward Financial Inc",
-        "price": 63.51,
+        "price": 63.56,
         "intrinsic_value": 116.26,
         "buy_below": 81.38,
-        "discount_to_value": 0.4537,
-        "vs_buy_below": -0.2196,
+        "discount_to_value": 0.4533,
+        "vs_buy_below": -0.219,
         "cik": 907471,
         "valuation_note": null,
         "latest_report": "10-K for the period ending 2026-09-30 (filed 2026-11-27): full year revenue -2%, net income -5% vs a year earlier",
@@ -375,10 +375,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0055,
+        "change_1d": -0.0047,
         "reason": "below_buy",
-        "detail": "trading at $63.51, at or below buy-below $81.38",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $63.56, at or below buy-below $81.38",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -391,11 +391,11 @@
       "flag": {
         "ticker": "CRUS",
         "name": "Cirrus Logic, Inc",
-        "price": 108.48,
+        "price": 108.36,
         "intrinsic_value": 205.37,
         "buy_below": 143.76,
-        "discount_to_value": 0.4718,
-        "vs_buy_below": -0.2454,
+        "discount_to_value": 0.4724,
+        "vs_buy_below": -0.2462,
         "cik": 772406,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-26 (filed 2026-11-04): year to date revenue +5%, net income -0% vs a year earlier",
@@ -429,10 +429,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0017,
+        "change_1d": -0.0028,
         "reason": "below_buy",
-        "detail": "trading at $108.48, at or below buy-below $143.76",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $108.36, at or below buy-below $143.76",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -445,11 +445,11 @@
       "flag": {
         "ticker": "DDS",
         "name": "Dillard's, Inc.",
-        "price": 450.17,
+        "price": 451.93,
         "intrinsic_value": 901.76,
         "buy_below": 631.23,
-        "discount_to_value": 0.5008,
-        "vs_buy_below": -0.2868,
+        "discount_to_value": 0.4988,
+        "vs_buy_below": -0.284,
         "cik": 28917,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-04): year to date revenue +1%, net income +31% vs a year earlier",
@@ -483,10 +483,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.001,
+        "change_1d": 0.003,
         "reason": "below_buy",
-        "detail": "trading at $450.17, at or below buy-below $631.23",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $451.93, at or below buy-below $631.23",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -499,11 +499,11 @@
       "flag": {
         "ticker": "DECK",
         "name": "Deckers Outdoor Corporation",
-        "price": 75.32,
+        "price": 75.16,
         "intrinsic_value": 159.55,
         "buy_below": 111.68,
-        "discount_to_value": 0.5279,
-        "vs_buy_below": -0.3256,
+        "discount_to_value": 0.5289,
+        "vs_buy_below": -0.327,
         "cik": 910521,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +4%, net income +9% vs a year earlier",
@@ -539,10 +539,10 @@
             "operating margin swung by 6.6% (points) from year to year"
           ]
         },
-        "change_1d": 0.0011,
+        "change_1d": -0.0011,
         "reason": "below_buy",
-        "detail": "trading at $75.32, at or below buy-below $111.68",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $75.16, at or below buy-below $111.68",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -555,11 +555,11 @@
       "flag": {
         "ticker": "ETD",
         "name": "Ethan Allen Interiors Inc.",
-        "price": 13.47,
+        "price": 13.52,
         "intrinsic_value": 55.91,
         "buy_below": 39.14,
-        "discount_to_value": 0.7591,
-        "vs_buy_below": -0.6559,
+        "discount_to_value": 0.7582,
+        "vs_buy_below": -0.6546,
         "cik": 896156,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -12%, net income -84% vs a year earlier",
@@ -598,10 +598,10 @@
             "each $1 retained in 2021-2025 added $0.51 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.006,
+        "change_1d": 0.0097,
         "reason": "below_buy",
-        "detail": "trading at $13.47, at or below buy-below $39.14",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $13.52, at or below buy-below $39.14",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -614,11 +614,11 @@
       "flag": {
         "ticker": "G",
         "name": "Genpact Limited",
-        "price": 43.27,
+        "price": 43.28,
         "intrinsic_value": 72.29,
         "buy_below": 50.6,
-        "discount_to_value": 0.4014,
-        "vs_buy_below": -0.1449,
+        "discount_to_value": 0.4013,
+        "vs_buy_below": -0.1447,
         "cik": 1398659,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +7%, net income +9% vs a year earlier",
@@ -654,10 +654,10 @@
             "each $1 retained in 2021-2025 added $0.74 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0046,
+        "change_1d": 0.0049,
         "reason": "below_buy",
-        "detail": "trading at $43.27, at or below buy-below $50.60",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $43.28, at or below buy-below $50.60",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -670,11 +670,11 @@
       "flag": {
         "ticker": "GEF",
         "name": "Greif, Inc.",
-        "price": 59.32,
+        "price": 59.44,
         "intrinsic_value": 168.15,
         "buy_below": 117.71,
-        "discount_to_value": 0.6472,
-        "vs_buy_below": -0.496,
+        "discount_to_value": 0.6465,
+        "vs_buy_below": -0.495,
         "cik": 43920,
         "valuation_note": null,
         "latest_report": "10-K for the period ending 2026-09-30 (filed 2026-11-18)",
@@ -708,10 +708,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0019,
+        "change_1d": 0.0039,
         "reason": "below_buy",
-        "detail": "trading at $59.32, at or below buy-below $117.71",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $59.44, at or below buy-below $117.71",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -724,11 +724,11 @@
       "flag": {
         "ticker": "INTU",
         "name": "Intuit Inc.",
-        "price": 278.0,
+        "price": 277.73,
         "intrinsic_value": 421.79,
         "buy_below": 295.26,
-        "discount_to_value": 0.3409,
-        "vs_buy_below": -0.0585,
+        "discount_to_value": 0.3415,
+        "vs_buy_below": -0.0594,
         "cik": 896878,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-11-19): year to date revenue +12%, net income +56% vs a year earlier",
@@ -763,10 +763,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0001,
+        "change_1d": -0.001,
         "reason": "below_buy",
-        "detail": "trading at $278.00, at or below buy-below $295.26",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $277.73, at or below buy-below $295.26",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -779,11 +779,11 @@
       "flag": {
         "ticker": "KBH",
         "name": "KB Home",
-        "price": 39.35,
+        "price": 39.26,
         "intrinsic_value": 193.74,
         "buy_below": 135.61,
-        "discount_to_value": 0.7969,
-        "vs_buy_below": -0.7098,
+        "discount_to_value": 0.7974,
+        "vs_buy_below": -0.7105,
         "cik": 795266,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-08-31 (filed 2026-10-08): year to date revenue -23%, net income -61% vs a year earlier",
@@ -823,10 +823,10 @@
             "each $1 retained in 2021-2025 added $0.25 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0168,
+        "change_1d": 0.0145,
         "reason": "below_buy",
-        "detail": "trading at $39.35, at or below buy-below $135.61",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $39.26, at or below buy-below $135.61",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -839,11 +839,11 @@
       "flag": {
         "ticker": "LDOS",
         "name": "Leidos Holdings, Inc.",
-        "price": 139.67,
+        "price": 139.12,
         "intrinsic_value": 226.46,
         "buy_below": 158.52,
-        "discount_to_value": 0.3832,
-        "vs_buy_below": -0.1189,
+        "discount_to_value": 0.3857,
+        "vs_buy_below": -0.1224,
         "cik": 1336920,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-02 (filed 2026-11-03): year to date revenue +5%, net income -3% vs a year earlier",
@@ -877,10 +877,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0001,
+        "change_1d": -0.0039,
         "reason": "below_buy",
-        "detail": "trading at $139.67, at or below buy-below $158.52",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $139.12, at or below buy-below $158.52",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -893,11 +893,11 @@
       "flag": {
         "ticker": "LEN",
         "name": "Lennar Corporation",
-        "price": 63.08,
+        "price": 63.05,
         "intrinsic_value": 219.06,
         "buy_below": 153.34,
-        "discount_to_value": 0.712,
-        "vs_buy_below": -0.5886,
+        "discount_to_value": 0.7122,
+        "vs_buy_below": -0.5888,
         "cik": 920760,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-08-31 (filed 2026-10-02): year to date revenue -9%, net income -48% vs a year earlier",
@@ -936,10 +936,10 @@
             "each $1 retained in 2021-2025 added $0.85 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0051,
+        "change_1d": 0.0046,
         "reason": "below_buy",
-        "detail": "trading at $63.08, at or below buy-below $153.34",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $63.05, at or below buy-below $153.34",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1059,7 +1059,7 @@
         "change_1d": 0.0625,
         "reason": "below_buy",
         "detail": "trading at $3.57, at or below buy-below $6.58",
-        "timestamp": "2026-12-23 15:16 EST",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1072,11 +1072,11 @@
       "flag": {
         "ticker": "LKQ",
         "name": "LKQ Corp",
-        "price": 18.86,
+        "price": 18.93,
         "intrinsic_value": 74.69,
         "buy_below": 52.28,
-        "discount_to_value": 0.7475,
-        "vs_buy_below": -0.6393,
+        "discount_to_value": 0.7466,
+        "vs_buy_below": -0.6379,
         "cik": 1065696,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue -1%, net income -65% vs a year earlier",
@@ -1112,10 +1112,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0048,
+        "change_1d": 0.0085,
         "reason": "below_buy",
-        "detail": "trading at $18.86, at or below buy-below $52.28",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $18.93, at or below buy-below $52.28",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1128,11 +1128,11 @@
       "flag": {
         "ticker": "LULU",
         "name": "lululemon athletica inc.",
-        "price": 94.61,
+        "price": 94.79,
         "intrinsic_value": 260.65,
         "buy_below": 182.46,
-        "discount_to_value": 0.637,
-        "vs_buy_below": -0.4815,
+        "discount_to_value": 0.6363,
+        "vs_buy_below": -0.4805,
         "cik": 1397187,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-11-01 (filed 2026-12-08): year to date revenue -3%, net income -28% vs a year earlier",
@@ -1170,10 +1170,10 @@
             "each $1 retained in 2021-2025 added $-8.77 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0316,
+        "change_1d": 0.0336,
         "reason": "below_buy",
-        "detail": "trading at $94.61, at or below buy-below $182.46",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $94.79, at or below buy-below $182.46",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1186,11 +1186,11 @@
       "flag": {
         "ticker": "MCFT",
         "name": "Mastercraft Boat Holdings Inc",
-        "price": 21.15,
+        "price": 21.26,
         "intrinsic_value": 34.38,
         "buy_below": 24.07,
-        "discount_to_value": 0.3848,
-        "vs_buy_below": -0.1213,
+        "discount_to_value": 0.3816,
+        "vs_buy_below": -0.1167,
         "cik": 1638290,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-04 (filed 2026-11-10): year to date revenue +123%, net income +233% vs a year earlier",
@@ -1227,10 +1227,10 @@
             "operating margin swung by 7.9% (points) from year to year"
           ]
         },
-        "change_1d": -0.0075,
+        "change_1d": -0.0023,
         "reason": "below_buy",
-        "detail": "trading at $21.15, at or below buy-below $24.07",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $21.26, at or below buy-below $24.07",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1243,11 +1243,11 @@
       "flag": {
         "ticker": "NEU",
         "name": "NewMarket Corporation",
-        "price": 695.29,
+        "price": 695.08,
         "intrinsic_value": 1143.83,
         "buy_below": 800.68,
-        "discount_to_value": 0.3921,
-        "vs_buy_below": -0.1316,
+        "discount_to_value": 0.3923,
+        "vs_buy_below": -0.1319,
         "cik": 1282637,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +2%, net income +11% vs a year earlier",
@@ -1281,10 +1281,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0118,
+        "change_1d": 0.0115,
         "reason": "below_buy",
-        "detail": "trading at $695.29, at or below buy-below $800.68",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $695.08, at or below buy-below $800.68",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1297,11 +1297,11 @@
       "flag": {
         "ticker": "NVR",
         "name": "NVR, Inc.",
-        "price": 4814.17,
+        "price": 4826.29,
         "intrinsic_value": 10489.81,
         "buy_below": 7342.87,
-        "discount_to_value": 0.5411,
-        "vs_buy_below": -0.3444,
+        "discount_to_value": 0.5399,
+        "vs_buy_below": -0.3427,
         "cik": 906163,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-04): year to date revenue -13%, net income -30% vs a year earlier",
@@ -1339,10 +1339,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0019,
+        "change_1d": 0.0045,
         "reason": "below_buy",
-        "detail": "trading at $4,814.17, at or below buy-below $7,342.87",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $4,826.29, at or below buy-below $7,342.87",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1355,11 +1355,11 @@
       "flag": {
         "ticker": "PNRG",
         "name": "Primeenergy Resources Corp",
-        "price": 242.98,
+        "price": 241.84,
         "intrinsic_value": 571.92,
         "buy_below": 400.34,
-        "discount_to_value": 0.5752,
-        "vs_buy_below": -0.3931,
+        "discount_to_value": 0.5771,
+        "vs_buy_below": -0.3959,
         "cik": 56868,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-16): year to date revenue -8%, net income -21% vs a year earlier",
@@ -1396,10 +1396,10 @@
             "operating margin swung by 16.2% (points) from year to year; operating margin fell from 28.1% to 14.4%"
           ]
         },
-        "change_1d": 0.0143,
+        "change_1d": 0.0095,
         "reason": "below_buy",
-        "detail": "trading at $242.98, at or below buy-below $400.34",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $241.84, at or below buy-below $400.34",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1412,11 +1412,11 @@
       "flag": {
         "ticker": "POOL",
         "name": "Pool Corporation",
-        "price": 197.92,
+        "price": 198.09,
         "intrinsic_value": 345.33,
         "buy_below": 241.73,
-        "discount_to_value": 0.4269,
-        "vs_buy_below": -0.1812,
+        "discount_to_value": 0.4264,
+        "vs_buy_below": -0.1805,
         "cik": 945841,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +4%, net income -3% vs a year earlier",
@@ -1452,10 +1452,10 @@
             "each $1 retained in 2021-2025 added $0.03 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0024,
+        "change_1d": 0.0032,
         "reason": "below_buy",
-        "detail": "trading at $197.92, at or below buy-below $241.73",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $198.09, at or below buy-below $241.73",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1468,11 +1468,11 @@
       "flag": {
         "ticker": "PPC",
         "name": "Pilgrims Pride Corp",
-        "price": 29.93,
+        "price": 29.96,
         "intrinsic_value": 82.55,
         "buy_below": 57.79,
-        "discount_to_value": 0.6374,
-        "vs_buy_below": -0.4821,
+        "discount_to_value": 0.6371,
+        "vs_buy_below": -0.4816,
         "cik": 802481,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-27 (filed 2026-10-29): year to date revenue -1%, net income -77% vs a year earlier",
@@ -1510,10 +1510,10 @@
             "each $1 retained in 2021-2025 added $0.81 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0,
+        "change_1d": 0.001,
         "reason": "below_buy",
-        "detail": "trading at $29.93, at or below buy-below $57.79",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $29.96, at or below buy-below $57.79",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1526,11 +1526,11 @@
       "flag": {
         "ticker": "PYPL",
         "name": "PayPal Holdings, Inc.",
-        "price": 56.39,
+        "price": 56.43,
         "intrinsic_value": 141.47,
         "buy_below": 99.03,
-        "discount_to_value": 0.6014,
-        "vs_buy_below": -0.4306,
+        "discount_to_value": 0.6011,
+        "vs_buy_below": -0.4302,
         "cik": 1633917,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-27): year to date revenue +5%, net income -13% vs a year earlier",
@@ -1565,10 +1565,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0139,
+        "change_1d": 0.0147,
         "reason": "below_buy",
-        "detail": "trading at $56.39, at or below buy-below $99.03",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $56.43, at or below buy-below $99.03",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1581,11 +1581,11 @@
       "flag": {
         "ticker": "SFM",
         "name": "Sprouts Farmers Market Inc",
-        "price": 48.6,
+        "price": 48.57,
         "intrinsic_value": 86.4,
         "buy_below": 60.48,
-        "discount_to_value": 0.4375,
-        "vs_buy_below": -0.1964,
+        "discount_to_value": 0.4378,
+        "vs_buy_below": -0.1969,
         "cik": 1575515,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-27 (filed 2026-10-28): year to date revenue +5%, net income -6% vs a year earlier",
@@ -1619,10 +1619,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0014,
+        "change_1d": -0.0021,
         "reason": "below_buy",
-        "detail": "trading at $48.60, at or below buy-below $60.48",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $48.57, at or below buy-below $60.48",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1635,11 +1635,11 @@
       "flag": {
         "ticker": "SHOE",
         "name": "Shoe Station Group Inc",
-        "price": 12.44,
+        "price": 12.45,
         "intrinsic_value": 30.85,
         "buy_below": 21.6,
-        "discount_to_value": 0.5968,
-        "vs_buy_below": -0.4241,
+        "discount_to_value": 0.5964,
+        "vs_buy_below": -0.4236,
         "cik": 895447,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-08): year to date revenue -5%, net income -127% vs a year earlier",
@@ -1677,10 +1677,10 @@
             "each $1 retained in 2021-2025 added $0.30 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0057,
+        "change_1d": 0.0065,
         "reason": "below_buy",
-        "detail": "trading at $12.44, at or below buy-below $21.60",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $12.45, at or below buy-below $21.60",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1693,11 +1693,11 @@
       "flag": {
         "ticker": "TOL",
         "name": "Toll Brothers, Inc.",
-        "price": 130.03,
+        "price": 130.05,
         "intrinsic_value": 247.56,
         "buy_below": 173.29,
-        "discount_to_value": 0.4748,
-        "vs_buy_below": -0.2496,
+        "discount_to_value": 0.4747,
+        "vs_buy_below": -0.2495,
         "cik": 794170,
         "valuation_note": null,
         "latest_report": "10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier",
@@ -1731,10 +1731,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.001,
+        "change_1d": -0.0008,
         "reason": "below_buy",
-        "detail": "trading at $130.03, at or below buy-below $173.29",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $130.05, at or below buy-below $173.29",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1747,11 +1747,11 @@
       "flag": {
         "ticker": "UFPI",
         "name": "UFP Industries, Inc.",
-        "price": 71.88,
+        "price": 72.07,
         "intrinsic_value": 190.66,
         "buy_below": 133.46,
-        "discount_to_value": 0.623,
-        "vs_buy_below": -0.4614,
+        "discount_to_value": 0.622,
+        "vs_buy_below": -0.46,
         "cik": 912767,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-26 (filed 2026-11-04): year to date revenue +2%, net income -25% vs a year earlier",
@@ -1785,10 +1785,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0045,
+        "change_1d": 0.0071,
         "reason": "below_buy",
-        "detail": "trading at $71.88, at or below buy-below $133.46",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $72.07, at or below buy-below $133.46",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1801,11 +1801,11 @@
       "flag": {
         "ticker": "WABC",
         "name": "Westamerica Bancorp",
-        "price": 52.42,
+        "price": 52.6,
         "intrinsic_value": 78.83,
         "buy_below": 55.18,
-        "discount_to_value": 0.335,
-        "vs_buy_below": -0.05,
+        "discount_to_value": 0.3327,
+        "vs_buy_below": -0.0468,
         "cik": 311094,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date net income -6% vs a year earlier",
@@ -1839,10 +1839,10 @@
             "each $1 retained in 2021-2025 added $-1.32 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0038,
+        "change_1d": 0.0073,
         "reason": "below_buy",
-        "detail": "trading at $52.42, at or below buy-below $55.18",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $52.60, at or below buy-below $55.18",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1855,11 +1855,11 @@
       "flag": {
         "ticker": "YETI",
         "name": "YETI Holdings, Inc.",
-        "price": 31.89,
+        "price": 31.97,
         "intrinsic_value": 65.1,
         "buy_below": 45.57,
-        "discount_to_value": 0.5101,
-        "vs_buy_below": -0.3002,
+        "discount_to_value": 0.5089,
+        "vs_buy_below": -0.2984,
         "cik": 1670592,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-03 (filed 2026-11-12): year to date revenue +7%, net income +17% vs a year earlier",
@@ -1895,10 +1895,10 @@
             "each $1 retained in 2021-2025 added $-2.01 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0022,
+        "change_1d": 0.0047,
         "reason": "below_buy",
-        "detail": "trading at $31.89, at or below buy-below $45.57",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $31.97, at or below buy-below $45.57",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -1911,11 +1911,11 @@
       "flag": {
         "ticker": "ALV",
         "name": "Autoliv, Inc.",
-        "price": 119.37,
+        "price": 119.43,
         "intrinsic_value": 160.14,
         "buy_below": 112.1,
-        "discount_to_value": 0.2546,
-        "vs_buy_below": 0.0649,
+        "discount_to_value": 0.2542,
+        "vs_buy_below": 0.0654,
         "cik": 1034670,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-23): year to date revenue +3%, net income -22% vs a year earlier",
@@ -1949,10 +1949,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.011,
+        "change_1d": 0.0115,
         "reason": "near_buy",
-        "detail": "trading at $119.37, 6.5% above buy-below $112.10",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $119.43, 6.5% above buy-below $112.10",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2021,11 +2021,11 @@
       "flag": {
         "ticker": "CSL",
         "name": "Carlisle Companies Incorporated",
-        "price": 400.87,
+        "price": 401.72,
         "intrinsic_value": 541.31,
         "buy_below": 378.92,
-        "discount_to_value": 0.2594,
-        "vs_buy_below": 0.0579,
+        "discount_to_value": 0.2579,
+        "vs_buy_below": 0.0602,
         "cik": 790051,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +5%, net income -4% vs a year earlier",
@@ -2059,10 +2059,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0147,
+        "change_1d": 0.0168,
         "reason": "near_buy",
-        "detail": "trading at $400.87, 5.8% above buy-below $378.92",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $401.72, 6.0% above buy-below $378.92",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2075,11 +2075,11 @@
       "flag": {
         "ticker": "ESNT",
         "name": "Essent Group Ltd.",
-        "price": 64.46,
+        "price": 64.58,
         "intrinsic_value": 103.98,
         "buy_below": 72.79,
-        "discount_to_value": 0.3801,
-        "vs_buy_below": -0.1144,
+        "discount_to_value": 0.3789,
+        "vs_buy_below": -0.1128,
         "cik": 1448893,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +13%, net income -2% vs a year earlier",
@@ -2113,10 +2113,10 @@
             "each $1 retained in 2021-2025 added $0.68 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": 0.0028,
+        "change_1d": 0.0047,
         "reason": "below_buy",
-        "detail": "trading at $64.46, at or below buy-below $72.79",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $64.58, at or below buy-below $72.79",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2129,7 +2129,7 @@
       "flag": {
         "ticker": "FCNCA",
         "name": "First Citizens BancShares, Inc.",
-        "price": 1966.89,
+        "price": 1967.01,
         "intrinsic_value": 3298.06,
         "buy_below": 2308.65,
         "discount_to_value": 0.4036,
@@ -2165,10 +2165,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0039,
+        "change_1d": 0.004,
         "reason": "below_buy",
-        "detail": "trading at $1,966.89, at or below buy-below $2,308.65",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $1,967.01, at or below buy-below $2,308.65",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2181,11 +2181,11 @@
       "flag": {
         "ticker": "MGRC",
         "name": "McGrath RentCorp",
-        "price": 123.11,
+        "price": 123.21,
         "intrinsic_value": 164.89,
         "buy_below": 115.42,
-        "discount_to_value": 0.2534,
-        "vs_buy_below": 0.0666,
+        "discount_to_value": 0.2528,
+        "vs_buy_below": 0.0675,
         "cik": 752714,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +1%, net income +3% vs a year earlier",
@@ -2219,10 +2219,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0141,
+        "change_1d": 0.0149,
         "reason": "near_buy",
-        "detail": "trading at $123.11, 6.7% above buy-below $115.42",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $123.21, 6.7% above buy-below $115.42",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2235,11 +2235,11 @@
       "flag": {
         "ticker": "MTG",
         "name": "MGIC Investment Corporation",
-        "price": 26.21,
+        "price": 26.24,
         "intrinsic_value": 48.75,
         "buy_below": 34.12,
-        "discount_to_value": 0.4624,
-        "vs_buy_below": -0.2318,
+        "discount_to_value": 0.4617,
+        "vs_buy_below": -0.2309,
         "cik": 876437,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-04): year to date revenue -3%, net income -8% vs a year earlier",
@@ -2271,10 +2271,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.003,
+        "change_1d": -0.0019,
         "reason": "below_buy",
-        "detail": "trading at $26.21, at or below buy-below $34.12",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $26.24, at or below buy-below $34.12",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2287,11 +2287,11 @@
       "flag": {
         "ticker": "RDN",
         "name": "Radian Group Inc.",
-        "price": 37.07,
+        "price": 37.06,
         "intrinsic_value": 62.66,
         "buy_below": 43.86,
-        "discount_to_value": 0.4084,
-        "vs_buy_below": -0.1548,
+        "discount_to_value": 0.4086,
+        "vs_buy_below": -0.155,
         "cik": 890926,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +86%, net income -6% vs a year earlier",
@@ -2322,10 +2322,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0011,
+        "change_1d": 0.0008,
         "reason": "below_buy",
-        "detail": "trading at $37.07, at or below buy-below $43.86",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $37.06, at or below buy-below $43.86",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2338,11 +2338,11 @@
       "flag": {
         "ticker": "RM",
         "name": "Regional Management Corp",
-        "price": 28.69,
+        "price": 28.82,
         "intrinsic_value": 48.75,
         "buy_below": 34.12,
-        "discount_to_value": 0.4115,
-        "vs_buy_below": -0.1591,
+        "discount_to_value": 0.4088,
+        "vs_buy_below": -0.1553,
         "cik": 1519401,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +8%, net income +10% vs a year earlier",
@@ -2376,10 +2376,10 @@
             "each $1 retained in 2021-2025 added $0.57 of market value (public float, need $1.00)"
           ]
         },
-        "change_1d": -0.0195,
+        "change_1d": -0.015,
         "reason": "below_buy",
-        "detail": "trading at $28.69, at or below buy-below $34.12",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $28.82, at or below buy-below $34.12",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2392,11 +2392,11 @@
       "flag": {
         "ticker": "SNA",
         "name": "Snap-On Inc",
-        "price": 349.05,
+        "price": 349.41,
         "intrinsic_value": 475.37,
         "buy_below": 332.76,
-        "discount_to_value": 0.2657,
-        "vs_buy_below": 0.049,
+        "discount_to_value": 0.265,
+        "vs_buy_below": 0.05,
         "cik": 91440,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-03 (filed 2026-10-22): year to date revenue +3%, net income -1% vs a year earlier",
@@ -2431,10 +2431,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0061,
+        "change_1d": 0.0071,
         "reason": "near_buy",
-        "detail": "trading at $349.05, 4.9% above buy-below $332.76",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $349.41, 5.0% above buy-below $332.76",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2447,11 +2447,11 @@
       "flag": {
         "ticker": "VRTS",
         "name": "Virtus Investment Partners, Inc.",
-        "price": 101.84,
+        "price": 101.99,
         "intrinsic_value": 283.33,
         "buy_below": 198.33,
-        "discount_to_value": 0.6406,
-        "vs_buy_below": -0.4865,
+        "discount_to_value": 0.64,
+        "vs_buy_below": -0.4858,
         "cik": 883237,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -7%, net income -31% vs a year earlier",
@@ -2485,10 +2485,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0151,
+        "change_1d": 0.0165,
         "reason": "below_buy",
-        "detail": "trading at $101.84, at or below buy-below $198.33",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $101.99, at or below buy-below $198.33",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2557,11 +2557,11 @@
       "flag": {
         "ticker": "IBOC",
         "name": "International Bancshares Corp",
-        "price": 58.74,
+        "price": 58.92,
         "intrinsic_value": 87.03,
         "buy_below": 60.92,
-        "discount_to_value": 0.3251,
-        "vs_buy_below": -0.0358,
+        "discount_to_value": 0.323,
+        "vs_buy_below": -0.0328,
         "cik": 315709,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date net income +2% vs a year earlier",
@@ -2593,10 +2593,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0063,
+        "change_1d": 0.0094,
         "reason": "below_buy",
-        "detail": "trading at $58.74, at or below buy-below $60.92",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $58.92, at or below buy-below $60.92",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2609,11 +2609,11 @@
       "flag": {
         "ticker": "AOS",
         "name": "A. O. Smith Corporation",
-        "price": 61.3,
+        "price": 61.32,
         "intrinsic_value": 83.66,
         "buy_below": 58.57,
-        "discount_to_value": 0.2673,
-        "vs_buy_below": 0.0466,
+        "discount_to_value": 0.267,
+        "vs_buy_below": 0.047,
         "cik": 91142,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue -1%, net income -12% vs a year earlier",
@@ -2647,10 +2647,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0039,
+        "change_1d": 0.0043,
         "reason": "near_buy",
-        "detail": "trading at $61.30, 4.7% above buy-below $58.57",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $61.32, 4.7% above buy-below $58.57",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2663,11 +2663,11 @@
       "flag": {
         "ticker": "LOGI",
         "name": "Logitech international S.A.",
-        "price": 98.5,
+        "price": 98.41,
         "intrinsic_value": 129.65,
         "buy_below": 90.75,
-        "discount_to_value": 0.2403,
-        "vs_buy_below": 0.0854,
+        "discount_to_value": 0.241,
+        "vs_buy_below": 0.0844,
         "cik": 1032975,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +5%, net income +31% vs a year earlier",
@@ -2701,10 +2701,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0008,
+        "change_1d": -0.0017,
         "reason": "near_buy",
-        "detail": "trading at $98.50, 8.5% above buy-below $90.75",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $98.41, 8.4% above buy-below $90.75",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2717,11 +2717,11 @@
       "flag": {
         "ticker": "ZTS",
         "name": "Zoetis Inc.",
-        "price": 82.22,
+        "price": 82.64,
         "intrinsic_value": 108.37,
         "buy_below": 75.86,
-        "discount_to_value": 0.2413,
-        "vs_buy_below": 0.0838,
+        "discount_to_value": 0.2374,
+        "vs_buy_below": 0.0894,
         "cik": 1555280,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date revenue +0%, net income -8% vs a year earlier",
@@ -2755,10 +2755,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0065,
+        "change_1d": -0.0014,
         "reason": "near_buy",
-        "detail": "trading at $82.22, 8.4% above buy-below $75.86",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $82.64, 8.9% above buy-below $75.86",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2771,11 +2771,11 @@
       "flag": {
         "ticker": "KFRC",
         "name": "Kforce Inc.",
-        "price": 48.66,
+        "price": 48.59,
         "intrinsic_value": 75.4,
         "buy_below": 52.78,
-        "discount_to_value": 0.3546,
-        "vs_buy_below": -0.0781,
+        "discount_to_value": 0.3556,
+        "vs_buy_below": -0.0794,
         "cik": 930420,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +4%, net income +20% vs a year earlier",
@@ -2809,10 +2809,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": -0.0461,
+        "change_1d": -0.0474,
         "reason": "below_buy",
-        "detail": "trading at $48.66, at or below buy-below $52.78",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $48.59, at or below buy-below $52.78",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
@@ -2825,11 +2825,11 @@
       "flag": {
         "ticker": "PCAR",
         "name": "Paccar Inc",
-        "price": 106.27,
+        "price": 106.47,
         "intrinsic_value": 139.17,
         "buy_below": 97.42,
-        "discount_to_value": 0.2364,
-        "vs_buy_below": 0.0908,
+        "discount_to_value": 0.235,
+        "vs_buy_below": 0.0929,
         "cik": 75362,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +3%, net income +21% vs a year earlier",
@@ -2864,10 +2864,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0108,
+        "change_1d": 0.0127,
         "reason": "near_buy",
-        "detail": "trading at $106.27, 9.1% above buy-below $97.42",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $106.47, 9.3% above buy-below $97.42",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2936,11 +2936,11 @@
       "flag": {
         "ticker": "OVLY",
         "name": "Oak Valley Bancorp",
-        "price": 29.81,
+        "price": 29.79,
         "intrinsic_value": 38.92,
         "buy_below": 27.24,
-        "discount_to_value": 0.2341,
-        "vs_buy_below": 0.0943,
+        "discount_to_value": 0.2346,
+        "vs_buy_below": 0.0936,
         "cik": 1431567,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-10): year to date net income -4% vs a year earlier",
@@ -2972,10 +2972,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0095,
+        "change_1d": 0.0088,
         "reason": "near_buy",
-        "detail": "trading at $29.81, 9.4% above buy-below $27.24",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $29.79, 9.4% above buy-below $27.24",
+        "timestamp": "2026-12-23 15:26 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -2988,11 +2988,11 @@
       "flag": {
         "ticker": "QCOM",
         "name": "QUALCOMM Incorporated",
-        "price": 162.89,
+        "price": 162.97,
         "intrinsic_value": 224.48,
         "buy_below": 157.14,
-        "discount_to_value": 0.2744,
-        "vs_buy_below": 0.0366,
+        "discount_to_value": 0.274,
+        "vs_buy_below": 0.0371,
         "cik": 804328,
         "valuation_note": null,
         "latest_report": "10-K for the period ending 2026-09-27 (filed 2026-11-04): full year revenue -3%, net income +146% vs a year earlier",
@@ -3028,10 +3028,10 @@
             "operating margin swung by 9.3% (points) from year to year"
           ]
         },
-        "change_1d": 0.0068,
+        "change_1d": 0.0073,
         "reason": "near_buy",
-        "detail": "trading at $162.89, 3.7% above buy-below $157.14",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $162.97, 3.7% above buy-below $157.14",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3044,11 +3044,11 @@
       "flag": {
         "ticker": "WHD",
         "name": "Cactus, Inc.",
-        "price": 57.3,
+        "price": 57.41,
         "intrinsic_value": 81.01,
         "buy_below": 56.71,
-        "discount_to_value": 0.2927,
-        "vs_buy_below": 0.0104,
+        "discount_to_value": 0.2913,
+        "vs_buy_below": 0.0123,
         "cik": 1699136,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +55%, net income +14% vs a year earlier",
@@ -3085,10 +3085,10 @@
             "operating margin swung by 6.8% (points) from year to year"
           ]
         },
-        "change_1d": 0.0065,
+        "change_1d": 0.0084,
         "reason": "near_buy",
-        "detail": "trading at $57.30, 1.0% above buy-below $56.71",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $57.41, 1.2% above buy-below $56.71",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3500,11 +3500,11 @@
       "flag": {
         "ticker": "ACN",
         "name": "Accenture PLC",
-        "price": 223.8,
+        "price": 223.99,
         "intrinsic_value": 301.29,
         "buy_below": 210.9,
-        "discount_to_value": 0.2572,
-        "vs_buy_below": 0.0612,
+        "discount_to_value": 0.2566,
+        "vs_buy_below": 0.0621,
         "cik": 1467373,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier",
@@ -3538,10 +3538,10 @@
           },
           "buffett_warnings": []
         },
-        "change_1d": 0.0002,
+        "change_1d": 0.0011,
         "reason": "near_buy",
-        "detail": "trading at $223.80, 6.1% above buy-below $210.90",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $223.99, 6.2% above buy-below $210.90",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3611,11 +3611,11 @@
       "flag": {
         "ticker": "AEO",
         "name": "American Eagle Outfitters, Inc.",
-        "price": 19.23,
+        "price": 19.24,
         "intrinsic_value": 25.01,
         "buy_below": 17.51,
-        "discount_to_value": 0.2311,
-        "vs_buy_below": 0.0982,
+        "discount_to_value": 0.2307,
+        "vs_buy_below": 0.0988,
         "cik": 919012,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-10-31 (filed 2026-12-04): year to date revenue +7%, net income +124% vs a year earlier",
@@ -3652,10 +3652,10 @@
             "operating margin fell from 8.5% to 5.4%"
           ]
         },
-        "change_1d": -0.0016,
+        "change_1d": -0.001,
         "reason": "near_buy",
-        "detail": "trading at $19.23, 9.8% above buy-below $17.51",
-        "timestamp": "2026-12-23 14:06 EST",
+        "detail": "trading at $19.24, 9.9% above buy-below $17.51",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "watch"
       }
@@ -3879,11 +3879,11 @@
       "flag": {
         "ticker": "CF",
         "name": "Cf Industries Holdings, Inc",
-        "price": 109.48,
+        "price": 109.55,
         "intrinsic_value": 156.54,
         "buy_below": 109.58,
-        "discount_to_value": 0.3006,
-        "vs_buy_below": -0.0009,
+        "discount_to_value": 0.3002,
+        "vs_buy_below": -0.0003,
         "cik": 1324404,
         "valuation_note": null,
         "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-05): year to date revenue +16%, net income +58% vs a year earlier",
@@ -3919,10 +3919,10 @@
             "operating margin swung by 12.9% (points) from year to year"
           ]
         },
-        "change_1d": -0.0072,
+        "change_1d": -0.0065,
         "reason": "below_buy",
-        "detail": "trading at $109.48, at or below buy-below $109.58",
-        "timestamp": "2026-12-23 15:16 EST",
+        "detail": "trading at $109.55, at or below buy-below $109.58",
+        "timestamp": "2026-12-23 15:36 EST",
         "source": "intraday",
         "tier": "act_now"
       }
