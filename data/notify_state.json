@@ -978,67 +978,6 @@
         "tier": "act_now"
       }
     },
-    "LFVN|down_1m": {
-      "tier": "digest",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21",
-      "emailed": "baseline",
-      "flag": {
-        "ticker": "LFVN",
-        "name": "LifeVantage Corp",
-        "price": 3.3,
-        "intrinsic_value": 9.47,
-        "buy_below": 6.63,
-        "discount_to_value": 0.6515,
-        "vs_buy_below": -0.5023,
-        "cik": 849146,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue -22%, net income -109% vs a year earlier",
-        "report_warnings": [
-          "net income turned to a loss (1 quarter(s) so far)",
-          "revenue down 22% vs a year earlier (1 quarter(s) so far)"
-        ],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.1914,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.0305,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 89,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 0.6,
-              "margin_stability": 0.935,
-              "profit_steadiness": 0.778,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 0.891,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.2647,
-            "gross_margin_spread": 0.0158,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": [
-            "operating margin fell from 4.6% to 3.2%"
-          ]
-        },
-        "change_1d": -0.0859,
-        "change_1m": -0.2048,
-        "reason": "down_1m",
-        "detail": "closed -20.5% vs $4.15 about a month earlier",
-        "price_date": "2026-12-21",
-        "timestamp": "2026-12-21 20:23 EST",
-        "source": "nightly",
-        "tier": "digest"
-      }
-    },
     "LFVN|below_buy": {
       "tier": "act_now",
       "first_seen": "2026-12-07",
@@ -2972,62 +2911,6 @@
         "tier": "watch"
       }
     },
-    "ACN|below_buy": {
-      "tier": "act_now",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
-      "emailed": "2026-12-10 13:58 EST",
-      "flag": {
-        "ticker": "ACN",
-        "name": "Accenture PLC",
-        "price": 218.71,
-        "intrinsic_value": 342.36,
-        "buy_below": 239.65,
-        "discount_to_value": 0.3612,
-        "vs_buy_below": -0.0874,
-        "cik": 1467373,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-11-30 (filed 2026-12-17): year to date revenue +4%, net income +10% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.273,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.64,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 100,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "margin_stability": 1.0,
-              "profit_steadiness": 1.0,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 1.0,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.2972,
-            "gross_margin_spread": 0.0096,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": -0.0155,
-        "change_1m": -0.0111,
-        "reason": "below_buy",
-        "detail": "closed at $218.71, at or below buy-below $239.65",
-        "price_date": "2026-12-21",
-        "timestamp": "2026-12-21 20:23 EST",
-        "source": "nightly",
-        "tier": "act_now"
-      }
-    },
     "OVLY|near_buy": {
       "tier": "watch",
       "first_seen": "2026-12-14",
@@ -3199,203 +3082,6 @@
         "tier": "watch"
       }
     },
-    "DRI|new_report|0000940944-26-000079": {
-      "tier": "watch",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "emailed": "2026-12-18 12:05 EST",
-      "flag": {
-        "ticker": "DRI",
-        "name": "Darden Restaurants Inc",
-        "cik": 940944,
-        "price": null,
-        "intrinsic_value": 179.55,
-        "buy_below": 125.69,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-18 07:13 EST",
-        "source": "filings",
-        "key_suffix": "0000940944-26-000079",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "earnings press release (8-K) filed 2026-12-18 07:04; full numbers come with the 10-Q/10-K",
-        "tier": "watch"
-      }
-    },
-    "KFRC|near_buy": {
-      "tier": "watch",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "emailed": "2026-12-18 12:05 EST",
-      "flag": {
-        "ticker": "KFRC",
-        "name": "Kforce Inc.",
-        "price": 52.81,
-        "intrinsic_value": 75.4,
-        "buy_below": 52.78,
-        "discount_to_value": 0.2996,
-        "vs_buy_below": 0.0006,
-        "cik": 930420,
-        "valuation_note": null,
-        "latest_report": "10-Q for the period ending 2026-09-30 (filed 2026-10-28): year to date revenue +4%, net income +20% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 0,
-          "avg_roe_5y": 0.3605,
-          "negative_fcf_years": 0,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.0668,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 96,
-            "label": "strong",
-            "parts": {
-              "roe_level": 1.0,
-              "roe_consistency": 1.0,
-              "margin_stability": 0.986,
-              "profit_steadiness": 0.778,
-              "fcf_steadiness": 1.0,
-              "op_margin_stability": 1.0,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.3352,
-            "gross_margin_spread": 0.0112,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "change_1d": 0.0051,
-        "reason": "near_buy",
-        "detail": "trading at $52.81, 0.1% above buy-below $52.78",
-        "timestamp": "2026-12-21 12:08 EST",
-        "source": "intraday",
-        "tier": "watch"
-      }
-    },
-    "TOL|new_report|0000794170-26-000130": {
-      "tier": "watch",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "emailed": "2026-12-18 16:42 EST",
-      "flag": {
-        "ticker": "TOL",
-        "name": "Toll Brothers Inc",
-        "cik": 794170,
-        "price": null,
-        "intrinsic_value": 243.18,
-        "buy_below": 170.23,
-        "vs_buy_below": null,
-        "timestamp": "2026-12-18 16:39 EST",
-        "source": "filings",
-        "key_suffix": "0000794170-26-000130",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/0000794170-26-000130-index.htm",
-        "valuation_note": null,
-        "reason": "new_report",
-        "detail": "10-K for the period ending 2026-10-31 (filed 2026-12-18): full year revenue +0%, net income -16% vs a year earlier",
-        "quarterly": {
-          "form": "10-K",
-          "fiscal_year": 2026,
-          "fiscal_period": "FY",
-          "period_end": "2026-10-31",
-          "filed": "2026-12-18",
-          "accession": "0000794170-26-000130",
-          "ytd_days": 364,
-          "metrics": {
-            "net_income": {
-              "ytd": 1133044000,
-              "ytd_prior": 1346486000,
-              "change": -0.1585,
-              "ttm": 1133044000
-            },
-            "revenue": {
-              "ytd": 10969500000,
-              "ytd_prior": 10966723000,
-              "change": 0.0003,
-              "ttm": 10969500000
-            },
-            "operating_cash_flow": {
-              "ytd": 1241809000,
-              "ytd_prior": 1112411000,
-              "change": 0.1163,
-              "ttm": 1241809000
-            }
-          }
-        },
-        "tier": "watch"
-      }
-    },
-    "IESC|insider_buy_after_drop|0002039454-26-000009": {
-      "tier": "watch",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "emailed": "2026-12-21 12:08 EST",
-      "flag": {
-        "ticker": "IESC",
-        "name": "IES Holdings Inc",
-        "cik": 1048268,
-        "price": 183.33,
-        "intrinsic_value": 95.95,
-        "buy_below": 67.16,
-        "vs_buy_below": 1.7297,
-        "discount_to_value": -0.9107,
-        "valuation_note": null,
-        "latest_report": "10-K for the period ending 2026-09-30 (filed 2026-11-20): full year revenue +33%, net income +75% vs a year earlier",
-        "report_warnings": [],
-        "quality": {
-          "years_of_data": 10,
-          "loss_years": 1,
-          "avg_roe_5y": 0.231,
-          "negative_fcf_years": 1,
-          "debt_to_earnings": 0.0,
-          "growth_used": 0.08,
-          "rules": "ordinary",
-          "book_value_growth": null,
-          "equity_to_assets": null,
-          "moat": {
-            "score": 66,
-            "label": "moderate",
-            "parts": {
-              "roe_level": 0.426,
-              "roe_consistency": 0.5,
-              "margin_stability": 0.762,
-              "profit_steadiness": 0.667,
-              "fcf_steadiness": 0.9,
-              "op_margin_stability": 0.774,
-              "light_capex": 1.0
-            },
-            "median_roe": 0.1639,
-            "gross_margin_spread": 0.0314,
-            "missing": [],
-            "financial_rules": false
-          },
-          "buffett_warnings": []
-        },
-        "timestamp": "2026-12-18 17:29 EST",
-        "source": "filings",
-        "reason": "insider_buy_after_drop",
-        "detail": "Fouts John Louis (director) bought 2,500 shares on the open market at about $177.98, $444,950 in all, on 2026-12-16; the stock is 55% below its 52-week high of $408.25",
-        "key_suffix": "0002039454-26-000009",
-        "filing_link": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm",
-        "insider": {
-          "shares": 2500.0,
-          "value": 444950.0,
-          "avg_price": 177.98,
-          "first_date": "2026-12-16",
-          "last_date": "2026-12-16",
-          "owners": [
-            "Fouts John Louis"
-          ],
-          "roles": [
-            "director"
-          ]
-        },
-        "tier": "watch"
-      }
-    },
     "LEN|down_1m": {
       "tier": "digest",
       "first_seen": "2026-12-18",
@@ -3460,7 +3146,7 @@
     "A|new_report|0001090872-26-000108": {
       "tier": "watch",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "emailed": "2026-12-21 12:08 EST",
       "flag": {
         "ticker": "A",
@@ -3512,7 +3198,7 @@
     "PAYX|new_report|0000723531-26-000011": {
       "tier": "watch",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "emailed": "2026-12-22 12:02 EST",
       "flag": {
         "ticker": "PAYX",
@@ -3535,7 +3221,7 @@
     "UBCP|insider_buy|0001199012-26-000017": {
       "tier": "watch",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "emailed": "2026-12-22 12:02 EST",
       "flag": {
         "ticker": "UBCP",
@@ -3771,7 +3457,7 @@
     "PAYX|new_report|0000723531-26-000013": {
       "tier": "watch",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "emailed": "2026-12-22 16:38 EST",
       "flag": {
         "ticker": "PAYX",
@@ -3823,7 +3509,7 @@
     "AFL|new_report|0001628280-26-080871": {
       "tier": "watch",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "emailed": "2026-12-22 16:38 EST",
       "flag": {
         "ticker": "AFL",
@@ -3846,7 +3532,7 @@
     "KBH|new_report|0000795266-26-000085": {
       "tier": "watch",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "emailed": "2026-12-22 16:38 EST",
       "flag": {
         "ticker": "KBH",
