@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 22:57 EST",
+  "generated_at": "2026-12-23 22:57 EST",
   "note": "Companies that failed exactly one quality test.",
   "count": 1266,
   "stocks": [
@@ -1212,6 +1212,11 @@
       "ticker": "CCL",
       "name": "Carnival Corp Ltd.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2021"
+    },
+    {
+      "ticker": "CCM",
+      "name": "Concord Medical Services Holdings Ltd",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2025"
     },
     {
       "ticker": "CD",
@@ -2507,11 +2512,6 @@
       "ticker": "GEVO",
       "name": "Gevo, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2024"
-    },
-    {
-      "ticker": "GFF",
-      "name": "GRIFFON CORP",
-      "failed": "long-term debt is 26.34x net income (max 4.0x)"
     },
     {
       "ticker": "GFMH",
@@ -4045,7 +4045,7 @@
     },
     {
       "ticker": "OLED",
-      "name": "UNIVERSAL DISPLAY CORP PA",
+      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
       "failed": "average return on equity 14.9% is not above 15%"
     },
     {
@@ -5150,7 +5150,7 @@
     },
     {
       "ticker": "SLTE",
-      "name": "Fulcrum Therapeutics, Inc.",
+      "name": "Fulcrum Slate Medicines, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023"
     },
     {
@@ -6119,7 +6119,7 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2023, 2024, 2025"
     },
     {
-      "ticker": "WTM",
+      "ticker": "WTM.BH",
       "name": "WHITE MOUNTAINS INSURANCE GROUP LTD",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016"
     },
