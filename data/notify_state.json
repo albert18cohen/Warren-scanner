@@ -3721,7 +3721,7 @@
       "tier": "watch",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "emailed": null,
+      "emailed": "2026-12-25 21:19 EST",
       "flag": {
         "ticker": "ASO",
         "name": "Academy Sports and Outdoors, Inc.",
@@ -3830,9 +3830,7 @@
       }
     }
   },
-  "watch_queue": [
-    "ASO|down_1m"
-  ],
-  "last_watch_email": "2026-12-23",
-  "last_watch_slot": "2026-12-24 16:30"
+  "watch_queue": [],
+  "last_watch_email": "2026-12-25",
+  "last_watch_slot": "2026-12-25 16:30"
 }
