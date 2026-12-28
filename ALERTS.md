@@ -1,6 +1,6 @@
 # Warren scanner alerts
 
-Last updated: 2026-12-24 21:51 EST
+Last updated: 2026-12-28 07:32 EST
 
 Research flags from a mechanical screen of the US market, not buy recommendations.
 Prices: nightly = closing price from Massive; market hours = live quote from Finnhub.
@@ -117,14 +117,8 @@ Prices: nightly = closing price from Massive; market hours = live quote from Fin
 | AEO | American Eagle Outfitters, Inc. | Runs American Eagle and Aerie clothing stores for teens and young adults. | $19.07 | $17.51 | $25.01 | +23.8% | Within reach of buy-below price | trading at $19.07, 8.9% above buy-below $17.51 | Daily watch email | intraday | 2026-12-24 13:16 EST |
 | LOGI | Logitech international S.A. | Makes computer mice, keyboards, webcams and headsets. | $99.20 | $90.75 | $129.65 | +23.5% | Within reach of buy-below price | closed at $99.20, 9.3% above buy-below $90.75 | Daily watch email | nightly | 2026-12-24 20:21 EST |
 | LOGI | Logitech international S.A. | Makes computer mice, keyboards, webcams and headsets. | $99.23 | $90.75 | $129.65 | +23.5% | Within reach of buy-below price | trading at $99.23, 9.3% above buy-below $90.75 | Daily watch email | intraday | 2026-12-24 13:16 EST |
-| UBCP | United Bancorp Inc | Runs Unified Bank, a small bank in Ohio. | $14.74 | $12.48 | $17.83 | +17.3% | Insider bought shares | Glessner Gary W (director) bought 3,953 shares on the open market at about $14.75, $58,307 in all, on 2026-12-21; the stock is 15% below its 52-week high of $17.34 | Daily watch email | filings | 2026-12-22 09:07 EST |
 | ASO | Academy Sports and Outdoors, Inc. | Runs Academy Sports + Outdoors stores selling sporting goods and outdoor gear. | $56.91 | $39.91 | $57.02 | +0.2% | Down sharply over about a month | closed -21.2% vs $72.24 about a month earlier | Daily watch email | nightly | 2026-12-24 20:21 EST |
 | FIVE | Five Below, Inc | Runs Five Below discount stores where most items cost $5 or less. | $171.35 | $63.61 | $90.87 | -88.6% | Down sharply over about a month | closed -24.0% vs $225.42 about a month earlier | Daily watch email | nightly | 2026-12-24 20:21 EST |
-| A | Agilent Technologies Inc | Makes lab instruments, tests and supplies that scientists use to analyze drugs, food, chemicals and DNA. | n/a | $70.50 | $100.71 | n/a | New report filed | 10-K for the period ending 2026-10-31 (filed 2026-12-21): full year revenue +9%, net income +12% vs a year earlier | Daily watch email | filings | 2026-12-21 06:33 EST |
-| PAYX | Paychex, Inc. | Runs payroll, HR and benefits for small and mid-sized businesses. | n/a | $80.52 | $115.03 | n/a | New report filed | earnings press release (8-K) filed 2026-12-22 08:35; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-22 08:37 EST |
-| PAYX | Paychex, Inc. | Runs payroll, HR and benefits for small and mid-sized businesses. | n/a | $80.52 | $115.03 | n/a | New report filed | 10-Q for the period ending 2026-11-30 (filed 2026-12-22): year to date revenue +5%, net income +7% vs a year earlier | Daily watch email | filings | 2026-12-22 16:12 EST |
-| AFL | Aflac Inc | Sells supplemental health and life insurance, mostly in Japan and also in the US. | n/a | $82.98 | $118.55 | n/a | New report filed | earnings press release (8-K) filed 2026-12-22 16:10; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-22 16:12 EST |
-| KBH | KB Home | Builds homes, mostly for first-time buyers. | n/a | $135.61 | $193.74 | n/a | New report filed | earnings press release (8-K) filed 2026-12-22 16:15; full numbers come with the 10-Q/10-K | Daily watch email | filings | 2026-12-22 16:22 EST |
 
 ## Berkshire Hathaway's latest 13F
 
@@ -144,6 +138,6 @@ Quarter ending 2026-09-30, filed 2026-11-16 (30 US stock holdings). Source: SEC 
 
 - Nightly whole-market check (Massive end-of-day prices): 2026-12-24 20:21 EST, prices from 2026-12-24, 282 stocks checked, 56 flagged
 - Market-hours check (Finnhub quotes): 2026-12-24 13:16 EST, 285 stocks checked, 52 flagged
-- New reports (SEC EDGAR, last 3 days): 2026-12-24 21:51 EST, 286 stocks checked, 6 flagged
+- New reports (SEC EDGAR, last 3 days): 2026-12-28 07:32 EST, 286 stocks checked, 0 flagged
 
-Quality list: 286 companies, graded 2026-12-23 22:57 EST.
+Quality list: 286 companies, graded 2026-12-27 23:03 EST.
