@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 23:03 EST",
+  "generated_at": "2026-12-29 00:05 EST",
   "note": "Companies that failed exactly one quality test.",
-  "count": 1266,
+  "count": 1264,
   "stocks": [
     {
       "ticker": "AACG",
@@ -697,11 +697,6 @@
       "ticker": "AXTA",
       "name": "Axalta Coating Systems Ltd.",
       "failed": "long-term debt is 8.39x net income (max 4.0x)"
-    },
-    {
-      "ticker": "AYTU",
-      "name": "AYTU BIOPHARMA, INC",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019"
     },
     {
       "ticker": "AZIO",
@@ -2647,11 +2642,6 @@
       "ticker": "GTHP",
       "name": "GUIDED THERAPEUTICS INC",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025"
-    },
-    {
-      "ticker": "GTIC",
-      "name": "Greentech Innovations, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2017"
     },
     {
       "ticker": "GURE",
@@ -5130,7 +5120,7 @@
     },
     {
       "ticker": "SLGL",
-      "name": "Sol-Gel Technologies Ltd.",
+      "name": "Sol-Gel Therapeutics Ltd",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2020, 2022, 2023"
     },
     {
@@ -6119,7 +6109,7 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2018, 2019, 2021, 2022, 2023, 2024, 2025"
     },
     {
-      "ticker": "WTM.BH",
+      "ticker": "WTM",
       "name": "WHITE MOUNTAINS INSURANCE GROUP LTD",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016"
     },
