@@ -3496,7 +3496,7 @@
     "NTB|insider_buy|0001653242-26-000191": {
       "tier": "watch",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "emailed": "2026-12-29 12:08 EST",
       "flag": {
         "ticker": "NTB",
@@ -3737,7 +3737,7 @@
     "NKE|new_report|0000320187-26-000235": {
       "tier": "watch",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "emailed": "2026-12-30 16:33 EST",
       "flag": {
         "ticker": "NKE",
