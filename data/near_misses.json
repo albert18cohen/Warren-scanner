@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 22:59 EST",
+  "generated_at": "2026-12-30 22:58 EST",
   "note": "Companies that failed exactly one quality test.",
   "count": 1264,
   "stocks": [
@@ -3644,6 +3644,11 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2020, 2021, 2022, 2023"
     },
     {
+      "ticker": "MTXL",
+      "name": "Pulmatrix, Inc.",
+      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022"
+    },
+    {
       "ticker": "MUSA",
       "name": "Murphy USA Inc.",
       "failed": "long-term debt is 4.6x net income (max 4.0x)"
@@ -4524,11 +4529,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022, 2023, 2024"
     },
     {
-      "ticker": "PULM",
-      "name": "Pulmatrix, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022"
-    },
-    {
       "ticker": "PURE",
       "name": "PURE BIOSCIENCE, INC.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2019, 2023"
@@ -5015,7 +5015,7 @@
     },
     {
       "ticker": "SGLY",
-      "name": "Singularity Future Technology Ltd.",
+      "name": "Compower Ltd.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2021, 2022, 2023, 2025"
     },
     {

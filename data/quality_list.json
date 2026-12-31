@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 22:59 EST",
+  "generated_at": "2026-12-30 22:58 EST",
   "fiscal_years": [
     2016,
     2025
@@ -3322,7 +3322,7 @@
       "cik": 9092,
       "intrinsic_value": 101.93,
       "buy_below": 71.35,
-      "week52_high": 183.28,
+      "week52_high": 182.23,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-23): year to date revenue -5%, net income -14% vs a year earlier",
@@ -5426,7 +5426,7 @@
       "cik": 945983,
       "intrinsic_value": 35.18,
       "buy_below": 24.63,
-      "week52_high": 48.48,
+      "week52_high": 48.99,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +26%, net income +17% vs a year earlier",
@@ -20389,9 +20389,12 @@
       "latest_report": {
         "summary": "10-Q for the period ending 2026-11-30 (filed 2026-12-30): year to date revenue -8%, net income -17% vs a year earlier",
         "warnings": [],
-        "seen": "2026-12-30 16:33 EST",
+        "form": "10-Q",
+        "period_end": "2026-11-30",
+        "filed": "2026-12-30",
         "accession": "0000320187-26-000235",
-        "form": "10-Q"
+        "ttm_net_income": 2844000000,
+        "ttm_revenue": 44487000000
       },
       "sic": 3021,
       "sic_description": "Rubber & Plastics Footwear",
@@ -20487,8 +20490,7 @@
         "2024": 3268000000.0,
         "2025": 2184000000.0
       },
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K",
-      "valued_from": "10-Q filed 2026-12-30 16:33 EST"
+      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K"
     },
     {
       "ticker": "NOC",
@@ -21613,7 +21615,7 @@
       "cik": 74260,
       "intrinsic_value": 46.71,
       "buy_below": 32.69,
-      "week52_high": 46.76,
+      "week52_high": 46.75,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +10%, net income +23% vs a year earlier",
@@ -29613,7 +29615,7 @@
       "cik": 1529192,
       "intrinsic_value": null,
       "buy_below": null,
-      "week52_high": 19.58,
+      "week52_high": 19.49,
       "valuation_note": "Foreign filer (20-F/40-F, usually an ADR): share count and currency may not match the US price, so Warren values it",
       "latest_report": null,
       "sic": 5961,
