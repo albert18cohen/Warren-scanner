@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30 22:58 EST",
+  "generated_at": "2026-12-31 22:59 EST",
   "fiscal_years": [
     2016,
     2025
   ],
   "source": "SEC EDGAR XBRL frames (financials), Finnhub (shares, industry, 52-week high)",
-  "companies_with_ticker": 5860,
-  "companies_graded": 3553,
-  "count": 286,
+  "companies_with_ticker": 5818,
+  "companies_graded": 3534,
+  "count": 285,
   "newer_tests": {
     "kept_off_list": 26,
     "by_test": {
@@ -15,7 +15,7 @@
       "dilution": 20,
       "accruals": 2
     },
-    "list_size_without_them": 312
+    "list_size_without_them": 311
   },
   "settings": {
     "quality": {
@@ -857,7 +857,7 @@
       "cik": 796343,
       "intrinsic_value": 449.99,
       "buy_below": 314.99,
-      "week52_high": 356.68,
+      "week52_high": 355.27,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-08-28 (filed 2026-09-22): year to date revenue +13%, net income +3% vs a year earlier",
@@ -3437,7 +3437,7 @@
       "cik": 1383312,
       "intrinsic_value": 182.74,
       "buy_below": 127.92,
-      "week52_high": 229.77,
+      "week52_high": 227.08,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-03): year to date revenue +5%, net income -43% vs a year earlier",
@@ -3669,7 +3669,7 @@
       "cik": 79282,
       "intrinsic_value": 39.32,
       "buy_below": 27.53,
-      "week52_high": 81.47,
+      "week52_high": 81.25,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-26): year to date revenue +23%, net income +21% vs a year earlier",
@@ -5426,7 +5426,7 @@
       "cik": 945983,
       "intrinsic_value": 35.18,
       "buy_below": 24.63,
-      "week52_high": 48.99,
+      "week52_high": 49.45,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-29): year to date revenue +26%, net income +17% vs a year earlier",
@@ -6654,7 +6654,7 @@
       "cik": 858877,
       "intrinsic_value": 47.61,
       "buy_below": 33.33,
-      "week52_high": 133.97,
+      "week52_high": 135.28,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-24 (filed 2026-11-17): year to date revenue +24%, net income +59% vs a year earlier",
@@ -14337,7 +14337,7 @@
       "cik": 896878,
       "intrinsic_value": 421.79,
       "buy_below": 295.26,
-      "week52_high": 678.57,
+      "week52_high": 674.27,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-10-31 (filed 2026-11-19): year to date revenue +12%, net income +56% vs a year earlier",
@@ -18743,108 +18743,6 @@
       "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000752714&type=10-K"
     },
     {
-      "ticker": "MKTX",
-      "name": "MarketAxess Holdings Inc.",
-      "industry": "Financial Services",
-      "cik": 1278021,
-      "intrinsic_value": 96.31,
-      "buy_below": 67.42,
-      "week52_high": 195.965,
-      "valuation_note": null,
-      "latest_report": {
-        "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-06): year to date revenue +4%, net income +29% vs a year earlier",
-        "warnings": [],
-        "form": "10-Q",
-        "period_end": "2026-09-30",
-        "filed": "2026-11-06",
-        "accession": "0001193125-26-450679",
-        "ttm_net_income": 292082000,
-        "ttm_revenue": 871611000
-      },
-      "sic": 6211,
-      "sic_description": "Security Brokers, Dealers & Flotation Companies",
-      "financial": true,
-      "financial_kind": "broker",
-      "foreign_filer": false,
-      "moat": {
-        "score": 100,
-        "label": "strong",
-        "parts": {
-          "roe_level": 1.0,
-          "roe_consistency": 1.0,
-          "profit_steadiness": 1.0
-        },
-        "median_roe": 0.2569,
-        "gross_margin_spread": null,
-        "missing": [
-          "margin_stability"
-        ],
-        "financial_rules": true
-      },
-      "shares_outstanding": 35200000,
-      "shares_source": "Finnhub profile2",
-      "metrics": {
-        "years_of_data": 10,
-        "loss_years": 0,
-        "avg_roe_5y": 0.2183,
-        "negative_fcf_years": null,
-        "latest_fiscal_year": 2025,
-        "latest_net_income": 246900000.0,
-        "latest_revenue": null,
-        "long_term_debt": null,
-        "debt_reported": false,
-        "debt_to_earnings": null,
-        "owner_earnings": 258100000,
-        "historical_growth": 0.08258414862137031,
-        "growth_used": 0.05,
-        "rules": "financial (broker)",
-        "book_value_growth": 0.1046,
-        "equity_to_assets": 0.5921,
-        "good_roe_years": 10
-      },
-      "buffett_checks": {
-        "honest_earnings": {
-          "status": "not used",
-          "value": null,
-          "text": "not used for banks, insurers and brokers (their operating cash flow mixes in deposits and float)"
-        },
-        "light_spending": {
-          "status": "not used",
-          "value": null,
-          "text": "not used for banks, insurers and brokers"
-        },
-        "share_count": {
-          "status": "pass",
-          "value": -0.0018,
-          "text": "diluted share count shrank 0.2% a year"
-        },
-        "dollar_test": {
-          "status": "warn",
-          "value": -14.04,
-          "text": "each $1 retained in 2021-2025 added $-14.04 of market value (public float, need $1.00)"
-        },
-        "steady_margins": {
-          "status": "not used",
-          "value": null,
-          "text": "not used for banks, insurers and brokers"
-        }
-      },
-      "net_income_by_year": {
-        "2016": 126172000.0,
-        "2017": 148089000.0,
-        "2018": 172852000.0,
-        "2019": 204902000.0,
-        "2020": 299377000.0,
-        "2021": 257900000.0,
-        "2022": 250200000.0,
-        "2023": 258100000.0,
-        "2024": 274200000.0,
-        "2025": 246900000.0
-      },
-      "fcf_by_year": {},
-      "sec_filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001278021&type=10-K"
-    },
-    {
       "ticker": "MLI",
       "name": "Mueller Industries, Inc.",
       "industry": "Machinery",
@@ -21615,7 +21513,7 @@
       "cik": 74260,
       "intrinsic_value": 46.71,
       "buy_below": 32.69,
-      "week52_high": 46.75,
+      "week52_high": 46.5,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-10-30): year to date revenue +10%, net income +23% vs a year earlier",
@@ -23816,7 +23714,7 @@
       "cik": 1107843,
       "intrinsic_value": 157.01,
       "buy_below": 109.91,
-      "week52_high": 255.98,
+      "week52_high": 263.6,
       "valuation_note": null,
       "latest_report": {
         "summary": "10-Q for the period ending 2026-09-30 (filed 2026-11-09): year to date revenue +11%, net income +10% vs a year earlier",

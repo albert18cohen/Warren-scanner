@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30 22:58 EST",
+  "generated_at": "2026-12-31 22:59 EST",
   "note": "Companies that failed exactly one quality test.",
-  "count": 1264,
+  "count": 1254,
   "stocks": [
     {
       "ticker": "AACG",
@@ -1739,11 +1739,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2020, 2021, 2022, 2023, 2024, 2025"
     },
     {
-      "ticker": "DBRHP",
-      "name": "DigitalBridge Group, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020, 2021"
-    },
-    {
       "ticker": "DCOM",
       "name": "Dime Commercial Bancshares, Inc. /NY/",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025"
@@ -2419,11 +2414,6 @@
       "failed": "data looks wrong: net income is more than 2x revenue in 2021, 2022, 2023, 2024, 2025"
     },
     {
-      "ticker": "FVTI",
-      "name": "Fortune Valley Treasures, Inc.",
-      "failed": "no net income reported since 2023"
-    },
-    {
       "ticker": "FWDI",
       "name": "Forward Industries, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2025"
@@ -2512,11 +2502,6 @@
       "ticker": "GFMH",
       "name": "Goliath Film & Media Holdings",
       "failed": "data looks wrong: net income is more than 2x revenue in 2019"
-    },
-    {
-      "ticker": "GGBY",
-      "name": "Alpha Investment Inc.",
-      "failed": "no net income reported since 2023"
     },
     {
       "ticker": "GHC",
@@ -3094,11 +3079,6 @@
       "failed": "average return on equity 12.0% is not above 15%"
     },
     {
-      "ticker": "JRSS",
-      "name": "JRSIS HEALTH CARE Corp",
-      "failed": "no net income reported since 2023"
-    },
-    {
       "ticker": "JUVF",
       "name": "JUNIATA VALLEY FINANCIAL CORP",
       "failed": "average return on equity 14.5% is not above 15%"
@@ -3162,11 +3142,6 @@
       "ticker": "KNTK",
       "name": "Kinetik Holdings Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2019, 2020"
-    },
-    {
-      "ticker": "KOAN",
-      "name": "Resonate Blends, Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2019, 2021, 2022, 2023"
     },
     {
       "ticker": "KOPN",
@@ -3645,7 +3620,7 @@
     },
     {
       "ticker": "MTXL",
-      "name": "Pulmatrix, Inc.",
+      "name": "Eos SENOLYTIX, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022"
     },
     {
@@ -3702,11 +3677,6 @@
       "ticker": "NAPD",
       "name": "NAPC Defense, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2017, 2018, 2022, 2025"
-    },
-    {
-      "ticker": "NASC",
-      "name": "Can B Corp",
-      "failed": "no net income reported since 2023"
     },
     {
       "ticker": "NBHC",
@@ -4427,11 +4397,6 @@
       "ticker": "PRDO",
       "name": "PERDOCEO EDUCATION Corp",
       "failed": "lost money in 2 years (2016, 2017)"
-    },
-    {
-      "ticker": "PREJF",
-      "name": "PARTNERRE LTD",
-      "failed": "no net income reported since 2023"
     },
     {
       "ticker": "PRFX",
@@ -5559,11 +5524,6 @@
       "failed": "long-term debt is 5.05x net income (max 4.0x)"
     },
     {
-      "ticker": "TPHS",
-      "name": "Trinity Place Holdings Inc.",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2018, 2020"
-    },
-    {
       "ticker": "TPST",
       "name": "Tempest Therapeutics, Inc.",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017"
@@ -5787,11 +5747,6 @@
       "ticker": "VALU",
       "name": "VALUE LINE INC",
       "failed": "latest revenue $33,447,000 is below the minimum"
-    },
-    {
-      "ticker": "VALWF",
-      "name": "Valaris Ltd",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2020, 2022"
     },
     {
       "ticker": "VANI",
@@ -6142,11 +6097,6 @@
       "ticker": "WYTC",
       "name": "WYTEC INTERNATIONAL INC",
       "failed": "data looks wrong: net income is more than 2x revenue in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024"
-    },
-    {
-      "ticker": "XAEIU",
-      "name": "AEI INCOME & GROWTH FUND XXII LTD PARTNERSHIP",
-      "failed": "data looks wrong: net income is more than 2x revenue in 2019"
     },
     {
       "ticker": "XAIR",
